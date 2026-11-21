@@ -1,0 +1,189 @@
+[gd_scene format=3 uid="uid://boh0f2ol0u7ca"]
+
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="1_w27fj"]
+[ext_resource type="Texture2D" uid="uid://8wutyj78axyv" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_1.png" id="2_wyufu"]
+[ext_resource type="Texture2D" uid="uid://dj57mxc2vcb7h" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_2.png" id="3_p5h8t"]
+[ext_resource type="Texture2D" uid="uid://uc6o0ga7ec40" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_3.png" id="4_0g03d"]
+[ext_resource type="Texture2D" uid="uid://1m1i1py5a5gs" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_4.png" id="5_f8jm0"]
+[ext_resource type="Texture2D" uid="uid://dxlehkjejnapd" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_5.png" id="6_vn4s5"]
+[ext_resource type="Texture2D" uid="uid://dxrft7uaqa6aj" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_6.png" id="7_c7dgx"]
+[ext_resource type="Texture2D" uid="uid://dy8dwxjqlwxc5" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_7.png" id="8_0fxkx"]
+[ext_resource type="Texture2D" uid="uid://sd6vcug4vgd4" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_8.png" id="9_kd85u"]
+[ext_resource type="Texture2D" uid="uid://whbtx51rss5l" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_9.png" id="10_d3goc"]
+[ext_resource type="Texture2D" uid="uid://c40pq582e724c" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_10.png" id="11_iflvr"]
+[ext_resource type="Texture2D" uid="uid://cd57r7h7oagnr" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_11.png" id="12_knydt"]
+[ext_resource type="Texture2D" uid="uid://cwyslokp15x1t" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_12.png" id="13_l0y0b"]
+[ext_resource type="Texture2D" uid="uid://d22luscx0l0kd" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_13.png" id="14_r34gj"]
+[ext_resource type="Texture2D" uid="uid://dlv4rqkql1jcm" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_14.png" id="15_11ku7"]
+[ext_resource type="Texture2D" uid="uid://dwjqpuah8efig" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_15.png" id="16_yqhqf"]
+[ext_resource type="Texture2D" uid="uid://dvpgjlk7tgfn1" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_16.png" id="17_glhn7"]
+[ext_resource type="Texture2D" uid="uid://botmnr747cwqg" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_17.png" id="18_72b7p"]
+[ext_resource type="Texture2D" uid="uid://cc3l7ckgeea0n" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_18.png" id="19_pe2o4"]
+[ext_resource type="Texture2D" uid="uid://cp001f7i8s5cv" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_19.png" id="20_ixf5h"]
+[ext_resource type="Texture2D" uid="uid://cruwbyciiqt8l" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_20.png" id="21_l684h"]
+[ext_resource type="Texture2D" uid="uid://sd5qg80ipo2v" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_21.png" id="22_ukqbl"]
+[ext_resource type="Texture2D" uid="uid://cepqjvpfgji3m" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_22.png" id="23_6n4qm"]
+[ext_resource type="Texture2D" uid="uid://b8g0k8v7ectqv" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_23.png" id="24_yisvv"]
+[ext_resource type="Texture2D" uid="uid://dl12ilpq4c27h" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_24.png" id="25_5rchi"]
+[ext_resource type="Texture2D" uid="uid://vix5wyjecxfq" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_25.png" id="26_5e53n"]
+[ext_resource type="Texture2D" uid="uid://bju8svpc1w44r" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_26.png" id="27_pn674"]
+[ext_resource type="Texture2D" uid="uid://c8oqv374w0bpn" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_27.png" id="28_f40ek"]
+[ext_resource type="Texture2D" uid="uid://bup6gmobnxdlf" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_28.png" id="29_7lidj"]
+[ext_resource type="Texture2D" uid="uid://c3xqj0hvpk1ga" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_29.png" id="30_vex4e"]
+[ext_resource type="Texture2D" uid="uid://b5gkhp8qpb88b" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_30.png" id="31_m3m0h"]
+[ext_resource type="Texture2D" uid="uid://cpnibh7j7m7y0" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_31.png" id="32_3lac5"]
+[ext_resource type="Texture2D" uid="uid://ci1io7f6rull5" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_32.png" id="33_1c2f8"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="34_86sws"]
+
+[sub_resource type="Animation" id="Animation_wyufu"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NotshaneMissTheDrink/AnimatedCutsceneSprite2D_single:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_p5h8t"]
+resource_name = "not shane miss the beer"
+length = 2.916675086923689
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NotshaneMissTheDrink/AnimatedCutsceneSprite2D_single:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 31]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0g03d"]
+_data = {
+&"RESET": SubResource("Animation_wyufu"),
+&"not shane miss the beer": SubResource("Animation_p5h8t")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wyufu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_p5h8t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0g03d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_f8jm0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vn4s5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_c7dgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0fxkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kd85u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_d3goc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_iflvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_knydt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_l0y0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_r34gj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_11ku7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_yqhqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_glhn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_72b7p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_pe2o4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ixf5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_l684h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ukqbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_6n4qm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_yisvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_5rchi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_5e53n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_pn674")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_f40ek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_7lidj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_vex4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_m3m0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_3lac5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_1c2f8")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="NotshaneMissTheDrink" type="AnimationPlayer" unique_id=255075236]
+libraries/ = SubResource("AnimationLibrary_0g03d")
+script = ExtResource("1_w27fj")
+next_scene_path_animationplayer = "res://scenes/saloon/what now/what now saloon.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" parent="." unique_id=920066020]
+sprite_frames = SubResource("SpriteFrames_qetgx")
+script = ExtResource("34_86sws")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"

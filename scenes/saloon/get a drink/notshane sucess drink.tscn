@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://cei0jy7j5tjiy"]
+
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="1_qf63h"]
+[ext_resource type="Texture2D" uid="uid://ba12ts7qr6lsv" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_1.png" id="2_c4m57"]
+[ext_resource type="Texture2D" uid="uid://prc373ok3fd2" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_2.png" id="3_s4bol"]
+[ext_resource type="Texture2D" uid="uid://ds17yhnoo8nrx" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_3.png" id="4_20bao"]
+[ext_resource type="Texture2D" uid="uid://c6j81lk1mswqx" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_4.png" id="5_3sv3g"]
+[ext_resource type="Texture2D" uid="uid://duulfdkpd2fxj" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_5.png" id="6_oip61"]
+[ext_resource type="Texture2D" uid="uid://blxty2efeq6yp" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_6.png" id="7_ptdag"]
+[ext_resource type="Texture2D" uid="uid://73f28m2d31oe" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_7.png" id="8_k08r8"]
+[ext_resource type="Texture2D" uid="uid://bpdjuxvl55xv3" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_8.png" id="9_43gqn"]
+[ext_resource type="Texture2D" uid="uid://cbvb1ct1yr4ky" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_9.png" id="10_yjobu"]
+[ext_resource type="Texture2D" uid="uid://dw7ejxswklthx" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_10.png" id="11_wh3rk"]
+[ext_resource type="Texture2D" uid="uid://dfr6x7ij7fk7h" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_11.png" id="12_yns4b"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="13_4y2m5"]
+
+[sub_resource type="Animation" id="Animation_p3i6s"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NotshaneGetTheDrink/AnimatedCutsceneSprite2D_single:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_5p63h"]
+resource_name = "new_animation"
+length = 1.0833416989527642
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("NotshaneGetTheDrink/AnimatedCutsceneSprite2D_single:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 10]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_in83o"]
+_data = {
+&"RESET": SubResource("Animation_p3i6s"),
+&"new_animation": SubResource("Animation_5p63h")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_c4m57")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_s4bol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_20bao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_3sv3g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_oip61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ptdag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_k08r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_43gqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_yjobu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wh3rk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yns4b")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="NotshaneGetTheDrink" type="AnimationPlayer" unique_id=379619460]
+libraries/ = SubResource("AnimationLibrary_in83o")
+autoplay = &"new_animation"
+script = ExtResource("1_qf63h")
+next_scene_path_animationplayer = "res://scenes/saloon/what now/what now saloon.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" parent="." unique_id=72176943]
+sprite_frames = SubResource("SpriteFrames_qetgx")
+script = ExtResource("13_4y2m5")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"

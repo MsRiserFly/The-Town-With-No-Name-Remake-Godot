@@ -3,7 +3,7 @@ class_name AnimatedCutsceneSprite2D_single
 
 func _ready() -> void:
 	fit_to_viewport()
-	play()
+
 
 func fit_to_viewport():
 	if sprite_frames:

@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://b267ki2osv60t"]
+
+[ext_resource type="Texture2D" uid="uid://cvmfqan4uex1t" path="res://assets/animated cutscene/saloon packed folder/what now/BATHORNOT_McJp_1.png" id="1_3be2m"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_ua18q"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(250, 80)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wt3on"]
+size = Vector2(294, 80)
+
+[node name="TextureRect" type="TextureRect" unique_id=717695045]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3be2m")
+
+[node name="1 yup" type="Area2D" parent="." unique_id=247076641]
+position = Vector2(505, 449)
+script = ExtResource("2_ua18q")
+next_choiced_scene = "uid://dkooil8a8ueld"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="1 yup" unique_id=819519475]
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="2 nope" type="Area2D" parent="." unique_id=1431156722]
+position = Vector2(505, 536)
+script = ExtResource("2_ua18q")
+next_choiced_scene = "uid://bd0fms7apa0go"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="2 nope" unique_id=1067183633]
+position = Vector2(22, 0)
+shape = SubResource("RectangleShape2D_wt3on")

@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://orjani7xp5da"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_bu8je"]
+[ext_resource type="Texture2D" uid="uid://dpe6e7rd1p5nf" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_1.png" id="2_3n4qn"]
+[ext_resource type="Texture2D" uid="uid://53uttx38cnnc" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_2.png" id="3_fb7jt"]
+[ext_resource type="Texture2D" uid="uid://d2bpw7ju4svwi" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_3.png" id="4_34w0h"]
+[ext_resource type="Texture2D" uid="uid://bm33mtl0w1xa6" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_4.png" id="5_310m6"]
+[ext_resource type="Texture2D" uid="uid://ckflkpshdxb2k" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_5.png" id="6_d60gm"]
+[ext_resource type="Texture2D" uid="uid://cs3joug4y5xm4" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_6.png" id="7_argfg"]
+[ext_resource type="Texture2D" uid="uid://bts7q5pop640o" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_7.png" id="8_yfg75"]
+[ext_resource type="Texture2D" uid="uid://7xy4h6xpu8cp" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_8.png" id="9_ijpb2"]
+[ext_resource type="Texture2D" uid="uid://cfcr44dwl4x30" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_9.png" id="10_3v6u6"]
+[ext_resource type="Texture2D" uid="uid://bi8euwmawf2xn" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_10.png" id="11_ga7lb"]
+[ext_resource type="Texture2D" uid="uid://chr2cjidejc5u" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_11.png" id="12_qpue8"]
+[ext_resource type="Texture2D" uid="uid://jmrhnxqghu2q" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_12.png" id="13_x02gk"]
+[ext_resource type="Texture2D" uid="uid://b5n1jbby5hlgp" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_13.png" id="14_8mpgr"]
+[ext_resource type="Texture2D" uid="uid://eqbmj13mq6kp" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_14.png" id="15_bxcl3"]
+[ext_resource type="Texture2D" uid="uid://d0aq7obrrcequ" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_15.png" id="16_gjdmu"]
+[ext_resource type="Texture2D" uid="uid://d3ihem25vgvhm" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_16.png" id="17_pfqm8"]
+[ext_resource type="Texture2D" uid="uid://dbf4cshwqdk8g" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_17.png" id="18_xs87w"]
+[ext_resource type="Texture2D" uid="uid://ckhikpweqd6fp" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_18.png" id="19_cwac5"]
+[ext_resource type="Texture2D" uid="uid://c2qfdg4nih0lt" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_19.png" id="20_vw2fh"]
+[ext_resource type="Texture2D" uid="uid://bdnqdxtp53xbk" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 1 first door/INTOSIDEROOMANIM_McJp_20.png" id="21_1xhwb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q8q8v"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_3n4qn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_fb7jt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_34w0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_310m6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_d60gm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_argfg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yfg75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ijpb2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_3v6u6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ga7lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qpue8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_x02gk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8mpgr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bxcl3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_gjdmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_pfqm8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_xs87w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_cwac5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_vw2fh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_1xhwb")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="Firstdoor" type="AnimatedSprite2D" unique_id=1936930395]
+script = ExtResource("1_bu8je")
+next_scene_path = "res://scenes/saloon/go upstairs/rooms folder/first door/empty bath/empty bath.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_q8q8v")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

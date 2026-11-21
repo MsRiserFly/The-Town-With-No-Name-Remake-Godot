@@ -29,12 +29,14 @@ size = Vector2(147.77777, 23.765434)
 position = Vector2(575.99994, 324)
 scale = Vector2(3.6, 3.2399998)
 sprite_frames = ExtResource("1_mwt4h")
+autoplay = "default"
 script = ExtResource("1_cydbb")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
 
 [node name="Saloon" type="Area2D" parent="." unique_id=478220781]
 position = Vector2(-83.6111, -44.444447)
 script = ExtResource("3_e0yw8")
+next_choiced_scene = "uid://d3n7vbmxcdjgb"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Saloon" unique_id=793216636]

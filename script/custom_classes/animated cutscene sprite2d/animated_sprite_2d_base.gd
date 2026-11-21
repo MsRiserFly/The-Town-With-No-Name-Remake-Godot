@@ -30,7 +30,7 @@ func _fit_frame_size_to_viewport(spritefr:SpriteFrames):
 		position = viewport_size / 2
 
 func _on_animation_finished():
-	get_tree().change_scene_to_file('res://scenes/head into town ch2/kidbro shooting/notshane miss the shot.tscn')
+	pass
 
 func _on_spriteframe_changed():
 	_fit_frame_size_to_viewport(sprite_frames)

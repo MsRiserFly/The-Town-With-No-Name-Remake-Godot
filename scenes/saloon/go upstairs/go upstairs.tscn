@@ -21,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://b07sii87203lc" path="res://assets/animated cutscene/saloon packed folder/going to up stairs/UPSTAIRSANIM_McJp_18.png" id="18_tsqmm"]
 [ext_resource type="Texture2D" uid="uid://83wllbbiaj01" path="res://assets/animated cutscene/saloon packed folder/going to up stairs/UPSTAIRSANIM_McJp_19.png" id="19_5md4s"]
 [ext_resource type="Texture2D" uid="uid://ck1a0vlpeubxq" path="res://assets/animated cutscene/saloon packed folder/going to up stairs/UPSTAIRSANIM_McJp_20.png" id="20_2wkb1"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="22_5xnix"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wegfo"]
 animations = [{
@@ -90,7 +91,51 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="Animation" id="Animation_5xnix"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_sb8ja"]
+resource_name = "new_animation"
+length = 1.5833417138539254
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5833334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 19]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4xekt"]
+_data = {
+&"RESET": SubResource("Animation_5xnix"),
+&"new_animation": SubResource("Animation_sb8ja")
+}
+
 [node name="GoUpstairs" type="AnimatedSprite2D" unique_id=1039914207]
 sprite_frames = SubResource("SpriteFrames_wegfo")
 script = ExtResource("1_xwbdk")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AnimationPlayer_Interactive" type="AnimationPlayer" parent="." unique_id=298875370]
+libraries/ = SubResource("AnimationLibrary_4xekt")
+script = ExtResource("22_5xnix")
+next_scene_path_animationplayer = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"

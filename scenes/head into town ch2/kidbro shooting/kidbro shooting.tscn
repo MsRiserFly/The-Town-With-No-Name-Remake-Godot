@@ -2,8 +2,9 @@
 
 [ext_resource type="SpriteFrames" uid="uid://dca00w0s3bx1v" path="res://resource/spriteframes/head into town after choice 1/kidbro shooting.tres" id="2_38hld"]
 [ext_resource type="Script" uid="uid://kqmllgwb70pj" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_base.gd" id="2_eax7k"]
-[ext_resource type="Script" uid="uid://bqdb1rchq07m4" path="res://scenes/head into town ch2/kidbro shooting/animation_player.gd" id="3_eax7k"]
+[ext_resource type="Animation" uid="uid://m5a83wkvo7sh" path="res://resource/animationplayer/kidbro_shooting_collision_movement/kidbro_shooting_collision_movement.res" id="3_f44ca"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_ggpqb"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="4_f44ca"]
 
 [sub_resource type="Animation" id="Animation_eax7k"]
 length = 0.001
@@ -19,43 +20,37 @@ tracks/0/keys = {
 "update": 0,
 "values": [Vector2(0, 0)]
 }
-
-[sub_resource type="Animation" id="Animation_f44ca"]
-resource_name = "kid_bro moving"
-length = 2.916675086923689
-step = 0.01754386
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("kidbro/CollisionPolygon2D:position")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.083333336, 0.16666667, 0.25, 0.4166667, 0.6666667, 0.75, 0.8333333, 0.9166667, 1.0833334, 1.25, 1.4166666),
-"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
-"update": 0,
-"values": [Vector2(-57, 0), Vector2(-48.885, 0), Vector2(-30, 0), Vector2(-22, 0), Vector2(-8, 2), Vector2(2, 1), Vector2(2, 1), Vector2(0, 1.715), Vector2(-3.645, 1.501), Vector2(-15.074, 1.072), Vector2(-32.939, -1.872), Vector2(-57, 0)]
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_tbjsp"]
 _data = {
 &"RESET": SubResource("Animation_eax7k"),
-&"kid_bro moving": SubResource("Animation_f44ca")
+&"kid_bro moving": ExtResource("3_f44ca")
 }
 
 [node name="KidbroShooting" type="AnimatedSprite2D" unique_id=961972724]
 position = Vector2(576, 324)
 scale = Vector2(3.6, 3.24)
 sprite_frames = ExtResource("2_38hld")
-autoplay = "default"
 script = ExtResource("2_eax7k")
 metadata/_custom_type_script = "uid://kqmllgwb70pj"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1311028529 node_paths=PackedStringArray("targeted_sprite")]
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1311028529]
 libraries/ = SubResource("AnimationLibrary_tbjsp")
 autoplay = &"kid_bro moving"
-script = ExtResource("3_eax7k")
-targeted_sprite = NodePath("..")
+script = ExtResource("4_f44ca")
+next_scene_path_animationplayer = "res://scenes/head into town ch2/kidbro shooting/notshane miss the shot.tscn"
 
 [node name="kidbro" type="Area2D" parent="." unique_id=828688158]
 script = ExtResource("3_ggpqb")

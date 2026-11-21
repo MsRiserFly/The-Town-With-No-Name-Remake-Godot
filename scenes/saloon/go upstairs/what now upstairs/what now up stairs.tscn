@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://bd0fms7apa0go"]
+
+[ext_resource type="Texture2D" uid="uid://eapyts0f63a0" path="res://assets/animated cutscene/saloon packed folder/what now/WHATNOW02_McJp_1.png" id="1_h7ul8"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_qu0p7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(598, 76)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o2qys"]
+size = Vector2(625, 76)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qu0p7"]
+size = Vector2(710, 76)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v63l2"]
+size = Vector2(617, 77)
+
+[node name="WhatNowUpStairs" type="TextureRect" unique_id=355291596]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_h7ul8")
+
+[node name="1 go downstairs" type="Area2D" parent="." unique_id=437499469]
+position = Vector2(730, 237)
+script = ExtResource("2_qu0p7")
+next_choiced_scene = "uid://dbqms1uglfkpl"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="1 go downstairs" unique_id=756158039]
+position = Vector2(0, -4)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="2 try the first door" type="Area2D" parent="." unique_id=1071095402]
+position = Vector2(730, 323)
+script = ExtResource("2_qu0p7")
+next_choiced_scene = "uid://orjani7xp5da"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="2 try the first door" unique_id=1561709228]
+position = Vector2(13.5, -4)
+shape = SubResource("RectangleShape2D_o2qys")
+
+[node name="3 middle door" type="Area2D" parent="." unique_id=1228962663]
+position = Vector2(730, 405)
+script = ExtResource("2_qu0p7")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="3 middle door" unique_id=263170121]
+position = Vector2(56, -4)
+shape = SubResource("RectangleShape2D_qu0p7")
+
+[node name="4 last foor" type="Area2D" parent="." unique_id=113653769]
+position = Vector2(730, 488)
+script = ExtResource("2_qu0p7")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="4 last foor" unique_id=2093497602]
+position = Vector2(9.5, -4.5)
+shape = SubResource("RectangleShape2D_v63l2")

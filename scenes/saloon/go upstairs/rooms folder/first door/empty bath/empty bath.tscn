@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://cdeqxrbf10d0h"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_ods2k"]
+[ext_resource type="Texture2D" uid="uid://0bgntdmmr75m" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_1.png" id="2_4ofk1"]
+[ext_resource type="Texture2D" uid="uid://by8sekkgibm7a" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_2.png" id="3_dl6b6"]
+[ext_resource type="Texture2D" uid="uid://cndaf47qm0egp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_3.png" id="4_lnp20"]
+[ext_resource type="Texture2D" uid="uid://ma270ah6thng" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_4.png" id="5_04w0h"]
+[ext_resource type="Texture2D" uid="uid://b7jheixuky1hd" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_5.png" id="6_v3e4u"]
+[ext_resource type="Texture2D" uid="uid://dcquls6x2f84t" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_6.png" id="7_p3at5"]
+[ext_resource type="Texture2D" uid="uid://ddcg4ok6xyxgp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_7.png" id="8_3b42p"]
+[ext_resource type="Texture2D" uid="uid://2o70taj2gjrb" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_8.png" id="9_moiff"]
+[ext_resource type="Texture2D" uid="uid://c6d8vbtw6me1j" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_9.png" id="10_pqejy"]
+[ext_resource type="Texture2D" uid="uid://2ssqq3pyehh4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/bathroom empty anim/BATHROOMANIM_McJp_10.png" id="11_0ahj7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_01wis"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4ofk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dl6b6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_lnp20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_04w0h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_v3e4u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_p3at5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3b42p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_moiff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_pqejy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_0ahj7")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="EmptyBath" type="AnimatedSprite2D" unique_id=1322020371]
+script = ExtResource("1_ods2k")
+next_scene_path = "res://scenes/saloon/go upstairs/rooms folder/first door/what now first door/first door what now.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_01wis"), SubResource("SpriteFrames_01wis"), SubResource("SpriteFrames_01wis"), SubResource("SpriteFrames_01wis")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

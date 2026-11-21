@@ -13,7 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://dwtj2o0hfg0hq" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_10.png" id="10_tfe6x"]
 [ext_resource type="Texture2D" uid="uid://uipf03kjhykq" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_11.png" id="11_q1ahn"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="13_wq64l"]
-[ext_resource type="Script" uid="uid://bqdb1rchq07m4" path="res://scenes/head into town ch2/kidbro shooting/animation_player.gd" id="14_e5fkc"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="14_e5fkc"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_gp4fx"]
 animations = [{
@@ -53,11 +53,12 @@ animations = [{
 }],
 "loop": 0,
 "name": &"default",
-"speed": 6.0
+"speed": 10.0
 }]
 
 [sub_resource type="Animation" id="Animation_ic1td"]
-length = 0.001
+length = 1.0000100149013105
+step = 0.1
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -69,6 +70,18 @@ tracks/0/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 0,
 "values": [Vector2(-184.99998, -0.30864197)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
 }
 
 [sub_resource type="Animation" id="Animation_rrk5y"]
@@ -87,6 +100,18 @@ tracks/0/keys = {
 "update": 0,
 "values": [Vector2(-196.66666, -0.30864197), Vector2(-159.99998, -0.3087613), Vector2(-43.545, -0.309), Vector2(194.1667, -0.309)]
 }
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:frame")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.8333333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 10]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_0ly3v"]
 _data = {
@@ -104,15 +129,16 @@ metadata/_custom_type_script = "uid://c5nni5thhfeew"
 [node name="beer" type="Area2D" parent="." unique_id=714262967]
 position = Vector2(-184.99998, -0.30864197)
 script = ExtResource("13_wq64l")
+next_choiced_scene = "uid://cei0jy7j5tjiy"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="beer" unique_id=1612911523]
 polygon = PackedVector2Array(1.1111145, -48.765427, 28.611115, -45.061726, 32.22223, -32.71604, 31.388885, -21.604935, 25.555557, -12.962959, 21.388885, -0.30863953, 18.888885, 16.049385, 17.777786, 26.234573, 26.111115, 40.740746, 16.111115, 48.765434, 1.3888931, 51.234566, -14.444445, 47.8395, -28.055557, 41.049385, -16.111107, 29.320992, -17.5, 13.271606, -21.388885, -8.024689, -28.611107, -19.135796, -30.277779, -31.481476, -26.111107, -45.67901)
 metadata/_edit_lock_ = true
 
-[node name="AnimationPlayerInteractive_base" type="AnimationPlayer" parent="." unique_id=1929331367 node_paths=PackedStringArray("targeted_sprite")]
+[node name="AnimationPlayerInteractive_base" type="AnimationPlayer" parent="." unique_id=1423974952]
 libraries/ = SubResource("AnimationLibrary_0ly3v")
 autoplay = &"new_animation"
 script = ExtResource("14_e5fkc")
-targeted_sprite = NodePath("..")
-metadata/_custom_type_script = "uid://bqdb1rchq07m4"
+next_scene_path_animationplayer = "res://scenes/saloon/get a drink/notshane miss the drink.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"

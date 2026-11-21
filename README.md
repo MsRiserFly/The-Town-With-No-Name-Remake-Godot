@@ -5,19 +5,21 @@ An Attempt to remake the town with no name in godot with minimal complex modular
 
 # No AI
 all codes are human written no ai written code was used
-but note to mention i learned some of the feautres and coding tips from ai and searching through tutorials, at the end all codes are written by me and ai usages is minimal as much as possible
+I learned some feautres and coding tips from ai and searching through tutorials, at the end all codes are written by me and ai usages is minimal as much as possible
 - ai part will be listed
 
 # additional feautures:
-- no gore option (censoring blood in the game) [not included yet]
+- no gore option (censoring blood and deaths in the game)
 
 # progression:
-- playable till portagonist aka notshane shoots first enemy
-- saloon give me a drink bartender scene (work in progress) (needs fixes)
+- playable till portagonist aka notshane enters saloon
+- saloon upstairs first door (bath room)
 
 # missing features (adding it later)
-- no audio
+- audio system not implemented yet
 - no main menu
+- no settings menu
+- no save and load  function yet
 
 # ai parts
 - fade to black transition written by gemeni (idk about shaders)
@@ -26,8 +28,11 @@ but note to mention i learned some of the feautres and coding tips from ai and s
 you can use, share, edit, do whatever you want with the code
 
 # thanks to
-- halfofbilly for converting all assets to modern data format  
+- halfofbilly for converting all assets to modern data format, archiving them together and labeling them  
 https://halfofbilly.com/ttwnn/
+
+- rheit for building the tool to convert all Images to modern format GIFs  
+https://github.com/rheit/iff2gif
 
 # licensing
 I do not own assets of this game neither the images used or audios used are belong to delta 4 interactive and their respective owners.

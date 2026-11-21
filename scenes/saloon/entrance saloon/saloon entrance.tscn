@@ -222,7 +222,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("53_ac0s2")
 }, {
-"duration": 1.0,
+"duration": 3.0,
 "texture": ExtResource("54_oqvqt")
 }],
 "loop": 0,
@@ -232,5 +232,6 @@ animations = [{
 
 [node name="SaloonEntrance" type="AnimatedSprite2D" unique_id=167467741]
 script = ExtResource("1_vwfdg")
+next_scene_path = "res://scenes/saloon/what now/what now saloon.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_mfuo2"), SubResource("SpriteFrames_vwfdg")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

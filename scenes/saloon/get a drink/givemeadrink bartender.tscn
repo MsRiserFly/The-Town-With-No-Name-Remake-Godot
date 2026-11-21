@@ -157,5 +157,5 @@ animations = [{
 [node name="GivemeadrinkBartender" type="AnimatedSprite2D" unique_id=1118609873]
 script = ExtResource("1_a6amh")
 next_scene_path = "res://scenes/saloon/get a drink/notshane qte drink.tscn"
-sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_avp11"), SubResource("SpriteFrames_5l5a0")])
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_avp11"), SubResource("SpriteFrames_5l5a0")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

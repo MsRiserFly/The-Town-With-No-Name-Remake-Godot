@@ -2,6 +2,7 @@ extends AnimatedCutsceneSprite2D_base
 class_name AnimatedCutsceneSprite2D_sprite_array
 
 signal sprite_array_finished
+#probably unused signal
 
 @export_file_path("*.tscn") var next_scene_path
 

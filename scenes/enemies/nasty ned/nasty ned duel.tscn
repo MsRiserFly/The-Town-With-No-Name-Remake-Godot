@@ -1,0 +1,186 @@
+[gd_scene format=3 uid="uid://b7n3802uw27yt"]
+
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="1_akfk3"]
+[ext_resource type="Texture2D" uid="uid://io8n8oaxa54b" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_1.png" id="1_yxla6"]
+[ext_resource type="Texture2D" uid="uid://dc0cgc6ni3g65" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_2.png" id="2_7owgu"]
+[ext_resource type="Texture2D" uid="uid://d1gbfpd2l5864" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_3.png" id="3_6imkj"]
+[ext_resource type="Texture2D" uid="uid://2cab1inhxwnc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_4.png" id="4_dkgde"]
+[ext_resource type="Texture2D" uid="uid://cf1uqxylfw3at" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_5.png" id="5_m2mxc"]
+[ext_resource type="Texture2D" uid="uid://daca03vyjhygg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_6.png" id="6_orkel"]
+[ext_resource type="Texture2D" uid="uid://dkhntk8fea1v4" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_7.png" id="7_fphgl"]
+[ext_resource type="Texture2D" uid="uid://cf62y16ts8yrn" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_8.png" id="8_7d16m"]
+[ext_resource type="Texture2D" uid="uid://cdndnlnaywyst" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_9.png" id="9_f4dag"]
+[ext_resource type="Texture2D" uid="uid://cerxk660huk6p" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_10.png" id="10_5ych1"]
+[ext_resource type="Texture2D" uid="uid://dgcko4a2eafs4" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_11.png" id="11_kyi7x"]
+[ext_resource type="Texture2D" uid="uid://bd4siqmfp1sn3" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_12.png" id="12_26oft"]
+[ext_resource type="Texture2D" uid="uid://cdfqdqnsw2kkg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_13.png" id="13_w16e2"]
+[ext_resource type="Texture2D" uid="uid://dk0velrm7sdpg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_14.png" id="14_yubgw"]
+[ext_resource type="Texture2D" uid="uid://b5dvv7hx8ex2n" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_15.png" id="15_712hs"]
+[ext_resource type="Texture2D" uid="uid://b7xvck4ylqnbg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_16.png" id="16_ys56y"]
+[ext_resource type="Texture2D" uid="uid://dx2lo1k438efy" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_17.png" id="17_8vkws"]
+[ext_resource type="Texture2D" uid="uid://1b8jbm0412r2" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_18.png" id="18_uliwj"]
+[ext_resource type="Texture2D" uid="uid://cvr1vw4trffao" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_19.png" id="19_lt1ko"]
+[ext_resource type="Texture2D" uid="uid://bsqfi0kxvgnju" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_20.png" id="20_olwjf"]
+[ext_resource type="Texture2D" uid="uid://b1hrq0xfrxdj1" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_21.png" id="21_jbqq6"]
+[ext_resource type="Texture2D" uid="uid://db4o1x8rnb00j" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_22.png" id="22_scqmb"]
+[ext_resource type="Texture2D" uid="uid://biv1b7x7am4vs" path="res://assets/animated cutscene/evil/nasty ned/nasty ned duel/ATHSPINDRAWANIM_McJp_23.png" id="23_squl5"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="25_7owgu"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="26_6imkj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_akfk3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yxla6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_7owgu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6imkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dkgde")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_m2mxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_orkel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fphgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_7d16m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_f4dag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5ych1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_kyi7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_26oft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_w16e2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_yubgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_712hs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ys56y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_8vkws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_uliwj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_lt1ko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_olwjf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_jbqq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_scqmb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_squl5")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="Animation" id="Animation_dkgde"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("InteractiveChoiceArea2D/CollisionPolygon2D:polygon")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [PackedVector2Array(100, 101, 95, 98, 95, 77, 90, 54, 101, 37, 101, 24, 123, -29, 146, -31, 154, -42, 154, -57, 147, -59, 149, -72, 142, -90, 150, -93, 163, -86, 162, 102)]
+}
+
+[sub_resource type="Animation" id="Animation_6imkj"]
+resource_name = "new_animation"
+length = 2.500008407839388
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.8333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 22]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("InteractiveChoiceArea2D/CollisionPolygon2D:polygon")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.8333333, 0.9166666, 1, 1.0833334, 1.1666667, 1.25, 1.3333334, 1.4166667, 1.5, 1.5833334, 1.6666667, 1.75, 1.8333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [PackedVector2Array(), PackedVector2Array(), PackedVector2Array(100, 101, 95, 98, 95, 77, 90, 54, 101, 37, 101, 24, 123, -29, 146, -31, 154, -42, 154, -57, 147, -59, 149, -72, 142, -90, 150, -93, 163, -86, 162, 102), PackedVector2Array(103, -54, 95, -32, 73, -26, 62, -1, 47, 19, 36, 42, 38, 67, 43, 71, 44, 85, 53, 101, 161, 101, 157, -6, 136, -29, 130, -43, 138, -47, 142, -56, 153, -69, 142, -73, 141, -85, 117, -94, 110, -90, 97, -94, 95, -82, 100, -69, 96, -62), PackedVector2Array(51, -58, 48, -39, 37, -30, 21, -28, 8, -10, 5, -3, -10, 17, -19, 59, -10, 63, -13, 73, -2, 92, -5, 103, 117, 103, 98, -14, 83, -24, 77, -37, 79, -47, 104, -64, 89, -73, 87, -88, 66, -96, 56, -89, 46, -95, 42, -76, 47, -59), PackedVector2Array(1, -57, 1, -51, -4, -39, -13, -33, -36, -26, -48, -8, -65, -3, -65, 4, -79, 12, -76, 26, -74, 35, -60, 50, -56, 46, -43, 70, -39, 70, -44, 105, 62, 104, 56, -1, 31, -29, 28, -39, 29, -51, 38, -56, 52, -63, 41, -75, 43, -86, 12, -99, 5, -91, -6, -96, -6, -83, -5, -66), PackedVector2Array(-104, -11, -102, -18, -98, -24, -92, -32, -92, -36, -79, -64, -83, -69, -87, -65, -97, -43, -102, -44, -109, -40, -114, -35, -113, -27, -127, -12, -138, 5, -135, 25, -106, 26, -90, 24, -89, 102, 19, 101, 6, -11, -12, -27, -20, -43, 0, -69, -8, -74, -9, -85, -30, -96, -39, -88, -51, -93, -53, -73, -50, -68, -45, -56, -45, -48, -52, -34, -84, -27), PackedVector2Array(-76, -43, -73, -52, -66, -63, -54, -103, -59, -104, -87, -65, -88, -53, -112, -14, -103, 19, -80, 19, -87, 57, -82, 90, -89, 102, 25, 101, 27, 65, 6, -9, -12, -27, -17, -36, 0, -69, -8, -74, -9, -85, -30, -96, -39, -88, -51, -93, -53, -73, -53, -62, -45, -56, -45, -48, -51, -36, -66, -31, -82, -26), PackedVector2Array(-80, -87, -76, -71, -79, -58, -96, -42, -94, -30, -104, -17, -98, 4, -96, 41, -108, 82, -109, 101, 8, 102, 3, 65, -9, 20, -21, -13, -40, -32, -40, -41, -32, -60, -21, -67, -30, -77, -34, -91, -54, -96, -55, -105, -74, -99), PackedVector2Array(-68, -55, -69, -46, -77, -42, -89, -27, -94, 8, -91, 40, -107, 104, 5, 103, -17, 3, -37, -34, -35, -45, -28, -58, -19, -73, -34, -73, -34, -85, -49, -99, -64, -93, -66, -83, -79, -89, -80, -77), PackedVector2Array(-72, -63, -70, -52, -65, -54, -63, -45, -66, -37, -90, -25, -94, 14, -90, 17, -88, 39, -102, 102, 5, 102, -6, 91, -7, 35, -21, -12, -39, -31, -31, -52, -17, -69, -21, -72, -30, -69, -30, -81, -39, -89, -50, -89, -60, -91, -64, -87, -63, -79, -78, -86, -81, -78), PackedVector2Array(-72, -63, -70, -52, -65, -54, -63, -45, -66, -37, -90, -25, -94, 14, -90, 17, -88, 39, -102, 102, 5, 102, -6, 91, -7, 35, -21, -12, -39, -31, -31, -52, -17, -69, -21, -72, -30, -69, -30, -81, -39, -89, -50, -89, -60, -91, -64, -87, -63, -79, -78, -86, -81, -78), PackedVector2Array(-70, -60, -81, -43, -88, -32, -96, -30, -100, -15, -107, 3, -95, 18, -97, 40, -102, 84, -101, 102, 8, 102, 2, 62, -7, 11, -25, -18, -39, -34, -39, -40, -17, -68, -28, -72, -34, -88, -50, -95, -54, -105, -65, -104, -66, -89, -80, -87, -77, -70), PackedVector2Array(-81, -58, -87, -49, -93, -43, -102, -32, -115, -16, -115, 11, -98, 23, -97, 40, -103, 81, -101, 102, 8, 102, 4, 59, -7, 11, -25, -18, -39, -34, -39, -40, -17, -68, -28, -72, -34, -88, -57, -94, -58, -106, -65, -104, -68, -94, -79, -85, -82, -67)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("InteractiveChoiceArea2D/CollisionPolygon2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(1.25, 1.3333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-51.315, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dkgde"]
+_data = {
+&"RESET": SubResource("Animation_dkgde"),
+&"new_animation": SubResource("Animation_6imkj")
+}
+
+[node name="NastyNedDuel" type="AnimatedSprite2D" unique_id=51818889]
+sprite_frames = SubResource("SpriteFrames_akfk3")
+script = ExtResource("1_akfk3")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AnimationPlayer_Interactive" type="AnimationPlayer" parent="." unique_id=543031168]
+libraries/ = SubResource("AnimationLibrary_dkgde")
+script = ExtResource("25_7owgu")
+next_scene_path_animationplayer = "res://scenes/notshane/notshane dies 1.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=2055732927]
+script = ExtResource("26_6imkj")
+next_choiced_scene = "uid://b80omeksypsd4"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=529799825]
+polygon = PackedVector2Array(100, 101, 95, 98, 95, 77, 90, 54, 101, 37, 101, 24, 123, -29, 146, -31, 154, -42, 154, -57, 147, -59, 149, -72, 142, -90, 150, -93, 163, -86, 162, 102)

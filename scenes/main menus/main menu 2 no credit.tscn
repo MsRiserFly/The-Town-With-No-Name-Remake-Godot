@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://chd82p7b3doca"]
+
+[ext_resource type="Texture2D" uid="uid://jtdgi3toqedp" path="res://assets/animated cutscene/main menu/OPTSGN2.png" id="1_5rrw7"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_5rrw7"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_l3twd"]
+[ext_resource type="Animation" uid="uid://bnyyku7dwgq20" path="res://resource/animationplayer/transition black to color.res" id="4_kc3as"]
+[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="4_l3twd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5rrw7")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_kc3as"]
+_data = {
+&"transition black to color": ExtResource("4_kc3as")
+}
+
+[node name="MainMenu2NoCredit" type="AnimatedSprite2D" unique_id=825512706]
+sprite_frames = SubResource("SpriteFrames_qetgx")
+script = ExtResource("2_5rrw7")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=189623489]
+script = ExtResource("3_l3twd")
+next_choiced_scene = "uid://1mbo0us4qoub"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=39558310]
+polygon = PackedVector2Array(-51, -77, -55, -42, 101, -24, 112, -70)
+
+[node name="no collision for now" type="Node" parent="." unique_id=1112148872]
+
+[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("4_l3twd")]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer" unique_id=1854590572]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_kc3as")
+autoplay = &"transition black to color"

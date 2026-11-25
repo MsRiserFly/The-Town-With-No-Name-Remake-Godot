@@ -1,0 +1,207 @@
+[gd_scene format=3 uid="uid://dwt42py0763lt"]
+
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="1_etjqi"]
+[ext_resource type="Texture2D" uid="uid://b4ia3m4fet1d3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_1.png" id="2_rcct7"]
+[ext_resource type="Texture2D" uid="uid://di6xpi51q01cq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_2.png" id="3_etjqi"]
+[ext_resource type="Texture2D" uid="uid://3akakbjiosyi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_3.png" id="4_oqlai"]
+[ext_resource type="Texture2D" uid="uid://b1206hruo4ldq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_4.png" id="5_fjnkx"]
+[ext_resource type="Texture2D" uid="uid://kvt6eqsnnwfl" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_5.png" id="6_adyen"]
+[ext_resource type="Texture2D" uid="uid://cvyicv2308ch5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_6.png" id="7_g51hw"]
+[ext_resource type="Texture2D" uid="uid://c4puw5lr1vo8p" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_7.png" id="8_n6pva"]
+[ext_resource type="Texture2D" uid="uid://djqt0e3jr4hsf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_8.png" id="9_xq5mt"]
+[ext_resource type="Texture2D" uid="uid://coelq6a17o771" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_9.png" id="10_tru7p"]
+[ext_resource type="Texture2D" uid="uid://1jfgsn3rq2p7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_10.png" id="11_45q8c"]
+[ext_resource type="Texture2D" uid="uid://bwqi6vy6f18ei" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_11.png" id="12_hm6wo"]
+[ext_resource type="Texture2D" uid="uid://cehwhv7h383jt" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_12.png" id="13_7yvks"]
+[ext_resource type="Texture2D" uid="uid://bcvk1qd3qgiqp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_13.png" id="14_bcnds"]
+[ext_resource type="Texture2D" uid="uid://djst70umgnd0f" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_14.png" id="15_umrsv"]
+[ext_resource type="Texture2D" uid="uid://dbdmqt2yiowta" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_15.png" id="16_ymk3c"]
+[ext_resource type="Texture2D" uid="uid://bea0rx6758vrv" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_16.png" id="17_n1col"]
+[ext_resource type="Texture2D" uid="uid://vjgoh5jthr2i" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_17.png" id="18_3e785"]
+[ext_resource type="Texture2D" uid="uid://jec47a5gor1n" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_18.png" id="19_qsl0q"]
+[ext_resource type="Texture2D" uid="uid://cqhq3a40d54s0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_19.png" id="20_0innh"]
+[ext_resource type="Texture2D" uid="uid://bmowamldk3kvl" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_20.png" id="21_dmegf"]
+[ext_resource type="Texture2D" uid="uid://devxhyn4c6tuy" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_21.png" id="22_0j6pi"]
+[ext_resource type="Texture2D" uid="uid://c0gchg64ishy6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_22.png" id="23_cbb8y"]
+[ext_resource type="Texture2D" uid="uid://bbr4st71wg8op" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_23.png" id="24_40ubp"]
+[ext_resource type="Texture2D" uid="uid://cjd7cs5ys6jyy" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_24.png" id="25_2fxyu"]
+[ext_resource type="Texture2D" uid="uid://cpiyoqh78fui" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_25.png" id="26_0yh87"]
+[ext_resource type="Texture2D" uid="uid://diggs1dv6fx5q" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_26.png" id="27_7qv6b"]
+[ext_resource type="Texture2D" uid="uid://c004tqrtkxqe" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_27.png" id="28_wefhk"]
+[ext_resource type="Texture2D" uid="uid://dlwyyx7asjinb" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_28.png" id="29_441u8"]
+[ext_resource type="Texture2D" uid="uid://2kujeyhttgvb" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_29.png" id="30_hrm3p"]
+[ext_resource type="Texture2D" uid="uid://cbv2rdbwrs4h6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_30.png" id="31_ml7f1"]
+[ext_resource type="Texture2D" uid="uid://c5k2caay1btwd" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife to left anim/KNIFER2LANIM_McJp_31.png" id="32_lqoem"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="33_oqlai"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="34_oqlai"]
+
+[sub_resource type="Animation" id="Animation_fjnkx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer_Interactive/KniferToLeft:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_oqlai"]
+resource_name = "new_animation"
+length = 7.5
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("AnimationPlayer_Interactive/KniferToLeft:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2.5, 2.5833333, 4.916667, 5, 7.4166665),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0, 30, 0, 30, 0, 30]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("AnimationPlayer_Interactive/KniferToLeft/InteractiveChoiceArea2D/CollisionPolygon2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.8333334, 1.9166666, 2, 2.0833333, 2.1666667, 2.25, 2.3333335, 2.4166667, 2.5, 2.5833335, 4.3333335, 4.4166665, 4.5, 4.5833335, 4.6666665, 4.75, 4.8333335, 4.9166665, 5, 5.0833335, 6.75, 6.833333, 6.916667, 7, 7.083333, 7.166667, 7.25, 7.333333, 7.416667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(250, 0), Vector2(149, 0), Vector2(115.499985, 0), Vector2(82, 0), Vector2(38, -6), Vector2(0, 0), Vector2(-32, 10), Vector2(-64, 5), Vector2(-108, 3), Vector2(-205, 2), Vector2(250, 0), Vector2(149, 0), Vector2(115.499985, 0), Vector2(82, 0), Vector2(38, -6), Vector2(0, 0), Vector2(-32, 10), Vector2(-64, 5), Vector2(-108, 3), Vector2(-205, 2), Vector2(149, 0), Vector2(149, 0), Vector2(115.499985, 0), Vector2(82, 0), Vector2(38, -6), Vector2(0, 0), Vector2(-32, 10), Vector2(-64, 5), Vector2(-108, 3), Vector2(-205, 2)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_fjnkx"]
+_data = {
+&"RESET": SubResource("Animation_fjnkx"),
+&"new_animation": SubResource("Animation_oqlai")
+}
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_31piu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_rcct7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_etjqi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_oqlai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fjnkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_adyen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g51hw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_n6pva")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xq5mt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tru7p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_45q8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_hm6wo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7yvks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_bcnds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_umrsv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ymk3c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_n1col")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3e785")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_qsl0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_0innh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_dmegf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_0j6pi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_cbb8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_40ubp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_2fxyu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_0yh87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_7qv6b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_wefhk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_441u8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_hrm3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ml7f1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_lqoem")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimationPlayer_Interactive" type="AnimationPlayer" unique_id=2126512498]
+libraries/ = SubResource("AnimationLibrary_fjnkx")
+script = ExtResource("1_etjqi")
+next_scene_path_animationplayer = "res://scenes/saloon/go upstairs/rooms folder/middle door/assasin success.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="KniferToLeft" type="AnimatedSprite2D" parent="." unique_id=1107996712]
+sprite_frames = SubResource("SpriteFrames_31piu")
+script = ExtResource("33_oqlai")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="KniferToLeft" unique_id=2049197127]
+script = ExtResource("34_oqlai")
+next_choiced_scene = "uid://wa5qljean4re"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="KniferToLeft/InteractiveChoiceArea2D" unique_id=1170070914]
+position = Vector2(250, 0)
+polygon = PackedVector2Array(-50, -58, -52, -47, -50, -39, -53, -30, -47, -27, -45, -12, -40, -12, -52, 2, -67, -37, -73, -40, -72, -44, -76, -47, -87.99997, -94, -97.99997, -89, -85.99997, -44, -87.99997, -25, -79, -18, -74, -9, -72, 13, -66, 29, -54, 42, -38, 45, -33, 38, -27, 51, 42, 48, 40, 35, 46, 25, 34, -20, -2, -30, -12, -40, -24, -62, -37, -64)

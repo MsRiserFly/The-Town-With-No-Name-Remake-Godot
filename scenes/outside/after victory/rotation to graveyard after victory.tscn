@@ -1,0 +1,153 @@
+[gd_scene format=3 uid="uid://c48q3ypf0am3i"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_fyiif"]
+[ext_resource type="Texture2D" uid="uid://bhp4tiorvypj0" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_1.png" id="2_mn8x8"]
+[ext_resource type="Texture2D" uid="uid://uhgw23n6dixs" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_2.png" id="3_s3vl8"]
+[ext_resource type="Texture2D" uid="uid://clt6ielhwhtas" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_3.png" id="4_qps37"]
+[ext_resource type="Texture2D" uid="uid://b0lwnleqd6c0v" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_4.png" id="5_ify85"]
+[ext_resource type="Texture2D" uid="uid://bmxh6501sfb0j" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_5.png" id="6_2hv8b"]
+[ext_resource type="Texture2D" uid="uid://jeo1m60ph867" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_6.png" id="7_na8uc"]
+[ext_resource type="Texture2D" uid="uid://db33shnbpc86r" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_7.png" id="8_sj3yt"]
+[ext_resource type="Texture2D" uid="uid://beibvrvqdxk6v" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_8.png" id="9_5j4fx"]
+[ext_resource type="Texture2D" uid="uid://bpfn5x1n2dcy2" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_9.png" id="10_nya08"]
+[ext_resource type="Texture2D" uid="uid://bwx6j6sbth1or" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_10.png" id="11_h4tod"]
+[ext_resource type="Texture2D" uid="uid://dw8pyy54phnyw" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_11.png" id="12_wap58"]
+[ext_resource type="Texture2D" uid="uid://vlqbqxns0j5w" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_12.png" id="13_kpspv"]
+[ext_resource type="Texture2D" uid="uid://cvn75n5kfv4gp" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_13.png" id="14_52xmr"]
+[ext_resource type="Texture2D" uid="uid://dhihcyreimjej" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_14.png" id="15_hg63u"]
+[ext_resource type="Texture2D" uid="uid://b2vkfu7kvyutj" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_15.png" id="16_n4yrk"]
+[ext_resource type="Texture2D" uid="uid://doepx3d7wn4mw" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_16.png" id="17_uw4sf"]
+[ext_resource type="Texture2D" uid="uid://cy1qssqwbufvy" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_17.png" id="18_xh0kc"]
+[ext_resource type="Texture2D" uid="uid://xk713vahlfw4" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_18.png" id="19_amxj4"]
+[ext_resource type="Texture2D" uid="uid://bxa6aw8l8ij1o" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_19.png" id="20_uc11p"]
+[ext_resource type="Texture2D" uid="uid://7yo3nawfy6i1" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_20.png" id="21_7v7o4"]
+[ext_resource type="Texture2D" uid="uid://cm0xomwnm4c77" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_21.png" id="22_7sxft"]
+[ext_resource type="Texture2D" uid="uid://cjcy3yqaahe8f" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_22.png" id="23_h4erf"]
+[ext_resource type="Texture2D" uid="uid://dcut2qx6d7i22" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_23.png" id="24_2rbg3"]
+[ext_resource type="Texture2D" uid="uid://dmyxi2gwej0fe" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_24.png" id="25_eves6"]
+[ext_resource type="Texture2D" uid="uid://bpe6ebofnuesj" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_25.png" id="26_8aki0"]
+[ext_resource type="Texture2D" uid="uid://be3le5yhfmsel" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_26.png" id="27_jbkft"]
+[ext_resource type="Texture2D" uid="uid://dgwdrqota43cl" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_27.png" id="28_4s8tr"]
+[ext_resource type="Texture2D" uid="uid://dqut6o5fptn5g" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_28.png" id="29_kk7ds"]
+[ext_resource type="Texture2D" uid="uid://bl7mpb5ju2xto" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_29.png" id="30_nox7d"]
+[ext_resource type="Texture2D" uid="uid://nj81fk75hggl" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_30.png" id="31_l8l1d"]
+[ext_resource type="Texture2D" uid="uid://ble117xlfb7vc" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_31.png" id="32_rjg2t"]
+[ext_resource type="Texture2D" uid="uid://bhwvk17whm6x2" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_32.png" id="33_64wau"]
+[ext_resource type="Texture2D" uid="uid://byhk7xskqvm4o" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_33.png" id="34_sciyw"]
+[ext_resource type="Texture2D" uid="uid://bj86qkkf25bga" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_34.png" id="35_rqtnf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_iunl1"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_mn8x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_s3vl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_qps37")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ify85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2hv8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_na8uc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sj3yt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_5j4fx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_nya08")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_h4tod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_wap58")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_kpspv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_52xmr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_hg63u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_n4yrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_uw4sf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_xh0kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_amxj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_uc11p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7v7o4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_7sxft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_h4erf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_2rbg3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_eves6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_8aki0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_jbkft")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_4s8tr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_kk7ds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_nox7d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_l8l1d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_rjg2t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_64wau")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_sciyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_rqtnf")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="RotationToGraveyardAfterVictory" type="AnimatedSprite2D" unique_id=195137615]
+script = ExtResource("1_fyiif")
+next_scene_path = "res://scenes/wherenow.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_iunl1")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

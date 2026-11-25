@@ -9,17 +9,22 @@ I learned some feautres and coding tips from ai and searching through tutorials,
 - ai part will be listed
 
 # additional feautures:
-- no gore option (censoring blood and deaths in the game)
+- no gore option (censoring blood and deaths in the game) [not included yet]  
+because for it to be included it requires setting menu, cuz the art itself is ready
 
 # progression:
-- playable till portagonist aka notshane enters saloon
-- saloon upstairs first door (bath room)
+- playable till portagonist aka notshane kills nasty ned (the second enemy)  
+- saloon [almost]
+- store [none]
+- jailhouse [none]
+- church
+- other places
 
 # missing features (adding it later)
 - audio system not implemented yet
 - no main menu
 - no settings menu
-- no save and load  function yet
+- no save and load function yet
 
 # ai parts
 - fade to black transition written by gemeni (idk about shaders)
@@ -35,4 +40,4 @@ https://halfofbilly.com/ttwnn/
 https://github.com/rheit/iff2gif
 
 # licensing
-I do not own assets of this game neither the images used or audios used are belong to delta 4 interactive and their respective owners.
+I do not own assets of this game neither the images used or audios, all assets used in this project belong to delta 4 interactive, on-line production and their respective owners.

@@ -1,0 +1,678 @@
+[gd_scene format=3 uid="uid://b6sfqfl36nwfc"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_6x3e3"]
+[ext_resource type="Texture2D" uid="uid://otbfdgsbef4w" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_1.png" id="2_g01yh"]
+[ext_resource type="Texture2D" uid="uid://wpkn38f8er61" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_1.png" id="2_t7m8l"]
+[ext_resource type="Texture2D" uid="uid://bn1jd68kp8aqy" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_2.png" id="3_0w0sb"]
+[ext_resource type="Texture2D" uid="uid://cleu3x7y2jjot" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_2.png" id="3_4gbah"]
+[ext_resource type="Texture2D" uid="uid://moq17j8fp8od" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_3.png" id="4_40hxx"]
+[ext_resource type="Texture2D" uid="uid://ckp6onjic46b3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_3.png" id="4_i75e6"]
+[ext_resource type="Texture2D" uid="uid://b4jdkyymswi4c" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_4.png" id="5_sc2gg"]
+[ext_resource type="Texture2D" uid="uid://56qdi7drup7a" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_4.png" id="5_xn51g"]
+[ext_resource type="Texture2D" uid="uid://vys3jyx8ar1d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_5.png" id="6_viidf"]
+[ext_resource type="Texture2D" uid="uid://bc1cvt0vkbqxc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_5.png" id="6_yejxo"]
+[ext_resource type="Texture2D" uid="uid://u54nvvcw41bw" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_6.png" id="7_deu0v"]
+[ext_resource type="Texture2D" uid="uid://3teefjueaipi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_6.png" id="7_gpxmy"]
+[ext_resource type="Texture2D" uid="uid://b1iwt13ebdwry" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_7.png" id="8_0vmk1"]
+[ext_resource type="Texture2D" uid="uid://ba842pk2ydbjv" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_7.png" id="8_e5sol"]
+[ext_resource type="Texture2D" uid="uid://ca4utfq8lyytc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_8.png" id="9_3e07j"]
+[ext_resource type="Texture2D" uid="uid://d3waogof2kag5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_8.png" id="9_kf4xj"]
+[ext_resource type="Texture2D" uid="uid://dan426bvlhnkt" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_9.png" id="10_0jspf"]
+[ext_resource type="Texture2D" uid="uid://c30q8v77nb3qw" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_9.png" id="10_j7431"]
+[ext_resource type="Texture2D" uid="uid://d7ljva7huwa4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_10.png" id="11_i37ol"]
+[ext_resource type="Texture2D" uid="uid://clt4j2cconur0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_10.png" id="11_megqh"]
+[ext_resource type="Texture2D" uid="uid://ehyvgifmiulm" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_11.png" id="12_i366c"]
+[ext_resource type="Texture2D" uid="uid://c18gmq4pxj4kw" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_11.png" id="12_tuv2i"]
+[ext_resource type="Texture2D" uid="uid://4exnrvkcq061" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_12.png" id="13_3odb4"]
+[ext_resource type="Texture2D" uid="uid://b6io3j5dafxff" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_12.png" id="13_mobn6"]
+[ext_resource type="Texture2D" uid="uid://bj1tgxo24fvhp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bartender raises eyebrows/FNARRTENDERANIM_McJp_13.png" id="14_jpio2"]
+[ext_resource type="Texture2D" uid="uid://db50odtah50ku" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_13.png" id="14_r8r1m"]
+[ext_resource type="Texture2D" uid="uid://dgrqhv1anmqe3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_14.png" id="15_iiiey"]
+[ext_resource type="Texture2D" uid="uid://cp8177rlqa7wq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_1.png" id="15_jii52"]
+[ext_resource type="Texture2D" uid="uid://lievm0xintqo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/bar zoom/BARZOOMANIM_15.png" id="16_i3wth"]
+[ext_resource type="Texture2D" uid="uid://b6qwpy2uh4yqx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_2.png" id="16_iwdah"]
+[ext_resource type="Texture2D" uid="uid://c6kx84tg4fgcq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_3.png" id="17_butxa"]
+[ext_resource type="Texture2D" uid="uid://bka372kho6mj7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_4.png" id="18_il3i4"]
+[ext_resource type="Texture2D" uid="uid://bx0xnf67l5xkx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_5.png" id="19_54bmd"]
+[ext_resource type="Texture2D" uid="uid://cg3ednqi26v6o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_6.png" id="20_0kwtl"]
+[ext_resource type="Texture2D" uid="uid://yg56ojwcqr4i" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_7.png" id="21_cg1w3"]
+[ext_resource type="Texture2D" uid="uid://cuge40m4a1xah" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_8.png" id="22_swpsw"]
+[ext_resource type="Texture2D" uid="uid://f01gatar1tvp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_9.png" id="23_0m45n"]
+[ext_resource type="Texture2D" uid="uid://c0cjmhm0gocmi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_10.png" id="24_0t3xa"]
+[ext_resource type="Texture2D" uid="uid://cvmrgu025hb60" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_11.png" id="25_55ste"]
+[ext_resource type="Texture2D" uid="uid://cnibhsb5y43u0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_12.png" id="26_dc772"]
+[ext_resource type="Texture2D" uid="uid://c7l0rcongp0hh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_13.png" id="27_yu1pe"]
+[ext_resource type="Texture2D" uid="uid://cpg1p6k4ko2mv" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_14.png" id="28_o5tpu"]
+[ext_resource type="Texture2D" uid="uid://qju5b7eoshyo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_15.png" id="29_aota5"]
+[ext_resource type="Texture2D" uid="uid://c1thh084eir4d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_16.png" id="30_4w52s"]
+[ext_resource type="Texture2D" uid="uid://g5y4j7oemisx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_1.png" id="30_olio2"]
+[ext_resource type="Texture2D" uid="uid://cicrm5wfimeq8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_17.png" id="31_80a0r"]
+[ext_resource type="Texture2D" uid="uid://1ufutfadgfan" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_2.png" id="31_ntfnv"]
+[ext_resource type="Texture2D" uid="uid://fjy1p6p0boq2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_3.png" id="32_8b052"]
+[ext_resource type="Texture2D" uid="uid://b8aio8fdbx375" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_18.png" id="32_j8j1y"]
+[ext_resource type="Texture2D" uid="uid://d0y7robntlkrx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_4.png" id="33_gl4vu"]
+[ext_resource type="Texture2D" uid="uid://crs6e4jj6srku" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_19.png" id="33_h1t0y"]
+[ext_resource type="Texture2D" uid="uid://bxlnyej51joek" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_5.png" id="34_dop61"]
+[ext_resource type="Texture2D" uid="uid://4lujhb7yw8ca" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_20.png" id="34_lqa1j"]
+[ext_resource type="Texture2D" uid="uid://qwuxhlemfcji" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_6.png" id="35_75muw"]
+[ext_resource type="Texture2D" uid="uid://b0nn00ri7ghfc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_21.png" id="35_qbgs4"]
+[ext_resource type="Texture2D" uid="uid://ph4g4it62w7u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_22.png" id="36_4nood"]
+[ext_resource type="Texture2D" uid="uid://b7gyo5gdhfekp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_7.png" id="36_sg7lk"]
+[ext_resource type="Texture2D" uid="uid://bxmoqi07s5841" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_23.png" id="37_brq5t"]
+[ext_resource type="Texture2D" uid="uid://byl08rerpjl8d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_8.png" id="37_gjv3f"]
+[ext_resource type="Texture2D" uid="uid://xd8rju608xsw" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_9.png" id="38_3yd72"]
+[ext_resource type="Texture2D" uid="uid://cjogmjrriuwhm" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_24.png" id="38_y6rex"]
+[ext_resource type="Texture2D" uid="uid://cfus6bh7uhg0u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_25.png" id="39_t5b0j"]
+[ext_resource type="Texture2D" uid="uid://ct0l2k0l41ter" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/curtains saloon/CURTAINSANIM_10.png" id="39_vgge3"]
+[ext_resource type="Texture2D" uid="uid://j5delfohx7x8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_26.png" id="40_t7m8l"]
+[ext_resource type="Texture2D" uid="uid://cfi6fjrl3hm61" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_27.png" id="41_0w0sb"]
+[ext_resource type="Texture2D" uid="uid://bcksx4uhp4mme" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_28.png" id="42_i75e6"]
+[ext_resource type="Texture2D" uid="uid://1oi2qe6wl8ss" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_29.png" id="43_sc2gg"]
+[ext_resource type="Texture2D" uid="uid://c2p15wnsnp2l5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_30.png" id="44_yejxo"]
+[ext_resource type="Texture2D" uid="uid://ckw4wop07g1fr" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_31.png" id="45_deu0v"]
+[ext_resource type="Texture2D" uid="uid://dyn67m3ov4y3s" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_32.png" id="46_0vmk1"]
+[ext_resource type="Texture2D" uid="uid://cipm03g640k21" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_33.png" id="47_3e07j"]
+[ext_resource type="Texture2D" uid="uid://bbq04mu8ic4pu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_34.png" id="48_j7431"]
+[ext_resource type="Texture2D" uid="uid://jidvs3m633jo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_35.png" id="49_megqh"]
+[ext_resource type="Texture2D" uid="uid://wanp67dshrty" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_36.png" id="50_i366c"]
+[ext_resource type="Texture2D" uid="uid://d1vmd5ssybpik" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_37.png" id="51_3odb4"]
+[ext_resource type="Texture2D" uid="uid://ctyefesgghf7u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_38.png" id="52_r8r1m"]
+[ext_resource type="Texture2D" uid="uid://1mginu3blg03" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_39.png" id="53_iiiey"]
+[ext_resource type="Texture2D" uid="uid://cvlx1efifcj06" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_40.png" id="54_i3wth"]
+[ext_resource type="Texture2D" uid="uid://cefiseuoafb7c" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_41.png" id="55_olio2"]
+[ext_resource type="Texture2D" uid="uid://cw1f36myqw7a6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_42.png" id="56_ntfnv"]
+[ext_resource type="Texture2D" uid="uid://b835uxmqnk56" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_43.png" id="57_8b052"]
+[ext_resource type="Texture2D" uid="uid://b62kehakvdfeo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_44.png" id="58_gl4vu"]
+[ext_resource type="Texture2D" uid="uid://2uqe3n1vfflt" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_45.png" id="59_dop61"]
+[ext_resource type="Texture2D" uid="uid://ppstvbneic1o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_46.png" id="60_75muw"]
+[ext_resource type="Texture2D" uid="uid://c7j7dpn0052fj" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_47.png" id="61_sg7lk"]
+[ext_resource type="Texture2D" uid="uid://c38u3ak7b5bdt" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_1.png" id="62_gjv3f"]
+[ext_resource type="Texture2D" uid="uid://dift5l10h3svi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_2.png" id="63_3yd72"]
+[ext_resource type="Texture2D" uid="uid://yuow48mic4bj" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_3.png" id="64_vgge3"]
+[ext_resource type="Texture2D" uid="uid://bqb6qtjibx6q6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_4.png" id="65_o5ojv"]
+[ext_resource type="Texture2D" uid="uid://iu873cbeqitx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_5.png" id="66_y5ubw"]
+[ext_resource type="Texture2D" uid="uid://cfy0u66yoqhp2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_6.png" id="67_fpd11"]
+[ext_resource type="Texture2D" uid="uid://oo4fvhal1xnd" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_7.png" id="68_44us8"]
+[ext_resource type="Texture2D" uid="uid://byqcspui7qiar" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_8.png" id="69_shun1"]
+[ext_resource type="Texture2D" uid="uid://dlj7jqvg1tibo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_9.png" id="70_qu4f4"]
+[ext_resource type="Texture2D" uid="uid://r4hsry8y6g7h" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_10.png" id="71_hytyc"]
+[ext_resource type="Texture2D" uid="uid://dq8obmmtpdbyf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_11.png" id="72_hxlto"]
+[ext_resource type="Texture2D" uid="uid://b1h6kxl7fesq4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_12.png" id="73_ri8ph"]
+[ext_resource type="Texture2D" uid="uid://bptjrekqqoi8v" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_13.png" id="74_ar38i"]
+[ext_resource type="Texture2D" uid="uid://cjghasc77s3nc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_14.png" id="75_x2faj"]
+[ext_resource type="Texture2D" uid="uid://coionjm15stmp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_15.png" id="76_eojm0"]
+[ext_resource type="Texture2D" uid="uid://bn3sh3vcit8r6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_16.png" id="77_f7wcq"]
+[ext_resource type="Texture2D" uid="uid://d3ohy0jwbsc75" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_17.png" id="78_iqitx"]
+[ext_resource type="Texture2D" uid="uid://bsglmdaga4cm4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_18.png" id="79_cmukf"]
+[ext_resource type="Texture2D" uid="uid://g2iy8mmflyx3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_19.png" id="80_h5g7k"]
+[ext_resource type="Texture2D" uid="uid://ctwp1iewdr5xe" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_20.png" id="81_qd7bj"]
+[ext_resource type="Texture2D" uid="uid://ddr7chash17pp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_21.png" id="82_i1l03"]
+[ext_resource type="Texture2D" uid="uid://cnfhcy80h0wbf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_22.png" id="83_m1cmh"]
+[ext_resource type="Texture2D" uid="uid://cv5mpdruxr3o1" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_23.png" id="84_r8ccp"]
+[ext_resource type="Texture2D" uid="uid://drlcpxfhke33x" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_24.png" id="85_cgn77"]
+[ext_resource type="Texture2D" uid="uid://dhsdesb2smgkd" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_25.png" id="86_7wwf7"]
+[ext_resource type="Texture2D" uid="uid://bksgph6w20vqy" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_26.png" id="87_l5bu6"]
+[ext_resource type="Texture2D" uid="uid://ci63nobbuf8vw" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_27.png" id="88_p220o"]
+[ext_resource type="Texture2D" uid="uid://xev4brfteir7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_28.png" id="89_l31ej"]
+[ext_resource type="Texture2D" uid="uid://cabje3p4t5god" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_29.png" id="90_66giy"]
+[ext_resource type="Texture2D" uid="uid://c7lly3lf1ef4g" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_30.png" id="91_80phx"]
+[ext_resource type="Texture2D" uid="uid://csvbalxubmxdc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_31.png" id="92_tv4b6"]
+[ext_resource type="Texture2D" uid="uid://dm7dvh5tbryxm" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_32.png" id="93_3xr3l"]
+[ext_resource type="Texture2D" uid="uid://c1haysdeuralx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_33.png" id="94_tckeg"]
+[ext_resource type="Texture2D" uid="uid://dvfoir3m02sns" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_34.png" id="95_b21n8"]
+[ext_resource type="Texture2D" uid="uid://dmqq35p65mbsq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_35.png" id="96_uleop"]
+[ext_resource type="Texture2D" uid="uid://d3ubsuoofgg5b" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_36.png" id="97_hybf0"]
+[ext_resource type="Texture2D" uid="uid://bxqhgaeev4qic" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_37.png" id="98_het3d"]
+[ext_resource type="Texture2D" uid="uid://cum7h7kb8hcs5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_38.png" id="99_tb73d"]
+[ext_resource type="Texture2D" uid="uid://q7rfqkieocot" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_39.png" id="100_q3s0v"]
+[ext_resource type="Texture2D" uid="uid://juuk4aclj1k8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_40.png" id="101_egs3c"]
+[ext_resource type="Texture2D" uid="uid://bvwudrhfequf4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_41.png" id="102_t80hl"]
+[ext_resource type="Texture2D" uid="uid://derc4352wnomp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_42.png" id="103_66iga"]
+[ext_resource type="Texture2D" uid="uid://ctum22xokfn72" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_43.png" id="104_wdgge"]
+[ext_resource type="Texture2D" uid="uid://1urjkk6mpwwi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_44.png" id="105_h16mo"]
+[ext_resource type="Texture2D" uid="uid://blx8bupw4rlo2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_45.png" id="106_wpoxj"]
+[ext_resource type="Texture2D" uid="uid://bbqydxs6v87ce" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_46.png" id="107_7ce5x"]
+[ext_resource type="Texture2D" uid="uid://cldf5nuf4nvs6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_47.png" id="108_wro82"]
+[ext_resource type="Texture2D" uid="uid://l6gsj871ia0w" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_48.png" id="109_s1qoe"]
+[ext_resource type="Texture2D" uid="uid://cm0whkwvk4u8d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_49.png" id="110_sqkav"]
+[ext_resource type="Texture2D" uid="uid://bc8dh7a2wm7jb" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_50.png" id="111_p2frq"]
+[ext_resource type="Texture2D" uid="uid://bq7m8ai42hf60" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_51.png" id="112_57unm"]
+[ext_resource type="Texture2D" uid="uid://60uo8jpyiaio" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_52.png" id="113_2gp4c"]
+[ext_resource type="Texture2D" uid="uid://5hp6lswgo31s" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_53.png" id="114_k75c1"]
+[ext_resource type="Texture2D" uid="uid://finl4qkwc0j3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_54.png" id="115_y5gxp"]
+[ext_resource type="Texture2D" uid="uid://bhsbe5g3n3adc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_55.png" id="116_kytuh"]
+[ext_resource type="Texture2D" uid="uid://cwu2picd3yy0f" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_56.png" id="117_2g108"]
+[ext_resource type="Texture2D" uid="uid://blyph75lvsc5j" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_57.png" id="118_mpfc4"]
+[ext_resource type="Texture2D" uid="uid://putejt838pxe" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_58.png" id="119_fc22y"]
+[ext_resource type="Texture2D" uid="uid://ciy6fh77kvyu7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_59.png" id="120_t6v4b"]
+[ext_resource type="Texture2D" uid="uid://df67fg3slx3gu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_60.png" id="121_5v63k"]
+[ext_resource type="Texture2D" uid="uid://b0ajbc1qx055h" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_61.png" id="122_kkad6"]
+[ext_resource type="Texture2D" uid="uid://c8il4j3lkh3t3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_62.png" id="123_3bf5t"]
+[ext_resource type="Texture2D" uid="uid://bc8oyg5d6t5at" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_63.png" id="124_ejo3k"]
+[ext_resource type="Texture2D" uid="uid://bp0gn2avtyoj" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_64.png" id="125_ixhea"]
+[ext_resource type="Texture2D" uid="uid://6vot3livpypv" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_65.png" id="126_ah80v"]
+[ext_resource type="Texture2D" uid="uid://du6f8kvl4nhuh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_66.png" id="127_tjbxw"]
+[ext_resource type="Texture2D" uid="uid://bhm1sbh5qyiy0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_67.png" id="128_kjwg1"]
+[ext_resource type="Texture2D" uid="uid://cvj7fi2bcpnj7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_68.png" id="129_u2of3"]
+[ext_resource type="Texture2D" uid="uid://0jd1bqsge1tb" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_69.png" id="130_86vw1"]
+[ext_resource type="Texture2D" uid="uid://b4lxh3r34gt2u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_70.png" id="131_aapky"]
+[ext_resource type="Texture2D" uid="uid://cdp6bxn2agrii" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_71.png" id="132_udsfc"]
+[ext_resource type="Texture2D" uid="uid://bki5t5laidron" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/clock spinning time passes/CLOCKANIM_McJp_72.png" id="133_ph27t"]
+[ext_resource type="SpriteFrames" uid="uid://c4qgl2yf2m2dj" path="res://resource/spriteframes/head into town after choice 1/after kidbro death/clint lookup.tres" id="159_0w0sb"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o2qys"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_t7m8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0w0sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i75e6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_sc2gg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yejxo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_deu0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0vmk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3e07j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_j7431")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_megqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_i366c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3odb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_r8r1m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_iiiey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_i3wth")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 8.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_i0gxu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_g01yh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_4gbah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_40hxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xn51g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_viidf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gpxmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_e5sol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kf4xj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_0jspf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_i37ol")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tuv2i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_mobn6")
+}, {
+"duration": 6.0,
+"texture": ExtResource("14_jpio2")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qu0p7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("30_olio2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ntfnv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_8b052")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_gl4vu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_dop61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_75muw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_sg7lk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_gjv3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_3yd72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_vgge3")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yiicv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("62_gjv3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_3yd72")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_vgge3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_o5ojv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_y5ubw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_fpd11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_44us8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_shun1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_qu4f4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_hytyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_hxlto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_ri8ph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_ar38i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_x2faj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_eojm0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_f7wcq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_iqitx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_cmukf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_h5g7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_qd7bj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("82_i1l03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_m1cmh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_r8ccp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_cgn77")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_7wwf7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_l5bu6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_p220o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_l31ej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_66giy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_80phx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_tv4b6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_3xr3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_tckeg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_b21n8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_uleop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_hybf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_het3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_tb73d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_q3s0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_egs3c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_t80hl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_66iga")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_wdgge")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_h16mo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_wpoxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_7ce5x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_wro82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_s1qoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_sqkav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_p2frq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_57unm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_2gp4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_k75c1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_y5gxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_kytuh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_2g108")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_mpfc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_fc22y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_t6v4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_5v63k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("122_kkad6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("123_3bf5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("124_ejo3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("125_ixhea")
+}, {
+"duration": 1.0,
+"texture": ExtResource("126_ah80v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("127_tjbxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("128_kjwg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("129_u2of3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("130_86vw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("131_aapky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("132_udsfc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("133_ph27t")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o1nde"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_jii52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_iwdah")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_butxa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_il3i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_54bmd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_0kwtl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_cg1w3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_swpsw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_0m45n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_0t3xa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_55ste")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_dc772")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_yu1pe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_o5tpu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_aota5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_4w52s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_80a0r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_j8j1y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_h1t0y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_lqa1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_qbgs4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_4nood")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_brq5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_y6rex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_t5b0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_t7m8l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_0w0sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_i75e6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_sc2gg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_yejxo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_deu0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_0vmk1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_3e07j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_j7431")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_megqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_i366c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_3odb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_r8r1m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_iiiey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_i3wth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_olio2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_ntfnv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_8b052")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_gl4vu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_dop61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_75muw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_sg7lk")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AfterWomanKissSucess" type="AnimatedSprite2D" unique_id=1686540998]
+script = ExtResource("1_6x3e3")
+next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_o2qys"), SubResource("SpriteFrames_i0gxu"), SubResource("SpriteFrames_qu0p7"), SubResource("SpriteFrames_yiicv"), SubResource("SpriteFrames_o1nde"), ExtResource("159_0w0sb")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

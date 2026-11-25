@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dkooil8a8ueld"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_m8cwm"]
+[ext_resource type="Script" uid="uid://bq0ltjwp3w7of" path="res://scenes/saloon/go upstairs/rooms folder/first door/taking bath/taking_bath.gd" id="1_prk1w"]
 [ext_resource type="Texture2D" uid="uid://dgy87eympwpim" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/not shane in bath bathroom room 1/INBATHANIM_McJp_1.png" id="2_prk1w"]
 [ext_resource type="Texture2D" uid="uid://gj1vehkcysaq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/not shane in bath bathroom room 1/INBATHANIM_McJp_2.png" id="3_1b4pb"]
 [ext_resource type="Texture2D" uid="uid://ba3fv4xuxg4q4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/not shane in bath bathroom room 1/INBATHANIM_McJp_3.png" id="4_3cnve"]
@@ -44,6 +44,96 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("11_wwxir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
 }],
 "loop": 0,
 "name": &"default",
@@ -51,7 +141,7 @@ animations = [{
 }]
 
 [node name="TakingBath" type="AnimatedSprite2D" unique_id=1889226928]
-script = ExtResource("1_m8cwm")
+script = ExtResource("1_prk1w")
 next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
-sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ua18q"), SubResource("SpriteFrames_ua18q"), SubResource("SpriteFrames_ua18q"), SubResource("SpriteFrames_ua18q")])
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ua18q")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

@@ -1,0 +1,110 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b035s0a1mo5p1"]
+
+[ext_resource type="Texture2D" uid="uid://bd7kjd553wnbq" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_1.png" id="1_xc8c1"]
+[ext_resource type="Texture2D" uid="uid://stbmqcflt82y" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_2.png" id="2_nhwuj"]
+[ext_resource type="Texture2D" uid="uid://ckulks3v7qfnt" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_3.png" id="3_tgnjs"]
+[ext_resource type="Texture2D" uid="uid://bjovp71yowtq0" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_4.png" id="4_es1xj"]
+[ext_resource type="Texture2D" uid="uid://2tep3rutorff" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_5.png" id="5_0i14a"]
+[ext_resource type="Texture2D" uid="uid://cqqnas4hw2o3w" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_6.png" id="6_lx8ro"]
+[ext_resource type="Texture2D" uid="uid://cdhfbiq0lodbx" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_7.png" id="7_2acua"]
+[ext_resource type="Texture2D" uid="uid://bp424sax1yymv" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_8.png" id="8_jnon3"]
+[ext_resource type="Texture2D" uid="uid://b2dl843yp7pea" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_9.png" id="9_2lv6n"]
+[ext_resource type="Texture2D" uid="uid://dx420v07grl7h" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_10.png" id="10_g7dpu"]
+[ext_resource type="Texture2D" uid="uid://dvxbtukplurma" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_11.png" id="11_h3e0f"]
+[ext_resource type="Texture2D" uid="uid://c7cjiivpbmfro" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_12.png" id="12_rwhds"]
+[ext_resource type="Texture2D" uid="uid://d3crbdmlaxvw8" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_13.png" id="13_chp31"]
+[ext_resource type="Texture2D" uid="uid://pof31ucpnrgu" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_14.png" id="14_f6ck0"]
+[ext_resource type="Texture2D" uid="uid://c0ul070301786" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_15.png" id="15_adg8v"]
+[ext_resource type="Texture2D" uid="uid://cue4q6e4dbn23" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_16.png" id="16_dfm4o"]
+[ext_resource type="Texture2D" uid="uid://tcjv58lnk0l" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_17.png" id="17_w23uy"]
+[ext_resource type="Texture2D" uid="uid://dsgwehgnpvck" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_18.png" id="18_3o1wy"]
+[ext_resource type="Texture2D" uid="uid://biuh64h2x0e0w" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_19.png" id="19_15glu"]
+[ext_resource type="Texture2D" uid="uid://dxumdx8sc4lnk" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_20.png" id="20_cqas3"]
+[ext_resource type="Texture2D" uid="uid://hufmyhaufiyv" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_21.png" id="21_jbn0g"]
+[ext_resource type="Texture2D" uid="uid://hu1ecrsml8dh" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_22.png" id="22_w6lpg"]
+[ext_resource type="Texture2D" uid="uid://dv3rq44rpk5rk" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_23.png" id="23_v3u0i"]
+[ext_resource type="Texture2D" uid="uid://cywq7brwhb5wd" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_24.png" id="24_bx5kc"]
+[ext_resource type="Texture2D" uid="uid://fcwbj64h53jo" path="res://assets/animated cutscene/outside/vulture telegram being sent/VULTUREPOLESANIM_McJp_25.png" id="25_nmviw"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_xc8c1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_nhwuj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tgnjs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_es1xj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0i14a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_lx8ro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_2acua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jnon3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_2lv6n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_g7dpu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_h3e0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rwhds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_chp31")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_f6ck0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_adg8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_dfm4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_w23uy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_3o1wy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_15glu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_cqas3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_jbn0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_w6lpg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_v3u0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_bx5kc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_nmviw")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

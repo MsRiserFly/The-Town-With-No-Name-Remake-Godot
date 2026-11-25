@@ -1,0 +1,323 @@
+[gd_scene format=3 uid="uid://b4epy7060gdou"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_sathh"]
+[ext_resource type="Texture2D" uid="uid://cfj8jfwfsnuf5" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_1.png" id="2_gh13h"]
+[ext_resource type="SpriteFrames" uid="uid://b8ieam2hxq0tx" path="res://resource/spriteframes/outside/meanwhile/meanwhile.tres" id="2_iwmgq"]
+[ext_resource type="Texture2D" uid="uid://dmlrdfcdye0vl" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_2.png" id="3_q3miv"]
+[ext_resource type="Texture2D" uid="uid://c78lds6816jhg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_3.png" id="4_1rxrf"]
+[ext_resource type="Texture2D" uid="uid://r2s5i8830nol" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_4.png" id="5_fc1o2"]
+[ext_resource type="Texture2D" uid="uid://213au4pyhprl" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_5.png" id="6_smo7q"]
+[ext_resource type="Texture2D" uid="uid://cbmx1a6rnf8mk" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_6.png" id="7_udi0g"]
+[ext_resource type="Texture2D" uid="uid://d1lps76qqfnvw" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_7.png" id="8_cgtsq"]
+[ext_resource type="Texture2D" uid="uid://d177c0t4eenya" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_8.png" id="9_nq48i"]
+[ext_resource type="Texture2D" uid="uid://csojqvriep7b4" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_9.png" id="10_mpbqa"]
+[ext_resource type="Texture2D" uid="uid://xqqg4mhka36k" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_10.png" id="11_f8kwe"]
+[ext_resource type="Texture2D" uid="uid://ceari8g04culn" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_11.png" id="12_mkxpt"]
+[ext_resource type="Texture2D" uid="uid://cbvymb0hx36rb" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_12.png" id="13_pgco0"]
+[ext_resource type="Texture2D" uid="uid://duujnbq2te3ce" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_13.png" id="14_cfjoq"]
+[ext_resource type="Texture2D" uid="uid://bkp4m8v8iar8g" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_14.png" id="15_j01k1"]
+[ext_resource type="Texture2D" uid="uid://bhas7qujelffi" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_15.png" id="16_sf44q"]
+[ext_resource type="Texture2D" uid="uid://cgjehhgt4y23p" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_16.png" id="17_0mgqv"]
+[ext_resource type="Texture2D" uid="uid://ci1ofykus6gqq" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_17.png" id="18_5mbm1"]
+[ext_resource type="Texture2D" uid="uid://b8kn3v1yk0vdg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_18.png" id="19_f1xha"]
+[ext_resource type="Texture2D" uid="uid://b0e2725yedp2x" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_19.png" id="20_snhhu"]
+[ext_resource type="Texture2D" uid="uid://eeoisy57ltsh" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_20.png" id="21_nek6f"]
+[ext_resource type="Texture2D" uid="uid://c5xcsok8ywuvp" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_21.png" id="22_pfqka"]
+[ext_resource type="Texture2D" uid="uid://cri582q6316hs" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_22.png" id="23_5xp0i"]
+[ext_resource type="Texture2D" uid="uid://byq3r3gegk83x" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_23.png" id="24_id7ku"]
+[ext_resource type="Texture2D" uid="uid://bpo76pbwva6iv" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_24.png" id="25_jqpdl"]
+[ext_resource type="Texture2D" uid="uid://cuv87w1xmkyo4" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_25.png" id="26_85kud"]
+[ext_resource type="Texture2D" uid="uid://b2x7wag6pxxo1" path="res://assets/animated cutscene/evil/nasty ned/nasty ned riding the horse side view/ATHRIDESINANIM_26.png" id="27_tqqdy"]
+[ext_resource type="Texture2D" uid="uid://cu7fwqe4pbjdp" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_1.png" id="28_pfqka"]
+[ext_resource type="Texture2D" uid="uid://dwdvgydgty4dg" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_2.png" id="29_5xp0i"]
+[ext_resource type="Texture2D" uid="uid://f177o3f7fj7v" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_3.png" id="30_id7ku"]
+[ext_resource type="Texture2D" uid="uid://cp1bkodupc6ju" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_4.png" id="31_jqpdl"]
+[ext_resource type="Texture2D" uid="uid://cdhel1vrxr5wm" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_5.png" id="32_85kud"]
+[ext_resource type="Texture2D" uid="uid://ck5s4h4m8xwod" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_6.png" id="33_tqqdy"]
+[ext_resource type="Texture2D" uid="uid://l68ycvrahpmq" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_7.png" id="34_o8rry"]
+[ext_resource type="Texture2D" uid="uid://c0vvkicb3h16m" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_8.png" id="35_dn76q"]
+[ext_resource type="Texture2D" uid="uid://b3ft87nxp4kwy" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_9.png" id="36_if4fr"]
+[ext_resource type="Texture2D" uid="uid://qw7fgsiuxpse" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_10.png" id="37_gpfa1"]
+[ext_resource type="Texture2D" uid="uid://bo5u2k164o7qa" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_11.png" id="38_udmxd"]
+[ext_resource type="Texture2D" uid="uid://cajukuyij4iy7" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_12.png" id="39_qwpnk"]
+[ext_resource type="Texture2D" uid="uid://dvhwtenjwljyg" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_13.png" id="40_x6ker"]
+[ext_resource type="Texture2D" uid="uid://b381pe86ms5sa" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_14.png" id="41_hqhdi"]
+[ext_resource type="Texture2D" uid="uid://xot3akvncx35" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_15.png" id="42_pcw35"]
+[ext_resource type="Texture2D" uid="uid://dse66rdqbdhy5" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_16.png" id="43_2xngd"]
+[ext_resource type="Texture2D" uid="uid://gbi18b3hcmxf" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_17.png" id="44_1c0gt"]
+[ext_resource type="Texture2D" uid="uid://cllukg35lp555" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_18.png" id="45_ryvmw"]
+[ext_resource type="Texture2D" uid="uid://b5x7b32jmwqby" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_19.png" id="46_d8ggr"]
+[ext_resource type="Texture2D" uid="uid://hmc14tr7a0r2" path="res://assets/animated cutscene/evil/nasty ned/enemy riding to town/RIDEPASTSIGNANIM_McJp_20.png" id="47_vmgkh"]
+[ext_resource type="SpriteFrames" uid="uid://dphcjswdvse1x" path="res://resource/spriteframes/outside/back in town/back in town.tres" id="49_id7ku"]
+[ext_resource type="SpriteFrames" uid="uid://b035s0a1mo5p1" path="res://resource/spriteframes/outside/vulture sens telegraph.tres" id="50_jqpdl"]
+[ext_resource type="SpriteFrames" uid="uid://dnuinct43brvx" path="res://resource/spriteframes/outside/take telegraph.tres" id="51_85kud"]
+[ext_resource type="Texture2D" uid="uid://c18b8cor1o21b" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_1.png" id="52_21lv5"]
+[ext_resource type="Texture2D" uid="uid://2hujsltos6s5" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_2.png" id="53_v5je2"]
+[ext_resource type="Texture2D" uid="uid://o2std8ynu6vx" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_3.png" id="54_esci8"]
+[ext_resource type="Texture2D" uid="uid://ctrswmflkc5b8" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_4.png" id="55_nlqxt"]
+[ext_resource type="Texture2D" uid="uid://dxdk011wbiqr6" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_5.png" id="56_o18w8"]
+[ext_resource type="Texture2D" uid="uid://usrlwfqr8133" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_6.png" id="57_ytwlg"]
+[ext_resource type="Texture2D" uid="uid://deabnmtkwkxwc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_7.png" id="58_mylph"]
+[ext_resource type="Texture2D" uid="uid://bksu6s4e8hp2w" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_8.png" id="59_eln46"]
+[ext_resource type="Texture2D" uid="uid://cnv4dqahvq1pj" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_9.png" id="60_ni2ax"]
+[ext_resource type="Texture2D" uid="uid://ck6tfphfudgvt" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_10.png" id="61_b8nh7"]
+[ext_resource type="Texture2D" uid="uid://cd4jj30qkb0iv" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_11.png" id="62_o8t8b"]
+[ext_resource type="Texture2D" uid="uid://dbd2pto8i1eio" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_12.png" id="63_73eqc"]
+[ext_resource type="Texture2D" uid="uid://b8qflapth8fxg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_13.png" id="64_m4xqd"]
+[ext_resource type="Texture2D" uid="uid://bnjm7353l2q7o" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_14.png" id="65_snj2c"]
+[ext_resource type="Texture2D" uid="uid://dxmdp7gvoui0n" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_15.png" id="66_fswkn"]
+[ext_resource type="Texture2D" uid="uid://dit7kj0la7ru" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_16.png" id="67_3wjx1"]
+[ext_resource type="Texture2D" uid="uid://b7ulwmdvfyamb" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_17.png" id="68_i1jc7"]
+[ext_resource type="Texture2D" uid="uid://oy2sncw3cmnm" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_18.png" id="69_5lhem"]
+[ext_resource type="Texture2D" uid="uid://bm7v5nwngj8m6" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_19.png" id="70_w73h4"]
+[ext_resource type="Texture2D" uid="uid://blvncynuihau2" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_20.png" id="71_r7jj4"]
+[ext_resource type="Texture2D" uid="uid://fatyh65medcs" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_21.png" id="72_aub87"]
+[ext_resource type="Texture2D" uid="uid://dwfkm3ec4q2pd" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_22.png" id="73_2pihk"]
+[ext_resource type="Texture2D" uid="uid://dmmcpfdexjvy0" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_23.png" id="74_2rjms"]
+[ext_resource type="Texture2D" uid="uid://3wpexxlaabj5" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_24.png" id="75_id5bt"]
+[ext_resource type="Texture2D" uid="uid://cgkmpupt5o0jq" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_25.png" id="76_f2qfq"]
+[ext_resource type="SpriteFrames" uid="uid://b3m1kfwukqlo8" path="res://resource/spriteframes/outside/sherif explain to notshane.tres" id="77_esci8"]
+[ext_resource type="SpriteFrames" uid="uid://c0jmyx7x1vqa5" path="res://resource/spriteframes/outside/overhead duel.tres" id="77_v5je2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sathh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_gh13h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q3miv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_1rxrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_fc1o2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_smo7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_udi0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_cgtsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_nq48i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mpbqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_f8kwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_mkxpt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_pgco0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_cfjoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_j01k1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_sf44q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0mgqv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_5mbm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_f1xha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_snhhu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_nek6f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_pfqka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_5xp0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_id7ku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_jqpdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_85kud")
+}, {
+"duration": 12.0,
+"texture": ExtResource("27_tqqdy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o8rry"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("28_pfqka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_5xp0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_id7ku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_jqpdl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_85kud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_tqqdy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_o8rry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_dn76q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_if4fr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_gpfa1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_udmxd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_qwpnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_x6ker")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_hqhdi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_pcw35")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_2xngd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_1c0gt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_ryvmw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_d8ggr")
+}, {
+"duration": 6.0,
+"texture": ExtResource("47_vmgkh")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tqqdy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("52_21lv5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_v5je2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_esci8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_nlqxt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_o18w8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_ytwlg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_mylph")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_eln46")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_ni2ax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_b8nh7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_o8t8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_73eqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_m4xqd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_snj2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_fswkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_3wjx1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_i1jc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_5lhem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_w73h4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_r7jj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_aub87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_2pihk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_2rjms")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_id5bt")
+}, {
+"duration": 12.0,
+"texture": ExtResource("76_f2qfq")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="FirstNastyNed" type="AnimatedSprite2D" unique_id=649262596]
+script = ExtResource("1_sathh")
+next_scene_path = "res://scenes/enemies/nasty ned/nasty ned duel.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_iwmgq"), SubResource("SpriteFrames_sathh"), SubResource("SpriteFrames_o8rry"), ExtResource("49_id7ku"), ExtResource("50_jqpdl"), ExtResource("51_85kud"), SubResource("SpriteFrames_tqqdy"), ExtResource("77_esci8"), ExtResource("77_v5je2")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

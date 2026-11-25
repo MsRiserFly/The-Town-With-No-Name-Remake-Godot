@@ -1,0 +1,162 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dbu7r7mt1o0ry"]
+
+[ext_resource type="Texture2D" uid="uid://dt37u3carto7r" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_1.png" id="1_6kcv8"]
+[ext_resource type="Texture2D" uid="uid://djgh5v4egxbnm" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_2.png" id="2_gj2tw"]
+[ext_resource type="Texture2D" uid="uid://b7dtnp5ru03c" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_3.png" id="3_v5xp0"]
+[ext_resource type="Texture2D" uid="uid://by65xsxonlfqm" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_4.png" id="4_psx2d"]
+[ext_resource type="Texture2D" uid="uid://brirfvibggbac" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_5.png" id="5_nylap"]
+[ext_resource type="Texture2D" uid="uid://te823kd4087r" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_6.png" id="6_ro5he"]
+[ext_resource type="Texture2D" uid="uid://bik4skqef3olk" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_7.png" id="7_kx7x8"]
+[ext_resource type="Texture2D" uid="uid://dfyofas2k0vna" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_8.png" id="8_pkuqp"]
+[ext_resource type="Texture2D" uid="uid://e6jauuem0xg0" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_9.png" id="9_m5j0b"]
+[ext_resource type="Texture2D" uid="uid://jxmxmeyspwp" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_10.png" id="10_xt56s"]
+[ext_resource type="Texture2D" uid="uid://dry0uouaqbeum" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_11.png" id="11_3y7tm"]
+[ext_resource type="Texture2D" uid="uid://cfswir4ksf12v" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_12.png" id="12_a0fxw"]
+[ext_resource type="Texture2D" uid="uid://cdtxqlws52eqs" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_13.png" id="13_xl57w"]
+[ext_resource type="Texture2D" uid="uid://dium36ded6saw" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_14.png" id="14_wjc2q"]
+[ext_resource type="Texture2D" uid="uid://c1huugo8p8r7s" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_15.png" id="15_n1ca7"]
+[ext_resource type="Texture2D" uid="uid://cwlye3b6jpgqh" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_16.png" id="16_2lcgx"]
+[ext_resource type="Texture2D" uid="uid://yvoegf51p2l3" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_17.png" id="17_kuj4k"]
+[ext_resource type="Texture2D" uid="uid://c7r71k10o7im4" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_18.png" id="18_c0uey"]
+[ext_resource type="Texture2D" uid="uid://r8dfa7dvsl8u" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_19.png" id="19_nqgxj"]
+[ext_resource type="Texture2D" uid="uid://c6wjwip3autch" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_20.png" id="20_fsafy"]
+[ext_resource type="Texture2D" uid="uid://dyb0ucptg1n6q" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_21.png" id="21_cgf7n"]
+[ext_resource type="Texture2D" uid="uid://dnoysjc6eaib2" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_22.png" id="22_nja0d"]
+[ext_resource type="Texture2D" uid="uid://dsfgc5jao0765" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_23.png" id="23_23rly"]
+[ext_resource type="Texture2D" uid="uid://b1ffmn53u6buf" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_24.png" id="24_h2amp"]
+[ext_resource type="Texture2D" uid="uid://d3bsgsv0mbbjm" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_25.png" id="25_amn11"]
+[ext_resource type="Texture2D" uid="uid://cfkmevo4c75tv" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_26.png" id="26_xbrw4"]
+[ext_resource type="Texture2D" uid="uid://bva42kc67cm3" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_27.png" id="27_o33aj"]
+[ext_resource type="Texture2D" uid="uid://crewg4vpsqu4g" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_28.png" id="28_8nm54"]
+[ext_resource type="Texture2D" uid="uid://dmcff482useyn" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_29.png" id="29_psy5h"]
+[ext_resource type="Texture2D" uid="uid://dn253nq4cx2q6" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_30.png" id="30_yg8ei"]
+[ext_resource type="Texture2D" uid="uid://c1krap22iqytg" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_31.png" id="31_tcaa7"]
+[ext_resource type="Texture2D" uid="uid://df7wqcfjcymbh" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_32.png" id="32_x1mes"]
+[ext_resource type="Texture2D" uid="uid://dm5fkh6davb5n" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_33.png" id="33_c86kx"]
+[ext_resource type="Texture2D" uid="uid://clgh1pbhw2s5h" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_34.png" id="34_8xdm0"]
+[ext_resource type="Texture2D" uid="uid://dy2a70e1slb33" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_35.png" id="35_ehyi3"]
+[ext_resource type="Texture2D" uid="uid://cg41ve467afd6" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_36.png" id="36_e2v4r"]
+[ext_resource type="Texture2D" uid="uid://b740nafeieccr" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_37.png" id="37_au5jm"]
+[ext_resource type="Texture2D" uid="uid://cliw23hi51rng" path="res://assets/animated cutscene/notshane/notshane grave rotations/GRAVETILTANIM_McJp_38.png" id="38_2hrun"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6kcv8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_gj2tw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_v5xp0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_psx2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nylap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ro5he")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kx7x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pkuqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_m5j0b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xt56s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3y7tm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a0fxw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xl57w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_wjc2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_n1ca7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2lcgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_kuj4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_c0uey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_nqgxj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fsafy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_cgf7n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_nja0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_23rly")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_h2amp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_amn11")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_xbrw4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_o33aj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_8nm54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_psy5h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_yg8ei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_tcaa7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_x1mes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_c86kx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_8xdm0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ehyi3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_e2v4r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_au5jm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_2hrun")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

@@ -1,0 +1,90 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bvoh6bq32pqeg"]
+
+[ext_resource type="Texture2D" uid="uid://dekdpaeexfiqu" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_1.png" id="1_g7vj3"]
+[ext_resource type="Texture2D" uid="uid://dw53v5h6jrk54" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_2.png" id="2_tqdbb"]
+[ext_resource type="Texture2D" uid="uid://bvh35lphw37n1" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_3.png" id="3_bp0tm"]
+[ext_resource type="Texture2D" uid="uid://c4ppnkhsf8qdf" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_4.png" id="4_ti77p"]
+[ext_resource type="Texture2D" uid="uid://dsf8voyqkivvm" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_5.png" id="5_jbalo"]
+[ext_resource type="Texture2D" uid="uid://dsjryree3suus" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_6.png" id="6_qark1"]
+[ext_resource type="Texture2D" uid="uid://h0wxpmow5ta7" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_7.png" id="7_fbmsu"]
+[ext_resource type="Texture2D" uid="uid://x58yvlk0r8c0" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_8.png" id="8_psxln"]
+[ext_resource type="Texture2D" uid="uid://c03pmqys4q3g7" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_9.png" id="9_crws8"]
+[ext_resource type="Texture2D" uid="uid://br34683uhxe27" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_10.png" id="10_j6fyr"]
+[ext_resource type="Texture2D" uid="uid://c5orjinqhj65u" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_11.png" id="11_053ax"]
+[ext_resource type="Texture2D" uid="uid://dfq0s7xl6te66" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_12.png" id="12_17kfq"]
+[ext_resource type="Texture2D" uid="uid://b4278r4xp5b7i" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_13.png" id="13_fnp5p"]
+[ext_resource type="Texture2D" uid="uid://21s6jhvvyewd" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_14.png" id="14_5wgrk"]
+[ext_resource type="Texture2D" uid="uid://c63jwsckurf1r" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_15.png" id="15_an5vp"]
+[ext_resource type="Texture2D" uid="uid://tw1td68bymf1" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_16.png" id="16_2wmub"]
+[ext_resource type="Texture2D" uid="uid://cnhlb6wucmk7h" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_17.png" id="17_qry03"]
+[ext_resource type="Texture2D" uid="uid://djqq6joyroxjh" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_18.png" id="18_t5yg4"]
+[ext_resource type="Texture2D" uid="uid://d1va416c4bqhn" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_19.png" id="19_6byqf"]
+[ext_resource type="Texture2D" uid="uid://misdr88jgcth" path="res://assets/animated cutscene/outside/lincoln mr diablo/MRDIABLOANIM_McJp_20.png" id="20_4rik5"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_g7vj3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tqdbb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bp0tm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ti77p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_jbalo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_qark1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fbmsu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_psxln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_crws8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_j6fyr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_053ax")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_17kfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_fnp5p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_5wgrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_an5vp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_2wmub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_qry03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_t5yg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6byqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_4rik5")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

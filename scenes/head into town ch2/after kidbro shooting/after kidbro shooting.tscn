@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_hxofu"]
 [ext_resource type="SpriteFrames" uid="uid://c4qgl2yf2m2dj" path="res://resource/spriteframes/head into town after choice 1/after kidbro death/clint lookup.tres" id="2_dxtr0"]
-[ext_resource type="SpriteFrames" uid="uid://c0a3230ahkx5h" path="res://resource/spriteframes/head into town after choice 1/after kidbro death/mr diablo lincoln.tres" id="3_dxtr0"]
+[ext_resource type="SpriteFrames" uid="uid://bvoh6bq32pqeg" path="res://resource/spriteframes/outside/lincoln move.tres" id="3_yuuw2"]
 
 [node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=354270952]
 script = ExtResource("1_hxofu")
 next_scene_path = "res://scenes/wherenow.tscn"
-sprite_array = Array[SpriteFrames]([ExtResource("2_dxtr0"), ExtResource("3_dxtr0")])
+sprite_array = Array[SpriteFrames]([ExtResource("2_dxtr0"), ExtResource("3_yuuw2")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

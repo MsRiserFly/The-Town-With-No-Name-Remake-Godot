@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://de6rkk7ylygpn"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_ri76q"]
+[ext_resource type="Texture2D" uid="uid://dnf7y1okjaeld" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_1.png" id="2_vot5t"]
+[ext_resource type="Texture2D" uid="uid://b6tm4y065ayts" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_2.png" id="3_ynq2n"]
+[ext_resource type="Texture2D" uid="uid://di1plax5gobih" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_3.png" id="4_3noru"]
+[ext_resource type="Texture2D" uid="uid://i13a2eafdrgd" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_4.png" id="5_xt8vk"]
+[ext_resource type="Texture2D" uid="uid://bldgaqnvwrlr0" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_5.png" id="6_hvv17"]
+[ext_resource type="Texture2D" uid="uid://6ernk1esxy10" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_6.png" id="7_04pws"]
+[ext_resource type="Texture2D" uid="uid://crf5r22mry6bk" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_7.png" id="8_bvbvo"]
+[ext_resource type="Texture2D" uid="uid://bektvmx1bqr47" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_8.png" id="9_yugmf"]
+[ext_resource type="Texture2D" uid="uid://co5o8x2durw6s" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_9.png" id="10_oqr23"]
+[ext_resource type="Texture2D" uid="uid://phd5s3ac78tr" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_10.png" id="11_geq0a"]
+[ext_resource type="Texture2D" uid="uid://bhudhg2pkhhxj" path="res://assets/animated cutscene/saloon packed folder/going to rooms packed folder/going to room 2 middle door/INTOMIDROOMANIM_McJp_11.png" id="12_lw4vi"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ri76q"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_vot5t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ynq2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3noru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xt8vk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_hvv17")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_04pws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_bvbvo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yugmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_oqr23")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_geq0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lw4vi")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="GoingToMiddleDoor" type="AnimatedSprite2D" unique_id=279104966]
+script = ExtResource("1_ri76q")
+next_scene_path = "res://scenes/saloon/go upstairs/rooms folder/middle door/knifer to left.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ri76q")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

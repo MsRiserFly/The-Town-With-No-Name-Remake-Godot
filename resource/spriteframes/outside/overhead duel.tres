@@ -1,0 +1,73 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c0jmyx7x1vqa5"]
+
+[ext_resource type="Texture2D" uid="uid://cwm1ldl345i2p" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_1.png" id="1_jo206"]
+[ext_resource type="Texture2D" uid="uid://blfpupx7fu2on" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_2.png" id="2_p82qr"]
+[ext_resource type="Texture2D" uid="uid://c24its0gi0r26" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_3.png" id="3_5dfn2"]
+[ext_resource type="Texture2D" uid="uid://25ypohpl5n2v" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_4.png" id="4_hf10f"]
+[ext_resource type="Texture2D" uid="uid://b0pdsh1oluaa3" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_5.png" id="5_iddei"]
+[ext_resource type="Texture2D" uid="uid://cnq8we1l4buyt" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_6.png" id="6_yr7h4"]
+[ext_resource type="Texture2D" uid="uid://y3r7quykerl2" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_7.png" id="7_wivp1"]
+[ext_resource type="Texture2D" uid="uid://2dvlwbwm2b6k" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_8.png" id="8_pqvrj"]
+[ext_resource type="Texture2D" uid="uid://c3580cy3ik3bt" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_9.png" id="9_myrio"]
+[ext_resource type="Texture2D" uid="uid://dj0hblgg3aphe" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_10.png" id="10_sk670"]
+[ext_resource type="Texture2D" uid="uid://c0vqgkeenxgmk" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_11.png" id="11_5c2db"]
+[ext_resource type="Texture2D" uid="uid://dwnwgqvr80j0s" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_12.png" id="12_y1785"]
+[ext_resource type="Texture2D" uid="uid://ffjejqpj5bgi" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_13.png" id="13_iuatq"]
+[ext_resource type="Texture2D" uid="uid://bddkpq60cfyxc" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_14.png" id="14_6al3l"]
+[ext_resource type="Texture2D" uid="uid://befbn0h1rs655" path="res://assets/animated cutscene/outside/prepering for duel/OVERHEADDUELANIM_McJp_15.png" id="15_kcpt4"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jo206")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_p82qr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5dfn2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_hf10f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_iddei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_yr7h4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wivp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_pqvrj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_myrio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sk670")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5c2db")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y1785")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_iuatq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_6al3l")
+}, {
+"duration": 12.0,
+"texture": ExtResource("15_kcpt4")
+}, {
+"duration": 12.0,
+"texture": ExtResource("15_kcpt4")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]

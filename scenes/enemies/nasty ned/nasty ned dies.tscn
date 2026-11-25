@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://b80omeksypsd4"]
+
+[ext_resource type="Script" uid="uid://djcwo1kafmx7" path="res://scenes/enemies/nasty ned/nasty_ned_dies.gd" id="1_p00rg"]
+[ext_resource type="Texture2D" uid="uid://dom5lgxbcuqkn" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_1.png" id="2_p00rg"]
+[ext_resource type="Texture2D" uid="uid://ddmo6ghe24nxi" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_2.png" id="3_1fb1g"]
+[ext_resource type="Texture2D" uid="uid://crdcqixnrged0" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_3.png" id="4_5m1o3"]
+[ext_resource type="Texture2D" uid="uid://bp064fsd6sht1" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_4.png" id="5_auaux"]
+[ext_resource type="Texture2D" uid="uid://cptq5qjlagnf8" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_5.png" id="6_23grj"]
+[ext_resource type="Texture2D" uid="uid://rnq6tfptkr8j" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_6.png" id="7_0g6pe"]
+[ext_resource type="Texture2D" uid="uid://ctroca8qc6b7i" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_7.png" id="8_tsybd"]
+[ext_resource type="Texture2D" uid="uid://4p8noiotdkdn" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_8.png" id="9_ym8ym"]
+[ext_resource type="Texture2D" uid="uid://c2oskbdteturj" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_9.png" id="10_4ty8c"]
+[ext_resource type="Texture2D" uid="uid://be7e2pkx7tom6" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_10.png" id="11_iiosd"]
+[ext_resource type="Texture2D" uid="uid://668xk8chlb8h" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_11.png" id="12_a3to6"]
+[ext_resource type="Texture2D" uid="uid://c8ur6rn67afcq" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_12.png" id="13_xwd38"]
+[ext_resource type="Texture2D" uid="uid://devr1de14xa2j" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_13.png" id="14_7i5in"]
+[ext_resource type="Texture2D" uid="uid://jwvgkxq4kvce" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_14.png" id="15_4auef"]
+[ext_resource type="Texture2D" uid="uid://bdb3w64vao2rj" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_15.png" id="16_a8y7x"]
+[ext_resource type="Texture2D" uid="uid://dff6mf84e755l" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_16.png" id="17_wrfrf"]
+[ext_resource type="Texture2D" uid="uid://dufs10rclsggg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_17.png" id="18_r26ww"]
+[ext_resource type="Texture2D" uid="uid://cbqcwlafd87if" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_18.png" id="19_nrh83"]
+[ext_resource type="Texture2D" uid="uid://cm2yits8ogsbc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_19.png" id="20_f7r1x"]
+[ext_resource type="Texture2D" uid="uid://c6kqx87gy4ilc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_20.png" id="21_hj31c"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jx8te"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_p00rg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1fb1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_5m1o3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_auaux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_23grj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0g6pe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tsybd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ym8ym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4ty8c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_iiosd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a3to6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_xwd38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7i5in")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_4auef")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_a8y7x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wrfrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_r26ww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_nrh83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_f7r1x")
+}, {
+"duration": 24.0,
+"texture": ExtResource("21_hj31c")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 4.0
+}]
+
+[node name="NastyNedDies" type="AnimatedSprite2D" unique_id=408670665]
+script = ExtResource("1_p00rg")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_jx8te")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://wa5qljean4re"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_tvq27"]
+[ext_resource type="Texture2D" uid="uid://c8x2shahqw4b7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_1.png" id="2_4rckt"]
+[ext_resource type="Texture2D" uid="uid://36ksxm01oo4w" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_2.png" id="3_suk2l"]
+[ext_resource type="Texture2D" uid="uid://dbnmnkv4pngns" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_3.png" id="4_nn2on"]
+[ext_resource type="Texture2D" uid="uid://lkt0pui4vi0m" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_4.png" id="5_gmnmx"]
+[ext_resource type="Texture2D" uid="uid://btcpcy26feh2i" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_5.png" id="6_sol7r"]
+[ext_resource type="Texture2D" uid="uid://b48d1f5dit64m" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_6.png" id="7_3o803"]
+[ext_resource type="Texture2D" uid="uid://cvf83o6tbs7ck" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_7.png" id="8_oliub"]
+[ext_resource type="Texture2D" uid="uid://cekkog6fbsgug" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_8.png" id="9_y0t6v"]
+[ext_resource type="Texture2D" uid="uid://bhx31yu6yn0qq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_9.png" id="10_2ijnr"]
+[ext_resource type="Texture2D" uid="uid://d2bgy4keskye0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_10.png" id="11_5mb3k"]
+[ext_resource type="Texture2D" uid="uid://dl3qk4kd3q1xd" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_11.png" id="12_3oasy"]
+[ext_resource type="Texture2D" uid="uid://pu48xxieqvk2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_12.png" id="13_6sjc7"]
+[ext_resource type="Texture2D" uid="uid://cip7me3lwq2u5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_13.png" id="14_obuqo"]
+[ext_resource type="Texture2D" uid="uid://10d1rtcv1e75" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_14.png" id="15_jefpx"]
+[ext_resource type="Texture2D" uid="uid://d3wq48hj4t26m" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_15.png" id="16_ubdxg"]
+[ext_resource type="Texture2D" uid="uid://owke7bi6u7l4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_16.png" id="17_8270h"]
+[ext_resource type="Texture2D" uid="uid://b7xsbw2bwi1oq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_17.png" id="18_t0r1q"]
+[ext_resource type="Texture2D" uid="uid://b5i014ows2qi4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_18.png" id="19_8gumt"]
+[ext_resource type="Texture2D" uid="uid://cufijtewhq8ax" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_19.png" id="20_jx1bl"]
+[ext_resource type="Texture2D" uid="uid://dy7k5e6yymt3j" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_20.png" id="21_trd8v"]
+[ext_resource type="Texture2D" uid="uid://d3sn3uc3lpuf8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_21.png" id="22_0kv0e"]
+[ext_resource type="Texture2D" uid="uid://htadhxaqs27e" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_22.png" id="23_xdefu"]
+[ext_resource type="Texture2D" uid="uid://e2887unhjbxc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_23.png" id="24_7tyn4"]
+[ext_resource type="Texture2D" uid="uid://3euomojgl8wi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_24.png" id="25_ieaw8"]
+[ext_resource type="Texture2D" uid="uid://jfxl80ai1t1p" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_25.png" id="26_0fxqg"]
+[ext_resource type="Texture2D" uid="uid://boahfx42rkl50" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_26.png" id="27_nl1k0"]
+[ext_resource type="Texture2D" uid="uid://cleyl44yr20bl" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_27.png" id="28_nhyia"]
+[ext_resource type="Texture2D" uid="uid://ckoael8174pm4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_28.png" id="29_pi38m"]
+[ext_resource type="Texture2D" uid="uid://cslhilivj4a1u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_29.png" id="30_rgdkx"]
+[ext_resource type="Texture2D" uid="uid://28ykyb8th62s" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_30.png" id="31_wgtst"]
+[ext_resource type="Texture2D" uid="uid://d1t8br4i7lsk" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_31.png" id="32_r337l"]
+[ext_resource type="Texture2D" uid="uid://bcro1ojamimfu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_32.png" id="33_xct13"]
+[ext_resource type="Texture2D" uid="uid://d2n8gddym7qkq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_33.png" id="34_i6dm3"]
+[ext_resource type="Texture2D" uid="uid://dgheqskypw0kj" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_34.png" id="35_swecf"]
+[ext_resource type="Texture2D" uid="uid://b1qt3h2sk50t0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/assasin dies isaac dies/THROWERDIEANIM_McJp_35.png" id="36_g5uwm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_4rckt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_suk2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_nn2on")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gmnmx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_sol7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3o803")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_oliub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_y0t6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2ijnr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5mb3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_3oasy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_6sjc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_obuqo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_jefpx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ubdxg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_8270h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_t0r1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_8gumt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_jx1bl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_trd8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_0kv0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_xdefu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_7tyn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ieaw8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_0fxqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_nl1k0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nhyia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_pi38m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_rgdkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_wgtst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_r337l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_xct13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_i6dm3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_swecf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_g5uwm")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=2038903243]
+script = ExtResource("1_tvq27")
+next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

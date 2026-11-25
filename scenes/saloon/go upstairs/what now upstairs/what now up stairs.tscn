@@ -46,6 +46,7 @@ shape = SubResource("RectangleShape2D_o2qys")
 [node name="3 middle door" type="Area2D" parent="." unique_id=1228962663]
 position = Vector2(730, 405)
 script = ExtResource("2_qu0p7")
+next_choiced_scene = "uid://de6rkk7ylygpn"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="3 middle door" unique_id=263170121]
@@ -55,6 +56,7 @@ shape = SubResource("RectangleShape2D_qu0p7")
 [node name="4 last foor" type="Area2D" parent="." unique_id=113653769]
 position = Vector2(730, 488)
 script = ExtResource("2_qu0p7")
+next_choiced_scene = "uid://d4f6pt27kp8mw"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="4 last foor" unique_id=2093497602]

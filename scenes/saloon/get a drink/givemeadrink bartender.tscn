@@ -60,6 +60,78 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("9_24cu2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5l5a0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_esfml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_h1f8h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_83vb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dkwgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ffgxb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ups20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_24cu2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5l5a0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_esfml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_h1f8h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_83vb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dkwgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ffgxb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ups20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_24cu2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_5l5a0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_esfml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_h1f8h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_83vb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dkwgw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ffgxb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ups20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_24cu2")
 }],
 "loop": 1,
 "name": &"default",
@@ -157,5 +229,5 @@ animations = [{
 [node name="GivemeadrinkBartender" type="AnimatedSprite2D" unique_id=1118609873]
 script = ExtResource("1_a6amh")
 next_scene_path = "res://scenes/saloon/get a drink/notshane qte drink.tscn"
-sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_avp11"), SubResource("SpriteFrames_5l5a0")])
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_6pdbi"), SubResource("SpriteFrames_avp11"), SubResource("SpriteFrames_5l5a0")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

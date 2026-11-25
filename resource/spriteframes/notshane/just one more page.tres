@@ -1,0 +1,102 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dr4qm17jkrwpl"]
+
+[ext_resource type="Texture2D" uid="uid://cyql6y4nqawf8" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_1.png" id="1_jr1f3"]
+[ext_resource type="Texture2D" uid="uid://cy35gse63c02m" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_2.png" id="2_yhtny"]
+[ext_resource type="Texture2D" uid="uid://y7m7h5rwov2y" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_3.png" id="3_ishjo"]
+[ext_resource type="Texture2D" uid="uid://bffjmlkcm06ch" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_4.png" id="4_te65v"]
+[ext_resource type="Texture2D" uid="uid://c0r56d4jbnlhf" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_5.png" id="5_efapb"]
+[ext_resource type="Texture2D" uid="uid://bmojn420tso7i" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_6.png" id="6_g23yf"]
+[ext_resource type="Texture2D" uid="uid://cb5whqi3p54wp" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_7.png" id="7_xbtj5"]
+[ext_resource type="Texture2D" uid="uid://ch4sp0xosvin4" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_8.png" id="8_dt2h0"]
+[ext_resource type="Texture2D" uid="uid://c6ouqt678ffxr" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_9.png" id="9_cvtkq"]
+[ext_resource type="Texture2D" uid="uid://clmclu3kb2drs" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_10.png" id="10_cch7e"]
+[ext_resource type="Texture2D" uid="uid://dpmwv5bjf5q1g" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_11.png" id="11_oyija"]
+[ext_resource type="Texture2D" uid="uid://cw6qf6xdnsgnh" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_12.png" id="12_jfq57"]
+[ext_resource type="Texture2D" uid="uid://cgffr0082ao5g" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_13.png" id="13_r73bf"]
+[ext_resource type="Texture2D" uid="uid://cmf0n6a6vnw2j" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_14.png" id="14_13m7h"]
+[ext_resource type="Texture2D" uid="uid://vi1r1wdfnvdm" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_15.png" id="15_qa5eb"]
+[ext_resource type="Texture2D" uid="uid://d5v1sxsaryr6" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_16.png" id="16_xt26w"]
+[ext_resource type="Texture2D" uid="uid://c8rhotfpntmtl" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_17.png" id="17_3q604"]
+[ext_resource type="Texture2D" uid="uid://huen10artk2h" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_18.png" id="18_bw8so"]
+[ext_resource type="Texture2D" uid="uid://bltmm16ka43h7" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_19.png" id="19_43jte"]
+[ext_resource type="Texture2D" uid="uid://coxsvdcas1mhx" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_20.png" id="20_gdrfg"]
+[ext_resource type="Texture2D" uid="uid://ck5rq2f8gbcb3" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_21.png" id="21_3v387"]
+[ext_resource type="Texture2D" uid="uid://cq1b454admype" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_22.png" id="22_eh6yh"]
+[ext_resource type="Texture2D" uid="uid://ywqj7ug6ihp" path="res://assets/animated cutscene/notshane/notshane death one more page book/FERGSHOTANIM_23.png" id="23_e4isn"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jr1f3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_yhtny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ishjo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_te65v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_efapb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_g23yf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_xbtj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_dt2h0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_cvtkq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_cch7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_oyija")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_jfq57")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_r73bf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_13m7h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_qa5eb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xt26w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_3q604")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_bw8so")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_43jte")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_gdrfg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_3v387")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_eh6yh")
+}, {
+"duration": 6.0,
+"texture": ExtResource("23_e4isn")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]

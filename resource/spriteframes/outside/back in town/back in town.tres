@@ -1,0 +1,98 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dphcjswdvse1x"]
+
+[ext_resource type="Texture2D" uid="uid://bg1abmmw2lc8k" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_1.png" id="1_6wa41"]
+[ext_resource type="Texture2D" uid="uid://dwuqrajjtif80" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_2.png" id="2_eeqgt"]
+[ext_resource type="Texture2D" uid="uid://bxu5a8k26woj" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_3.png" id="3_hai6d"]
+[ext_resource type="Texture2D" uid="uid://dparw233gtrck" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_4.png" id="4_4mjim"]
+[ext_resource type="Texture2D" uid="uid://bd0ewrq5bprkf" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_5.png" id="5_ys0y1"]
+[ext_resource type="Texture2D" uid="uid://dbcfscyr68q5g" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_6.png" id="6_06lnf"]
+[ext_resource type="Texture2D" uid="uid://b74oasa4w51lb" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_7.png" id="7_yrhys"]
+[ext_resource type="Texture2D" uid="uid://bmf617s2hvtva" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_8.png" id="8_yxmwc"]
+[ext_resource type="Texture2D" uid="uid://c802551tloe1h" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_9.png" id="9_e04d8"]
+[ext_resource type="Texture2D" uid="uid://bvwqjx8vrh30" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_10.png" id="10_hprka"]
+[ext_resource type="Texture2D" uid="uid://c584sve4vd0kh" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_11.png" id="11_ywvxk"]
+[ext_resource type="Texture2D" uid="uid://mgemb3un2h3k" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_12.png" id="12_fuc0l"]
+[ext_resource type="Texture2D" uid="uid://cqnr3ehm2hiag" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_13.png" id="13_rk71e"]
+[ext_resource type="Texture2D" uid="uid://gi0mm35rtdo" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_14.png" id="14_88fx6"]
+[ext_resource type="Texture2D" uid="uid://wp6w75mlumwa" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_15.png" id="15_ogd1e"]
+[ext_resource type="Texture2D" uid="uid://j24h8w28p5wo" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_16.png" id="16_aov0q"]
+[ext_resource type="Texture2D" uid="uid://dr8u3gy526se0" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_17.png" id="17_7ac7g"]
+[ext_resource type="Texture2D" uid="uid://cqqg2aex3gjfo" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_18.png" id="18_1xdl4"]
+[ext_resource type="Texture2D" uid="uid://b5p28oywa5lvc" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_19.png" id="19_qtbw1"]
+[ext_resource type="Texture2D" uid="uid://d0gr7nkip7mog" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_20.png" id="20_fwjk6"]
+[ext_resource type="Texture2D" uid="uid://cb0yh1g2wbdon" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_21.png" id="21_pq2r6"]
+[ext_resource type="Texture2D" uid="uid://dx55xgecejf4m" path="res://assets/animated cutscene/outside/back in town/BACKINTOWNANIM_McJp_22.png" id="22_pbaqr"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6wa41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_eeqgt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hai6d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4mjim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ys0y1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_06lnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_yrhys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_yxmwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_e04d8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_hprka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ywvxk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_fuc0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_rk71e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_88fx6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ogd1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_aov0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_7ac7g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1xdl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_qtbw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fwjk6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_pq2r6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_pbaqr")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

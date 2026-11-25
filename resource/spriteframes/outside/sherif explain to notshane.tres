@@ -1,0 +1,106 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://b3m1kfwukqlo8"]
+
+[ext_resource type="Texture2D" uid="uid://c511iqrr2uxxm" path="res://assets/animated cutscene/outside/short guy explaining duel rules/DUELRULESANIM_McJp_1.png" id="1_3tq0j"]
+[ext_resource type="Texture2D" uid="uid://6piar00mpih5" path="res://assets/animated cutscene/outside/short guy explaining duel rules/DUELRULESANIM_McJp_2.png" id="2_3tjas"]
+[ext_resource type="Texture2D" uid="uid://cqvdyqmcxak7l" path="res://assets/animated cutscene/outside/short guy explaining duel rules/DUELRULESANIM_McJp_3.png" id="3_q4si7"]
+[ext_resource type="Texture2D" uid="uid://dlbdxf52eg8fn" path="res://assets/animated cutscene/outside/short guy explaining duel rules/DUELRULESANIM_McJp_4.png" id="4_llel0"]
+[ext_resource type="Texture2D" uid="uid://btx3bebfn5exy" path="res://assets/animated cutscene/outside/short guy explaining duel rules/DUELRULESANIM_McJp_5.png" id="5_0ethl"]
+[ext_resource type="Texture2D" uid="uid://cnt8w53i3acx1" path="res://assets/animated cutscene/outside/short guy explaining duel rules/DUELRULESANIM_McJp_6.png" id="6_1g3ti"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3tq0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3tjas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q4si7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_llel0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0ethl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1g3ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3tq0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3tjas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q4si7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_llel0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0ethl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1g3ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3tq0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3tjas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q4si7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_llel0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0ethl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1g3ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3tq0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3tjas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q4si7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_llel0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0ethl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1g3ti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_3tq0j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3tjas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_q4si7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_llel0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0ethl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1g3ti")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

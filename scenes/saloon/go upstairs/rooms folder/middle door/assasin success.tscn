@@ -1,0 +1,172 @@
+[gd_scene format=3 uid="uid://5cfdbt1cpo7a"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_lhulf"]
+[ext_resource type="Texture2D" uid="uid://cficuhmv31nfc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_1.png" id="2_lkx73"]
+[ext_resource type="Texture2D" uid="uid://cwsx6afbedwvo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_2.png" id="3_b40tt"]
+[ext_resource type="Texture2D" uid="uid://c62ojsf22sim2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_3.png" id="4_35q1e"]
+[ext_resource type="Texture2D" uid="uid://cl2omkv2k8yab" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_4.png" id="5_r3ov6"]
+[ext_resource type="Texture2D" uid="uid://b0kit5ujsvprd" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_5.png" id="6_bw01w"]
+[ext_resource type="Texture2D" uid="uid://r7qie54ytdkg" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_6.png" id="7_78hp7"]
+[ext_resource type="Texture2D" uid="uid://cbxadkcwbyge7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_7.png" id="8_ektok"]
+[ext_resource type="Texture2D" uid="uid://igrfslc83k4m" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_8.png" id="9_kabxp"]
+[ext_resource type="Texture2D" uid="uid://clv2jdxc40w8l" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_9.png" id="10_ivgl6"]
+[ext_resource type="Texture2D" uid="uid://4vhlehy6qcmx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_10.png" id="11_uqfu6"]
+[ext_resource type="Texture2D" uid="uid://c8gpg3s5w46c" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_11.png" id="12_cl5tn"]
+[ext_resource type="Texture2D" uid="uid://c1mgjkj5q0jj3" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_12.png" id="13_0v1yy"]
+[ext_resource type="Texture2D" uid="uid://cyhogvpvvhl82" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_13.png" id="14_13q4g"]
+[ext_resource type="Texture2D" uid="uid://cn0u8rfosxwmo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_14.png" id="15_fprbs"]
+[ext_resource type="Texture2D" uid="uid://c0o1at68bdo6l" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_15.png" id="16_l8skv"]
+[ext_resource type="Texture2D" uid="uid://bpx38ret1wiss" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_16.png" id="17_tpt83"]
+[ext_resource type="Texture2D" uid="uid://cn53fnqmldqac" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_17.png" id="18_ppamq"]
+[ext_resource type="Texture2D" uid="uid://cmd1b674kbj04" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_18.png" id="19_6kimh"]
+[ext_resource type="Texture2D" uid="uid://dstow5x5phwyh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_19.png" id="20_nwc4m"]
+[ext_resource type="Texture2D" uid="uid://bubnditum6mv4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_20.png" id="21_b2eis"]
+[ext_resource type="Texture2D" uid="uid://ck6dsidgynbwa" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_21.png" id="22_d1ymo"]
+[ext_resource type="Texture2D" uid="uid://bng6goo86jws6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_22.png" id="23_1jjr0"]
+[ext_resource type="Texture2D" uid="uid://ci740e7jopj7o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_23.png" id="24_720yj"]
+[ext_resource type="Texture2D" uid="uid://blhutj5qtduwe" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_24.png" id="25_rko43"]
+[ext_resource type="Texture2D" uid="uid://etxecimcjvbu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_25.png" id="26_727eb"]
+[ext_resource type="Texture2D" uid="uid://cpdhkgbal4s0o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_26.png" id="27_vsha2"]
+[ext_resource type="Texture2D" uid="uid://bojvkvnb3u4q5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_27.png" id="28_ejk6a"]
+[ext_resource type="Texture2D" uid="uid://dawrnwn43se8t" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_28.png" id="29_uaeoq"]
+[ext_resource type="Texture2D" uid="uid://d1qhbtbq8sevr" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_29.png" id="30_ypf3q"]
+[ext_resource type="Texture2D" uid="uid://6yovwecymxlo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_30.png" id="31_ygexq"]
+[ext_resource type="Texture2D" uid="uid://d1rq1v6sbyrkh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_31.png" id="32_xxsni"]
+[ext_resource type="Texture2D" uid="uid://cjfwan1pe8ri2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_32.png" id="33_l5bx4"]
+[ext_resource type="Texture2D" uid="uid://ciysbcstxc7fe" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_33.png" id="34_1x3yw"]
+[ext_resource type="Texture2D" uid="uid://cqadjjrd80rho" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_34.png" id="35_fysrr"]
+[ext_resource type="Texture2D" uid="uid://ch03rsbllpgnf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_35.png" id="36_pm8k2"]
+[ext_resource type="Texture2D" uid="uid://2dr0qnsfb7go" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_36.png" id="37_6pi0c"]
+[ext_resource type="Texture2D" uid="uid://dh0bb8cj6v1js" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 2 middle door/knife from left killing player/LEFTSPLATTERANIM_McJp_37.png" id="38_feacs"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_r4j23"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_lkx73")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_b40tt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_35q1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_r3ov6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_bw01w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_78hp7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ektok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_kabxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ivgl6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_uqfu6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_cl5tn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_0v1yy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_13q4g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_fprbs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_l8skv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_tpt83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ppamq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6kimh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_nwc4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_b2eis")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_d1ymo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_1jjr0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_720yj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_rko43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_727eb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_vsha2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ejk6a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_uaeoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_ypf3q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_ygexq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_xxsni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_l5bx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_1x3yw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_fysrr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_pm8k2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_6pi0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_feacs")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=799459184]
+script = ExtResource("1_lhulf")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_r4j23")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="Label" type="Label" parent="." unique_id=1308988560]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "Game Over"

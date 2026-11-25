@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://bedlpl5sjq1gk"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_m8x5r"]
+[ext_resource type="Texture2D" uid="uid://q2ynrb5vxees" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_1.png" id="2_vd6yo"]
+[ext_resource type="Texture2D" uid="uid://ifbyge5ovpg5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_2.png" id="3_k0g3w"]
+[ext_resource type="Texture2D" uid="uid://cm17ehrdiigrf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_3.png" id="4_jln26"]
+[ext_resource type="Texture2D" uid="uid://c22vmwjpyfcrp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_4.png" id="5_ke6jm"]
+[ext_resource type="Texture2D" uid="uid://d35lpnc3qgrtb" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_5.png" id="6_6dip8"]
+[ext_resource type="Texture2D" uid="uid://bol6foh322hpu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_6.png" id="7_psy8d"]
+[ext_resource type="Texture2D" uid="uid://bwe1a4v8ksokh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_7.png" id="8_tu7w4"]
+[ext_resource type="Texture2D" uid="uid://vv0lkindin3r" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_8.png" id="9_bwcqk"]
+[ext_resource type="Texture2D" uid="uid://g6j54aerdoon" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_9.png" id="10_vkmq7"]
+[ext_resource type="Texture2D" uid="uid://dckfhmngjjj5o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_10.png" id="11_qmsvv"]
+[ext_resource type="Texture2D" uid="uid://8lkln1q8i533" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_11.png" id="12_ri8vq"]
+[ext_resource type="Texture2D" uid="uid://cogrrm17s63ck" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_12.png" id="13_plfi7"]
+[ext_resource type="Texture2D" uid="uid://mmgtn10dguaw" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_13.png" id="14_t2il3"]
+[ext_resource type="Texture2D" uid="uid://g0ryktxnq5uy" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_14.png" id="15_jmkre"]
+[ext_resource type="Texture2D" uid="uid://bx6qdo453ipk8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_15.png" id="16_0ujn2"]
+[ext_resource type="Texture2D" uid="uid://bm6yuwfaq1fok" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_16.png" id="17_s2hgg"]
+[ext_resource type="Texture2D" uid="uid://j53df54illm7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_17.png" id="18_x7rbo"]
+[ext_resource type="Texture2D" uid="uid://c8n4bpjxqsmvo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_18.png" id="19_5bijd"]
+[ext_resource type="Texture2D" uid="uid://ro0w0mfxkuut" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_19.png" id="20_0av0d"]
+[ext_resource type="Texture2D" uid="uid://b13lnobdnpubu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_20.png" id="21_1vfqq"]
+[ext_resource type="Texture2D" uid="uid://brkac5m1vatn4" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_21.png" id="22_vosmu"]
+[ext_resource type="Texture2D" uid="uid://rh2qllvoxygo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_22.png" id="23_pfc87"]
+[ext_resource type="Texture2D" uid="uid://die6yknsdks8d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_23.png" id="24_v4jr1"]
+[ext_resource type="Texture2D" uid="uid://2bjyh2iq62tq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_24.png" id="25_mjacb"]
+[ext_resource type="Texture2D" uid="uid://xao3wdnp751w" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_25.png" id="26_6sgg7"]
+[ext_resource type="Texture2D" uid="uid://ca432873jcpff" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_26.png" id="27_bdkkh"]
+[ext_resource type="Texture2D" uid="uid://buvymnn3bxr3q" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_27.png" id="28_xabjx"]
+[ext_resource type="Texture2D" uid="uid://fxsf5dvp6uo2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_28.png" id="29_4a5cw"]
+[ext_resource type="Texture2D" uid="uid://bdsim2q2velnc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_29.png" id="30_aimir"]
+[ext_resource type="Texture2D" uid="uid://dkta6sm8dl0d7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_30.png" id="31_flgcg"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_vd6yo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_k0g3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jln26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ke6jm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6dip8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_psy8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_tu7w4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bwcqk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vkmq7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_qmsvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ri8vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_plfi7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_t2il3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_jmkre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_0ujn2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_s2hgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_x7rbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_5bijd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_0av0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_1vfqq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_vosmu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_pfc87")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_v4jr1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_mjacb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_6sgg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_bdkkh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_xabjx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_4a5cw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_aimir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_flgcg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=368737674]
+script = ExtResource("1_m8x5r")
+next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

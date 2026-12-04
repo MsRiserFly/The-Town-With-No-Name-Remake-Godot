@@ -27,6 +27,7 @@ because for it to be included it requires setting menu, cuz the art itself is re
 
 # ai parts
 - fade to black transition written by gemeni (idk about shaders)
+- animated cutscene sprite was implemented with help of ai
 
 # open source
 you can use, share, edit, do whatever you want with the code

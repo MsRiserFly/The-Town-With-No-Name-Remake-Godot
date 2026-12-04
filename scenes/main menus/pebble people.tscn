@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://wl1ymkq10h1q"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://script/custom_classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_u3wj8"]
+[ext_resource type="SpriteFrames" uid="uid://djfu4yee2w28r" path="res://scenes/main menus/pebble people.tres" id="2_u3wj8"]
+
+[node name="AnimatedCutsceneSprite2D_with_transition" type="AnimatedSprite2D" unique_id=1382588423]
+script = ExtResource("1_u3wj8")
+sprite_array = Array[SpriteFrames]([ExtResource("2_u3wj8")])
+metadata/_custom_type_script = "uid://ufi4lln7jkoy"

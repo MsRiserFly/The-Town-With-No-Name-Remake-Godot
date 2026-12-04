@@ -1,31 +1,38 @@
 [gd_scene format=3 uid="uid://chd82p7b3doca"]
 
 [ext_resource type="Texture2D" uid="uid://jtdgi3toqedp" path="res://assets/animated cutscene/main menu/OPTSGN2.png" id="1_5rrw7"]
-[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_5rrw7"]
+[ext_resource type="Script" uid="uid://ou320bhoq42g" path="res://script/autosave progress/load autosave progression.gd" id="3_kc3as"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_l3twd"]
-[ext_resource type="Animation" uid="uid://bnyyku7dwgq20" path="res://resource/animationplayer/transition black to color.res" id="4_kc3as"]
-[ext_resource type="PackedScene" uid="uid://s06gedxnavu3" path="res://scenes/transition scene/amiga transition canvas layer.tscn" id="4_l3twd"]
+[ext_resource type="Script" uid="uid://du0c0ep8klm2d" path="res://scenes/main menus/full_credits.gd" id="4_l3twd"]
+[ext_resource type="Script" uid="uid://duu4ualvye2h6" path="res://script/custom_classes/interactive examine area2d/Interactive Examine area2d custom class.gd" id="5_kc3as"]
+[ext_resource type="AudioStream" uid="uid://b5rhfaxp11hux" path="res://assets/audio/voice/pebble people/pebble cry.ogg" id="6_b4ghp"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("1_5rrw7")
-}],
-"loop": 1,
-"name": &"default",
-"speed": 5.0
-}]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(323, 117.5)
 
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_kc3as"]
-_data = {
-&"transition black to color": ExtResource("4_kc3as")
-}
+[node name="TextureRect" type="TextureRect" unique_id=1157358188]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_5rrw7")
 
-[node name="MainMenu2NoCredit" type="AnimatedSprite2D" unique_id=825512706]
-sprite_frames = SubResource("SpriteFrames_qetgx")
-script = ExtResource("2_5rrw7")
-metadata/_custom_type_script = "uid://c5nni5thhfeew"
+[node name="continue" type="Area2D" parent="." unique_id=315815229]
+script = ExtResource("3_kc3as")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="continue" unique_id=1922673266]
+position = Vector2(174.5, 151.25)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="Label" type="Label" parent="continue" unique_id=1771095626]
+offset_left = 23.0
+offset_top = 102.0
+offset_right = 94.0
+offset_bottom = 125.0
+theme_override_font_sizes/font_size = 69
+text = "Continue"
+metadata/_edit_use_anchors_ = true
 
 [node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=189623489]
 script = ExtResource("3_l3twd")
@@ -33,13 +40,24 @@ next_choiced_scene = "uid://1mbo0us4qoub"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=39558310]
-polygon = PackedVector2Array(-51, -77, -55, -42, 101, -24, 112, -70)
+position = Vector2(614, 215)
+polygon = PackedVector2Array(-218, -131, -239, -25, 321, 30, 358, -114)
+
+[node name="Full credits" type="Area2D" parent="." unique_id=1250567737]
+script = ExtResource("4_l3twd")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Full credits" unique_id=1653794334]
+polygon = PackedVector2Array(359, 309, 344, 409, 864, 544, 898, 412)
+
+[node name="pebble2 people cry" type="Area2D" parent="." unique_id=794707297]
+script = ExtResource("5_kc3as")
+audio_file = ExtResource("6_b4ghp")
+
+[node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="pebble2 people cry" unique_id=1063637736]
+polygon = PackedVector2Array(543, 535, 502, 550, 495, 570, 471, 584, 456, 608, 465, 622, 489, 624, 498, 621, 490, 635, 502, 641, 535, 646, 551, 635, 539, 614, 532, 609, 531, 596, 517, 585, 503, 579, 528, 580, 539, 577, 544, 549)
+
+[node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="pebble2 people cry" unique_id=796089589]
+polygon = PackedVector2Array(616, 577, 608, 586, 586, 586, 563, 601, 553, 623, 563, 634, 595, 635, 636, 633, 645, 615, 636, 601, 652, 597, 656, 582, 644, 569, 627, 567)
 
 [node name="no collision for now" type="Node" parent="." unique_id=1112148872]
-
-[node name="CanvasLayer" parent="." unique_id=261963564 instance=ExtResource("4_l3twd")]
-
-[node name="AnimationPlayer" type="AnimationPlayer" parent="CanvasLayer" unique_id=1854590572]
-root_node = NodePath("../..")
-libraries/ = SubResource("AnimationLibrary_kc3as")
-autoplay = &"transition black to color"

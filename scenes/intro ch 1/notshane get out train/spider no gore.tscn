@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dhlgxb8sj5vea"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_ao20v"]
+[ext_resource type="SpriteFrames" uid="uid://b243wy75w1y7y" path="res://resource/spriteframes/intro ch1/notshane step on spider/step on spider no gore sprite.tres" id="2_um2vo"]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1254284681]
+script = ExtResource("1_ao20v")
+next_scene_path = "res://scenes/intro ch 1/say old timer what place is this/after shane gets out of train before credit.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_um2vo")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

@@ -55,6 +55,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		print(index_sprite_array)
 
 func _on_sprite_array_finished():
-	print("parent empty sprite array finished")
+	#print("parent empty sprite array finished")
 	if next_scene_path:
 		get_tree().change_scene_to_file(next_scene_path)
+	else:
+		push_error("wait there is no next scene path GAME CANT PROGRESS")

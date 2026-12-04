@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cu1ayweroh3o5"]
+
+[ext_resource type="Script" uid="uid://cwarpva5jsbgp" path="res://scenes/intro ch 1/say old timer what place is this/after_shane_gets_out_of_train_before_credit.gd" id="1_d6qou"]
+[ext_resource type="SpriteFrames" uid="uid://cmv0rdfk237a1" path="res://resource/spriteframes/intro ch1/notshane talking to oldtimer.tres" id="2_ggi12"]
+[ext_resource type="SpriteFrames" uid="uid://47vo4olmh75m" path="res://resource/spriteframes/intro ch1/old timer talking.tres" id="3_447w6"]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1879391441]
+script = ExtResource("1_d6qou")
+next_scene_path = "res://scenes/intro ch 1/credit.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_ggi12"), ExtResource("3_447w6")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

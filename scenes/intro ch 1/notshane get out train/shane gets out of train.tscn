@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://b750npbc750p4"]
-
-[ext_resource type="Script" uid="uid://djnx7p5w5vwy8" path="res://scenes/intro ch 1/notshane get out train/shane_gets_out_of_train_extended_script.gd" id="1_dhjg3"]
-
-[node name="ShaneGetsOutOfTrain" type="AnimatedSprite2D" unique_id=712121268]
-script = ExtResource("1_dhjg3")
-next_scene_path = "res://scenes/intro ch 1/say old timer what place is this/after shane gets out of train.tscn"
-metadata/_custom_type_script = "uid://kqmllgwb70pj"

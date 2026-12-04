@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bti72hf8jqjh6"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_rt6kq"]
+[ext_resource type="SpriteFrames" uid="uid://dmvmiq6pinojb" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/online interactive.tres" id="2_cnke0"]
+[ext_resource type="SpriteFrames" uid="uid://chs1nkc4837mg" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/delta 4 interactive.tres" id="3_14xj4"]
+[ext_resource type="SpriteFrames" uid="uid://cqmutx364nqls" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/town with no name title vertical join.tres" id="4_537p7"]
+[ext_resource type="SpriteFrames" uid="uid://b50vhquswu2h0" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/from an idea.tres" id="5_phc7r"]
+[ext_resource type="SpriteFrames" uid="uid://c6nlmlv1w0ejw" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/characterisation 2.tres" id="6_66yet"]
+[ext_resource type="SpriteFrames" uid="uid://cfxwo58sxecbx" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/characterisation.tres" id="7_yfhyl"]
+[ext_resource type="SpriteFrames" uid="uid://u2ossnmurtys" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/music by jester.tres" id="8_qe2x6"]
+[ext_resource type="SpriteFrames" uid="uid://inj2sonqe8fm" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/technincal director.tres" id="9_ujeli"]
+[ext_resource type="SpriteFrames" uid="uid://b421y7qo5aie4" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/executive producer.tres" id="10_ru2mw"]
+[ext_resource type="SpriteFrames" uid="uid://beygjxvsdig1a" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/producer.tres" id="11_av7av"]
+[ext_resource type="SpriteFrames" uid="uid://vojtlr5v1div" path="res://resource/spriteframes/intro ch1/notshane after getting out credits/animated and riected.tres" id="12_cgda4"]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1545160259]
+script = ExtResource("1_rt6kq")
+next_scene_path = "res://scenes/intro ch 1/choice menu/where_now_intro.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_cnke0"), ExtResource("3_14xj4"), ExtResource("4_537p7"), ExtResource("5_phc7r"), ExtResource("6_66yet"), ExtResource("7_yfhyl"), ExtResource("8_qe2x6"), ExtResource("9_ujeli"), ExtResource("10_ru2mw"), ExtResource("11_av7av"), ExtResource("12_cgda4")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

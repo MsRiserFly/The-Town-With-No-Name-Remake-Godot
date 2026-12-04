@@ -4,6 +4,8 @@ enum NotShane_Hygine {Smelly,Clean}
 
 @export var Current_notshane_hygine : NotShane_Hygine
 
+## This is for save section
+@export_file("*.tscn") var last_checkpoint
 
 enum Kill_progression { ##enum used for progressing the story and enemies come for you
 	First_Kill,##refers to evil eb's little brother

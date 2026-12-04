@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://b88c2iw7irs15"]
+
+[ext_resource type="Script" uid="uid://bc64rqln5c7bg" path="res://script/transition/amiga_transition.gd" id="1_a4bvs"]
+[ext_resource type="Material" uid="uid://buiakw5gq35t0" path="res://resource/shader/new_shader_material.tres" id="1_bta6n"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=1701811847]
+process_mode = 3
+layer = 5
+script = ExtResource("1_a4bvs")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=2051743508]
+material = ExtResource("1_bta6n")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0, 0, 0, 1)

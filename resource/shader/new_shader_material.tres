@@ -1,0 +1,7 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://buiakw5gq35t0"]
+
+[ext_resource type="Shader" uid="uid://5nabjrn0wjsx" path="res://script/shader/fade to black amiga.gdshader" id="1_xepf2"]
+
+[resource]
+shader = ExtResource("1_xepf2")
+shader_parameter/fade_progress = 0.0

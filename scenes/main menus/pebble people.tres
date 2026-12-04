@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://djfu4yee2w28r"]
+
+[ext_resource type="Texture2D" uid="uid://b7hti3s5nsrl4" path="res://assets/animated cutscene/main menu/PEBBLEPEOPLE.png" id="1_2dt4l"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 4.0,
+"texture": ExtResource("1_2dt4l")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

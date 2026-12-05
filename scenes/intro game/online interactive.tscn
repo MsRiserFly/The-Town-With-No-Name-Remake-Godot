@@ -1,0 +1,297 @@
+[gd_scene format=3 uid="uid://cxea0rgla7qic"]
+
+[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://script/custom_classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_upxe6"]
+[ext_resource type="Texture2D" uid="uid://ddebaj7shi12a" path="res://assets/animated cutscene/misc/online interactive/ONLINE_01.png" id="2_wbt03"]
+[ext_resource type="Texture2D" uid="uid://dbhaboxa4s3v3" path="res://assets/animated cutscene/misc/online interactive/ONLINE_02.png" id="3_7d0od"]
+[ext_resource type="Texture2D" uid="uid://vs0ixdwvt51v" path="res://assets/animated cutscene/misc/online interactive/ONLINE_03.png" id="4_cxc2m"]
+[ext_resource type="Texture2D" uid="uid://cqywylrdpsmq4" path="res://assets/animated cutscene/misc/online interactive/ONLINE_04.png" id="5_1j3hu"]
+[ext_resource type="Texture2D" uid="uid://d4k6xbqfg5tgt" path="res://assets/animated cutscene/misc/online interactive/ONLINE_05.png" id="6_i3uti"]
+[ext_resource type="Texture2D" uid="uid://iwmls3tg2h8j" path="res://assets/animated cutscene/misc/online interactive/ONLINE_06.png" id="7_gork5"]
+[ext_resource type="Texture2D" uid="uid://pava46fnmwig" path="res://assets/animated cutscene/misc/online interactive/ONLINE_07.png" id="8_3nrab"]
+[ext_resource type="Texture2D" uid="uid://c7ke4swxfc6ac" path="res://assets/animated cutscene/misc/online interactive/ONLINE_08.png" id="9_3r8rx"]
+[ext_resource type="Texture2D" uid="uid://dt5qerc3x3n2o" path="res://assets/animated cutscene/misc/online interactive/ONLINE_09.png" id="10_msnnh"]
+[ext_resource type="Texture2D" uid="uid://djkq0yycbgs5y" path="res://assets/animated cutscene/misc/online interactive/ONLINE_10.png" id="11_5g0ku"]
+[ext_resource type="Texture2D" uid="uid://h8qklkqi1oj5" path="res://assets/animated cutscene/misc/online interactive/ONLINE_11.png" id="12_0yok1"]
+[ext_resource type="Texture2D" uid="uid://duaq2yutvaj00" path="res://assets/animated cutscene/misc/online interactive/ONLINE_12.png" id="13_s8o2g"]
+[ext_resource type="Texture2D" uid="uid://c7ibvxdvynd61" path="res://assets/animated cutscene/misc/online interactive/ONLINE_13.png" id="14_5eh5q"]
+[ext_resource type="Texture2D" uid="uid://dmh7q5a0mbqfs" path="res://assets/animated cutscene/misc/online interactive/ONLINE_14.png" id="15_y4nsb"]
+[ext_resource type="Texture2D" uid="uid://dfaapjmb2sxev" path="res://assets/animated cutscene/misc/online interactive/ONLINE_15.png" id="16_52u0e"]
+[ext_resource type="Texture2D" uid="uid://t260lpdkv1fh" path="res://assets/animated cutscene/misc/online interactive/ONLINE_16.png" id="17_ydec2"]
+[ext_resource type="Texture2D" uid="uid://crb31031s2hqt" path="res://assets/animated cutscene/misc/online interactive/ONLINE_17.png" id="18_45tw2"]
+[ext_resource type="Texture2D" uid="uid://dsxqkgyevdsvx" path="res://assets/animated cutscene/misc/online interactive/ONLINE_18.png" id="19_48wet"]
+[ext_resource type="Texture2D" uid="uid://bw7cd6prqch0g" path="res://assets/animated cutscene/misc/online interactive/ONLINE_19.png" id="20_s8wd4"]
+[ext_resource type="Texture2D" uid="uid://h6csj8vcdigq" path="res://assets/animated cutscene/misc/online interactive/ONLINE_20.png" id="21_uppoa"]
+[ext_resource type="Texture2D" uid="uid://dory6pi4ve4xn" path="res://assets/animated cutscene/misc/online interactive/ONLINE_21.png" id="22_5grb8"]
+[ext_resource type="Texture2D" uid="uid://cda8l8isisey0" path="res://assets/animated cutscene/misc/online interactive/ONLINE_22.png" id="23_gqb0n"]
+[ext_resource type="Texture2D" uid="uid://b7di3dsehic1w" path="res://assets/animated cutscene/misc/online interactive/ONLINE_23.png" id="24_ah7qp"]
+[ext_resource type="Texture2D" uid="uid://o202bcmup8g4" path="res://assets/animated cutscene/misc/online interactive/ONLINE_24.png" id="25_ftvud"]
+[ext_resource type="Texture2D" uid="uid://bo27wflcvyn5d" path="res://assets/animated cutscene/misc/online interactive/ONLINE_25.png" id="26_8co7b"]
+[ext_resource type="Texture2D" uid="uid://c20lrosiadf0e" path="res://assets/animated cutscene/misc/online interactive/ONLINE_26.png" id="27_ececg"]
+[ext_resource type="Texture2D" uid="uid://ymne435gswup" path="res://assets/animated cutscene/misc/online interactive/ONLINE_27.png" id="28_dubun"]
+[ext_resource type="Texture2D" uid="uid://bbpualaq3ga0t" path="res://assets/animated cutscene/misc/online interactive/ONLINE_28.png" id="29_b0jww"]
+[ext_resource type="Texture2D" uid="uid://bfdnftd31s7ay" path="res://assets/animated cutscene/misc/online interactive/ONLINE_29.png" id="30_43o48"]
+[ext_resource type="Texture2D" uid="uid://hyht6ce2vs43" path="res://assets/animated cutscene/misc/online interactive/ONLINE_30.png" id="31_8a3ab"]
+[ext_resource type="Texture2D" uid="uid://ctipvssfhul8w" path="res://assets/animated cutscene/misc/online interactive/ONLINE_31.png" id="32_16ab3"]
+[ext_resource type="Texture2D" uid="uid://dns4u0mht6wb8" path="res://assets/animated cutscene/misc/online interactive/ONLINE_32.png" id="33_knu80"]
+[ext_resource type="Texture2D" uid="uid://bf5v4qu3x0vx1" path="res://assets/animated cutscene/misc/online interactive/ONLINE_33.png" id="34_5c1d6"]
+[ext_resource type="Texture2D" uid="uid://bdw20mkcxf75h" path="res://assets/animated cutscene/misc/online interactive/ONLINE_34.png" id="35_orx44"]
+[ext_resource type="Texture2D" uid="uid://tsatd2hfinj0" path="res://assets/animated cutscene/misc/online interactive/ONLINE_35.png" id="36_nphql"]
+[ext_resource type="Texture2D" uid="uid://co6svad28x6fo" path="res://assets/animated cutscene/misc/online interactive/ONLINE_36.png" id="37_411a8"]
+[ext_resource type="Texture2D" uid="uid://18cytb1rb2fe" path="res://assets/animated cutscene/misc/online interactive/ONLINE_37.png" id="38_uynl8"]
+[ext_resource type="Texture2D" uid="uid://dcey22ih7gsio" path="res://assets/animated cutscene/misc/online interactive/ONLINE_38.png" id="39_tqmay"]
+[ext_resource type="Texture2D" uid="uid://dt0y45xfaj2av" path="res://assets/animated cutscene/misc/online interactive/ONLINE_39.png" id="40_oh17m"]
+[ext_resource type="Texture2D" uid="uid://de7tdfd87vip0" path="res://assets/animated cutscene/misc/online interactive/ONLINE_40.png" id="41_xbbl8"]
+[ext_resource type="Texture2D" uid="uid://d2nm5uy4naja1" path="res://assets/animated cutscene/misc/online interactive/ONLINE_41.png" id="42_q17cb"]
+[ext_resource type="Texture2D" uid="uid://cq258otusayib" path="res://assets/animated cutscene/misc/online interactive/ONLINE_42.png" id="43_jwr1o"]
+[ext_resource type="Texture2D" uid="uid://bipqhrt06seg6" path="res://assets/animated cutscene/misc/online interactive/ONLINE_43.png" id="44_2ydkm"]
+[ext_resource type="Texture2D" uid="uid://ylxjihfxru3o" path="res://assets/animated cutscene/misc/online interactive/ONLINE_44.png" id="45_kuebv"]
+[ext_resource type="Texture2D" uid="uid://cwaqb4oovgp0v" path="res://assets/animated cutscene/misc/online interactive/ONLINE_45.png" id="46_51qxy"]
+[ext_resource type="Texture2D" uid="uid://beoweoc4ke5f7" path="res://assets/animated cutscene/misc/online interactive/ONLINE_46.png" id="47_4res6"]
+[ext_resource type="Texture2D" uid="uid://gqq8ma3aw4ld" path="res://assets/animated cutscene/misc/online interactive/ONLINE_47.png" id="48_6dttl"]
+[ext_resource type="Texture2D" uid="uid://yaruw1uunw23" path="res://assets/animated cutscene/misc/online interactive/ONLINE_48.png" id="49_db1hq"]
+[ext_resource type="Texture2D" uid="uid://y5a3y48eh1qq" path="res://assets/animated cutscene/misc/online interactive/ONLINE_49.png" id="50_mwxeo"]
+[ext_resource type="Texture2D" uid="uid://bw65wa80nfihk" path="res://assets/animated cutscene/misc/online interactive/ONLINE_50.png" id="51_nukjc"]
+[ext_resource type="Texture2D" uid="uid://c0rx0x2anuo23" path="res://assets/animated cutscene/misc/online interactive/ONLINE_51.png" id="52_1sqor"]
+[ext_resource type="Texture2D" uid="uid://duvbyubetku6" path="res://assets/animated cutscene/misc/online interactive/ONLINE_52.png" id="53_koel2"]
+[ext_resource type="Texture2D" uid="uid://co6odg6ou8r70" path="res://assets/animated cutscene/misc/online interactive/ONLINE_53.png" id="54_qfc34"]
+[ext_resource type="Texture2D" uid="uid://c80pt8towvh00" path="res://assets/animated cutscene/misc/online interactive/ONLINE_54.png" id="55_jc6rk"]
+[ext_resource type="Texture2D" uid="uid://my88to5tknqu" path="res://assets/animated cutscene/misc/online interactive/ONLINE_55.png" id="56_idg0m"]
+[ext_resource type="Texture2D" uid="uid://vxti3mfd7e1v" path="res://assets/animated cutscene/misc/online interactive/ONLINE_56.png" id="57_se5my"]
+[ext_resource type="Texture2D" uid="uid://c8l6e6774slvb" path="res://assets/animated cutscene/misc/online interactive/ONLINE_57.png" id="58_eqinr"]
+[ext_resource type="Texture2D" uid="uid://behsw8fcydkrs" path="res://assets/animated cutscene/misc/online interactive/ONLINE_58.png" id="59_umc36"]
+[ext_resource type="Texture2D" uid="uid://g78pyt11rh45" path="res://assets/animated cutscene/misc/online interactive/ONLINE_59.png" id="60_hnv7o"]
+[ext_resource type="Texture2D" uid="uid://dwoasr02k2p3w" path="res://assets/animated cutscene/misc/online interactive/ONLINE_60.png" id="61_bmd2m"]
+[ext_resource type="Texture2D" uid="uid://co25lfrmh2p5h" path="res://assets/animated cutscene/misc/online interactive/ONLINE_61.png" id="62_q8b76"]
+[ext_resource type="Texture2D" uid="uid://dueobcwuh1fpw" path="res://assets/animated cutscene/misc/online interactive/ONLINE_62.png" id="63_i4fc7"]
+[ext_resource type="Texture2D" uid="uid://cf15ypd76mmj8" path="res://assets/animated cutscene/misc/online interactive/ONLINE_63.png" id="64_xvrgm"]
+[ext_resource type="Texture2D" uid="uid://5dmahp0v3nj2" path="res://assets/animated cutscene/misc/online interactive/ONLINE_64.png" id="65_upag2"]
+[ext_resource type="Texture2D" uid="uid://dgrkixa0jompm" path="res://assets/animated cutscene/misc/online interactive/ONLINE_65.png" id="66_f6cfq"]
+[ext_resource type="Texture2D" uid="uid://dhdj33b47msot" path="res://assets/animated cutscene/misc/online interactive/ONLINE_66.png" id="67_qufux"]
+[ext_resource type="Texture2D" uid="uid://ek8u80rs0rlx" path="res://assets/animated cutscene/misc/online interactive/ONLINE_67.png" id="68_o7mum"]
+[ext_resource type="Texture2D" uid="uid://pahpngru2edd" path="res://assets/animated cutscene/misc/online interactive/ONLINE_68.png" id="69_seuql"]
+[ext_resource type="Texture2D" uid="uid://fobquwby1lsw" path="res://assets/animated cutscene/misc/online interactive/ONLINE_69.png" id="70_yb305"]
+[ext_resource type="Texture2D" uid="uid://be1scmujdapy1" path="res://assets/animated cutscene/misc/online interactive/ONLINE_70.png" id="71_38qti"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wbt03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_7d0od")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_cxc2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_1j3hu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_i3uti")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gork5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3nrab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_3r8rx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_msnnh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_5g0ku")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_0yok1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_s8o2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_5eh5q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_y4nsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_52u0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_ydec2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_45tw2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_48wet")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_s8wd4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_uppoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_5grb8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_gqb0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_ah7qp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ftvud")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_8co7b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ececg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_dubun")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_b0jww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_43o48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_8a3ab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_16ab3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_knu80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_5c1d6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_orx44")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_nphql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_411a8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_uynl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_tqmay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_oh17m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_xbbl8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_q17cb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_jwr1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_2ydkm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_kuebv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_51qxy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_4res6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_6dttl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_db1hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_mwxeo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_nukjc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_1sqor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_koel2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_qfc34")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_jc6rk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_idg0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_se5my")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_eqinr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_umc36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_hnv7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_bmd2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_q8b76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_i4fc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_xvrgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_upag2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_f6cfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_qufux")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_o7mum")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_seuql")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_yb305")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_38qti")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_with_transition" type="AnimatedSprite2D" unique_id=523273451]
+script = ExtResource("1_upxe6")
+next_scene_path = "res://scenes/intro game/delta 4 interactive.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://ufi4lln7jkoy"

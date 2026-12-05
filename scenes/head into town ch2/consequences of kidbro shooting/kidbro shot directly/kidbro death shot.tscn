@@ -4,4 +4,5 @@
 
 [node name="KidbroDeathShot" type="AnimatedSprite2D" unique_id=1652121437]
 script = ExtResource("1_0dtrx")
+next_scene_path = "res://scenes/head into town ch2/after kidbro shooting/after kidbro shooting.tscn"
 metadata/_custom_type_script = "uid://bu532j6njksdf"

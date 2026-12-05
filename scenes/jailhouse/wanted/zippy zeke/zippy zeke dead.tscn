@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://jcec815cayc3"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_fqfxo"]
+[ext_resource type="Texture2D" uid="uid://owmhpff8t44e" path="res://assets/animated cutscene/jailhouse/wa zippy zeke dead/XWANTEDZIPPYZEKE_McJp_1.png" id="2_cd446"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("2_cd446")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=416594305]
+script = ExtResource("1_fqfxo")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

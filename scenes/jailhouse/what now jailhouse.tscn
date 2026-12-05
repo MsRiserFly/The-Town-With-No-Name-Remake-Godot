@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://da1dmmu0skecj"]
+
+[ext_resource type="Texture2D" uid="uid://crkkqu0nqdevx" path="res://assets/animated cutscene/jailhouse/what now/WHATNOW_005_McJp_1.png" id="1_wpppm"]
+[ext_resource type="Script" uid="uid://d1b835tebbiqt" path="res://scenes/saloon/what now/out_in_street.gd" id="2_k8dow"]
+[ext_resource type="Script" uid="uid://bxeqa7sng0xi0" path="res://scenes/jailhouse/checkout jail gallery.gd" id="3_k8dow"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(630, 96)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_k8dow"]
+size = Vector2(630, 166)
+
+[node name="TextureRect" type="TextureRect" unique_id=1363772797]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_wpppm")
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=940498015]
+script = ExtResource("2_k8dow")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=1857822534]
+position = Vector2(772, 232)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="InteractiveChoiceArea2D2" type="Area2D" parent="." unique_id=331935642]
+script = ExtResource("3_k8dow")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="InteractiveChoiceArea2D2" unique_id=1084403084]
+position = Vector2(772, 375)
+shape = SubResource("RectangleShape2D_k8dow")

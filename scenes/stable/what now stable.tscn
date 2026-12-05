@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://bn7f60y25apqs"]
+
+[ext_resource type="Texture2D" uid="uid://bo27jwdbsc3xt" path="res://assets/animated cutscene/livery stable packed folder/what now/WHATNOW_004_McJp_1.png" id="1_a0s33"]
+[ext_resource type="Script" uid="uid://d1b835tebbiqt" path="res://scenes/saloon/what now/out_in_street.gd" id="2_ywkin"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_bgrx8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(500, 82)
+
+[node name="TextureRect" type="TextureRect" unique_id=1923037888]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_a0s33")
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=1207134530]
+script = ExtResource("2_ywkin")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=1877203000]
+position = Vector2(773, 287)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="InteractiveChoiceArea2D2" type="Area2D" parent="." unique_id=2125834018]
+script = ExtResource("3_bgrx8")
+next_choiced_scene = "uid://duli010l2ay88"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="InteractiveChoiceArea2D2" unique_id=1155728064]
+position = Vector2(796, 376)
+shape = SubResource("RectangleShape2D_qetgx")

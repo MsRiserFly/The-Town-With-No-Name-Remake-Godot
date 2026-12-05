@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://dsg1mr5x3ie78"]
 
-[ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://script/custom_classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_estlp"]
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_estlp"]
 [ext_resource type="SpriteFrames" uid="uid://ofi5qsim1u8x" path="res://resource/spriteframes/head into town after choice 1/notshane looking at stores.tres" id="2_estlp"]
 
-[node name="NotshaneLookAtTownStores" type="AnimatedSprite2D" unique_id=1961134221]
+[node name="NotshaneLookAtTownStores" type="AnimatedSprite2D" unique_id=1157562843]
 script = ExtResource("1_estlp")
 next_scene_path = "res://scenes/head into town ch2/kidbro shooting/kidbro shooting.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_estlp")])
-metadata/_custom_type_script = "uid://ufi4lln7jkoy"
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

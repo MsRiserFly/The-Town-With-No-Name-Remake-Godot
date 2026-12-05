@@ -1,0 +1,124 @@
+[gd_scene format=3 uid="uid://duli010l2ay88"]
+
+[ext_resource type="Script" uid="uid://eecylv83gpbh" path="res://scenes/stable/steal_a_horse.gd" id="1_185y2"]
+[ext_resource type="Texture2D" uid="uid://cwa51rgdlq58b" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_1.png" id="2_nfoe8"]
+[ext_resource type="Texture2D" uid="uid://ddbshj1lnjajw" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_2.png" id="3_42ad7"]
+[ext_resource type="Texture2D" uid="uid://dayerh8rfm11w" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_3.png" id="4_00tq8"]
+[ext_resource type="Texture2D" uid="uid://co60f24krhph1" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_4.png" id="5_k1skf"]
+[ext_resource type="Texture2D" uid="uid://cxq0u7q1svt0t" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_5.png" id="6_gkq6a"]
+[ext_resource type="Texture2D" uid="uid://baefbqj7ol2rj" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_6.png" id="7_jwt2q"]
+[ext_resource type="Texture2D" uid="uid://b7yys0wr704s7" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_7.png" id="8_avk56"]
+[ext_resource type="Texture2D" uid="uid://dw84bnvo4dogo" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_8.png" id="9_se8ar"]
+[ext_resource type="Texture2D" uid="uid://vbcvl76mwdii" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_9.png" id="10_al776"]
+[ext_resource type="Texture2D" uid="uid://dl6mby7kl7qak" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_10.png" id="11_lmhml"]
+[ext_resource type="Texture2D" uid="uid://bqynyjsdiqp8d" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_11.png" id="12_7nh20"]
+[ext_resource type="Texture2D" uid="uid://48o62wmlcr60" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_12.png" id="13_ppaes"]
+[ext_resource type="Texture2D" uid="uid://c3f13ep1eavf4" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_13.png" id="14_gxcrk"]
+[ext_resource type="Texture2D" uid="uid://bwo5pn3ui0jho" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_14.png" id="15_f0slt"]
+[ext_resource type="Texture2D" uid="uid://cos0kk5cgb054" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_15.png" id="16_ijt7g"]
+[ext_resource type="Texture2D" uid="uid://0fqfbc25ul17" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_16.png" id="17_waekt"]
+[ext_resource type="Texture2D" uid="uid://bnimk0ojgoqci" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_17.png" id="18_rcvvn"]
+[ext_resource type="Texture2D" uid="uid://co8sp45q8up7x" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_18.png" id="19_k2hjw"]
+[ext_resource type="Texture2D" uid="uid://022c6jfmecv6" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_19.png" id="20_08vee"]
+[ext_resource type="Texture2D" uid="uid://bsiirjihqxfed" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_20.png" id="21_effu1"]
+[ext_resource type="Texture2D" uid="uid://iq02bnjsdbtp" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_21.png" id="22_il0df"]
+[ext_resource type="Texture2D" uid="uid://cjnhu1gm1uh8w" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_22.png" id="23_idvr2"]
+[ext_resource type="Texture2D" uid="uid://dkqxtwvoph6ct" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_23.png" id="24_1kexv"]
+[ext_resource type="Texture2D" uid="uid://bnov8xskijmbo" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_24.png" id="25_at7ey"]
+[ext_resource type="Texture2D" uid="uid://eocrqvhftcd6" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_25.png" id="26_b6ktj"]
+[ext_resource type="Texture2D" uid="uid://y4rpoqvdmfvu" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_26.png" id="27_rxalh"]
+[ext_resource type="Texture2D" uid="uid://dilb8hmc1r0qm" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_27.png" id="28_xiguk"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_nfoe8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_42ad7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_00tq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_k1skf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_gkq6a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_jwt2q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_avk56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_se8ar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_al776")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_lmhml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_7nh20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ppaes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gxcrk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_f0slt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ijt7g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_waekt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_rcvvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_k2hjw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_08vee")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_effu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_il0df")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_idvr2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_1kexv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_at7ey")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_b6ktj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_rxalh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_xiguk")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1245304801]
+script = ExtResource("1_185y2")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

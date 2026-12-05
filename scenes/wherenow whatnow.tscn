@@ -64,6 +64,7 @@ shape = SubResource("RectangleShape2D_udnud")
 [node name="Jaihouse" type="Area2D" parent="." unique_id=91500088]
 position = Vector2(-80.27776, 33.33334)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://ciybfr7osqp32"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Jaihouse" unique_id=1107595932]
@@ -72,6 +73,7 @@ shape = SubResource("RectangleShape2D_qetgx")
 [node name="Livery stable" type="Area2D" parent="." unique_id=475047626]
 position = Vector2(56.944466, -44.444447)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://j3xudulr3nxm"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Livery stable" unique_id=1187607573]

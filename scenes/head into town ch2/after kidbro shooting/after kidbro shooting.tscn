@@ -6,6 +6,6 @@
 
 [node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=354270952]
 script = ExtResource("1_hxofu")
-next_scene_path = "res://scenes/wherenow.tscn"
+next_scene_path = "res://scenes/wherenow whatnow.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_dxtr0"), ExtResource("3_yuuw2")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

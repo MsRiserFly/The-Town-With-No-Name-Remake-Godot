@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dm8yo28q2gt5l"
+path="res://.godot/imported/4E- Not Billy Bob.ogg-f6bcf5c41f685ae9b4088d5ccd59ee6d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/4E- Not Billy Bob.ogg"
+dest_files=["res://.godot/imported/4E- Not Billy Bob.ogg-f6bcf5c41f685ae9b4088d5ccd59ee6d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

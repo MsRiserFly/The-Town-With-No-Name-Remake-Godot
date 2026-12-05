@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://4qomtypvhc30"
+path="res://.godot/imported/9C- Yeah.ogg-19dbb0455323f146576a6cfcdfde97f0.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/BLACKSMITH/9C- Yeah.ogg"
+dest_files=["res://.godot/imported/9C- Yeah.ogg-19dbb0455323f146576a6cfcdfde97f0.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

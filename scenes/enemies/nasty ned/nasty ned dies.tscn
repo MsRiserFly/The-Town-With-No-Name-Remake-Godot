@@ -21,6 +21,7 @@
 [ext_resource type="Texture2D" uid="uid://cbqcwlafd87if" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_18.png" id="19_nrh83"]
 [ext_resource type="Texture2D" uid="uid://cm2yits8ogsbc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_19.png" id="20_f7r1x"]
 [ext_resource type="Texture2D" uid="uid://c6kqx87gy4ilc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned dies/ATHDIEANIM_McJp_20.png" id="21_hj31c"]
+[ext_resource type="AudioStream" uid="uid://baufk55sserwg" path="res://assets/audio/voice/NASTY NED/2- Caramba, that really hurt.ogg" id="22_1fb1g"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_jx8te"]
 animations = [{
@@ -82,15 +83,20 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("20_f7r1x")
 }, {
-"duration": 24.0,
+"duration": 10.0,
 "texture": ExtResource("21_hj31c")
 }],
 "loop": 0,
 "name": &"default",
-"speed": 4.0
+"speed": 5.0
 }]
 
 [node name="NastyNedDies" type="AnimatedSprite2D" unique_id=408670665]
 script = ExtResource("1_p00rg")
+next_scene_path = "res://scenes/outside/after victory/lincoln move before rotation to graveyard.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_jx8te")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1651002174]
+stream = ExtResource("22_1fb1g")
+autoplay = true

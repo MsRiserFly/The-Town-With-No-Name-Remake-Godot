@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b0c1vpvfvr4y8"
+path="res://.godot/imported/1- Killed Craft Clint.ogg-f061f45275fab3f58037ff1856d5bf2d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/MASSIVE JAKE/1- Killed Craft Clint.ogg"
+dest_files=["res://.godot/imported/1- Killed Craft Clint.ogg-f061f45275fab3f58037ff1856d5bf2d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dyj1g3bbeaoyk"
+path="res://.godot/imported/22B- Here's the queen.ogg-e3625a52bed3d9862bd956a715659efc.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/22B- Here's the queen.ogg"
+dest_files=["res://.godot/imported/22B- Here's the queen.ogg-e3625a52bed3d9862bd956a715659efc.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cpxh6ki7omr8h"
+path="res://.godot/imported/1- Thats torn it.ogg-0ef5683000e797deeb03cf6da41139ca.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/evil eb little brother/1- Thats torn it.ogg"
+dest_files=["res://.godot/imported/1- Thats torn it.ogg-0ef5683000e797deeb03cf6da41139ca.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

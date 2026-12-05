@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cpss5lvcfiw52"
+path="res://.godot/imported/5- Nooooo.ogg-d2465549f36fb7f839aafa1c03176e6b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SHOP/5- Nooooo.ogg"
+dest_files=["res://.godot/imported/5- Nooooo.ogg-d2465549f36fb7f839aafa1c03176e6b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

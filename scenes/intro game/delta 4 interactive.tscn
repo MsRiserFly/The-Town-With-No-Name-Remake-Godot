@@ -2,9 +2,14 @@
 
 [ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://script/custom_classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_qurq1"]
 [ext_resource type="SpriteFrames" uid="uid://b2ihumf605nev" path="res://resource/spriteframes/intro game/delta 4 interactive.tres" id="2_vcbkh"]
+[ext_resource type="AudioStream" uid="uid://dau5uus44cwox" path="res://assets/audio/SFXD4ILOGO3.wav" id="3_j48bt"]
 
 [node name="AnimatedCutsceneSprite2D_with_transition" type="AnimatedSprite2D" unique_id=1572843486]
 script = ExtResource("1_qurq1")
 next_scene_path = "res://scenes/main menus/main menu 1.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_vcbkh")])
 metadata/_custom_type_script = "uid://ufi4lln7jkoy"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2006428071]
+stream = ExtResource("3_j48bt")
+autoplay = true

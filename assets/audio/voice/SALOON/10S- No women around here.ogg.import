@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://oymsi2gtot4l"
+path="res://.godot/imported/10S- No women around here.ogg-19047eb24387d28a7b765c125bcca0bf.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/10S- No women around here.ogg"
+dest_files=["res://.godot/imported/10S- No women around here.ogg-19047eb24387d28a7b765c125bcca0bf.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

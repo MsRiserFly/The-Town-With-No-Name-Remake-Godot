@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cv135gkvwgrxg"
+path="res://.godot/imported/Tutorial 5- take2.ogg-1392c6de2e8243c8a2a95d9b28a2b259.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/TUTORIAL/Tutorial 5- take2.ogg"
+dest_files=["res://.godot/imported/Tutorial 5- take2.ogg-1392c6de2e8243c8a2a95d9b28a2b259.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

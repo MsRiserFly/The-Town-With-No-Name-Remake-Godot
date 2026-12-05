@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b6j10gkytktjh"
+path="res://.godot/imported/12E- Why not.ogg-85470f2f4fe943ed6a3417d642b02e66.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/12E- Why not.ogg"
+dest_files=["res://.godot/imported/12E- Why not.ogg-85470f2f4fe943ed6a3417d642b02e66.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

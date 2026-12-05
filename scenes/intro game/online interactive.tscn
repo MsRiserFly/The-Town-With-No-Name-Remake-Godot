@@ -71,6 +71,7 @@
 [ext_resource type="Texture2D" uid="uid://pahpngru2edd" path="res://assets/animated cutscene/misc/online interactive/ONLINE_68.png" id="69_seuql"]
 [ext_resource type="Texture2D" uid="uid://fobquwby1lsw" path="res://assets/animated cutscene/misc/online interactive/ONLINE_69.png" id="70_yb305"]
 [ext_resource type="Texture2D" uid="uid://be1scmujdapy1" path="res://assets/animated cutscene/misc/online interactive/ONLINE_70.png" id="71_38qti"]
+[ext_resource type="AudioStream" uid="uid://dsrkdeem0vcv2" path="res://assets/audio/SFXONLINETHEME.wav" id="73_7d0od"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -282,7 +283,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("70_yb305")
 }, {
-"duration": 1.0,
+"duration": 24.0,
 "texture": ExtResource("71_38qti")
 }],
 "loop": 0,
@@ -295,3 +296,7 @@ script = ExtResource("1_upxe6")
 next_scene_path = "res://scenes/intro game/delta 4 interactive.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
 metadata/_custom_type_script = "uid://ufi4lln7jkoy"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1918808741]
+stream = ExtResource("73_7d0od")
+autoplay = true

@@ -175,6 +175,21 @@ animations = [{
 }, {
 "duration": 1.0,
 "texture": ExtResource("43_rj1hp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_67dt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_j6cfb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_bnc83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_qqfxe")
+}, {
+"duration": 90.0,
+"texture": ExtResource("39_qqfxe")
 }],
 "loop": 0,
 "name": &"default",

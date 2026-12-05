@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://p050lf2jfqba"
+path="res://.godot/imported/Back in town.ogg-a0b24ae80c5924a394a9bd9f83a72209.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/OTHER/Back in town.ogg"
+dest_files=["res://.godot/imported/Back in town.ogg-a0b24ae80c5924a394a9bd9f83a72209.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

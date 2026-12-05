@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cu8xe4oqimyaw"
+path="res://.godot/imported/1- Go in peace.ogg-db9f27b7583d67f83d2aba95f14022f6.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/CHURCH/1- Go in peace.ogg"
+dest_files=["res://.godot/imported/1- Go in peace.ogg-db9f27b7583d67f83d2aba95f14022f6.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

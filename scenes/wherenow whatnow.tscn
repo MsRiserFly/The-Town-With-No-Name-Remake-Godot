@@ -3,6 +3,9 @@
 [ext_resource type="SpriteFrames" uid="uid://bngrdxanye7ja" path="res://resource/spriteframes/outside/where now outside.tres" id="1_g6dd4"]
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_xwop0"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_1wupj"]
+[ext_resource type="AudioStream" uid="uid://o4are0sd062m" path="res://assets/audio/TOWN/BEATPK (loops).ogg" id="4_xwop0"]
+[ext_resource type="Script" uid="uid://dloadyc8ci3sa" path="res://scenes/audio_stream_player.gd" id="5_1wupj"]
+[ext_resource type="Script" uid="uid://cyhdcykuu7exj" path="res://scenes/h_slider.gd" id="6_bfd1q"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_e0yw8"]
 size = Vector2(120, 23.654324)
@@ -106,3 +109,28 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Station" unique_id=768494126]
 position = Vector2(-3.3333588, 0.46296692)
 shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1012142548]
+stream = ExtResource("4_xwop0")
+autoplay = true
+script = ExtResource("5_1wupj")
+
+[node name="HSlider" type="HSlider" parent="AudioStreamPlayer" unique_id=203493512]
+modulate = Color(1, 1, 1, 0)
+offset_left = 63.0
+offset_top = 549.0
+offset_right = 1123.0
+offset_bottom = 594.0
+value = 100.0
+script = ExtResource("6_bfd1q")
+
+[node name="Label" type="Label" parent="AudioStreamPlayer/HSlider" unique_id=1876388591]
+layout_mode = 0
+offset_left = -33.0
+offset_top = 42.0
+offset_right = 114.0
+offset_bottom = 97.0
+theme_override_font_sizes/font_size = 40
+text = "Volume"
+
+[connection signal="value_changed" from="AudioStreamPlayer/HSlider" to="AudioStreamPlayer/HSlider" method="_on_value_changed"]

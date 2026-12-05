@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bidi4835bhvxj"
+path="res://.godot/imported/Just one more page.ogg-5389753c0dd247cd5d9eac6c9c4c76cb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/OTHER/Just one more page.ogg"
+dest_files=["res://.godot/imported/Just one more page.ogg-5389753c0dd247cd5d9eac6c9c4c76cb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

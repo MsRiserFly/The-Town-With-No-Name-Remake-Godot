@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cn3v6omfxulut"
+path="res://.godot/imported/1S- Give me a drink.ogg-1a7fd0e314f4a28d468049a7128ce128.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/1S- Give me a drink.ogg"
+dest_files=["res://.godot/imported/1S- Give me a drink.ogg-1a7fd0e314f4a28d468049a7128ce128.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

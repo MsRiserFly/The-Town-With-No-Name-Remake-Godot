@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cxyty17uj8cxb"
+path="res://.godot/imported/4- Magnificent decision.ogg-10b8b74987705e258b97c13ffbb38dfa.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SHOP/4- Magnificent decision.ogg"
+dest_files=["res://.godot/imported/4- Magnificent decision.ogg-10b8b74987705e258b97c13ffbb38dfa.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

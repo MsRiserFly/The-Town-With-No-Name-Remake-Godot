@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cni7w2ydifnym"
+path="res://.godot/imported/6S- Still here, old timer.ogg-4e59e61eed5599b09a256607b188f858.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/6S- Still here, old timer.ogg"
+dest_files=["res://.godot/imported/6S- Still here, old timer.ogg-4e59e61eed5599b09a256607b188f858.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

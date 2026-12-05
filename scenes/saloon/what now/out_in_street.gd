@@ -14,3 +14,5 @@ func _ready() -> void:
 		GlobalVariables.Kill_progression.Crafty_Clint:
 			#what now
 			pass
+		_:
+			next_choiced_scene = 'res://scenes/wherenow whatnow.tscn'

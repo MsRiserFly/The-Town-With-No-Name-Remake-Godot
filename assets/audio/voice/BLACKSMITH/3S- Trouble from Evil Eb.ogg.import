@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bv8bjmbbf2cuo"
+path="res://.godot/imported/3S- Trouble from Evil Eb.ogg-04165af3e02b07331409d2e5a9a0cb66.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/BLACKSMITH/3S- Trouble from Evil Eb.ogg"
+dest_files=["res://.godot/imported/3S- Trouble from Evil Eb.ogg-04165af3e02b07331409d2e5a9a0cb66.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

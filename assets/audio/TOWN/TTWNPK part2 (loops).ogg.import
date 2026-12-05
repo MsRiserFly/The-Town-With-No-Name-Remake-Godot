@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cgylc4r0mxfu3"
+path="res://.godot/imported/TTWNPK part2 (loops).ogg-30a532b0c76584af98e08b8675d0702e.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/TOWN/TTWNPK part2 (loops).ogg"
+dest_files=["res://.godot/imported/TTWNPK part2 (loops).ogg-30a532b0c76584af98e08b8675d0702e.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

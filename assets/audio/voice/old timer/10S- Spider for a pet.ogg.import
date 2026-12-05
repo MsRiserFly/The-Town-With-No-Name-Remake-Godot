@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ctnef7teb6o0"
+path="res://.godot/imported/10S- Spider for a pet.ogg-e0d6b60f25376aa7fbe61b298e387e8b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/10S- Spider for a pet.ogg"
+dest_files=["res://.godot/imported/10S- Spider for a pet.ogg-e0d6b60f25376aa7fbe61b298e387e8b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

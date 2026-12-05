@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://drthr70luj4l7"
+path="res://.godot/imported/2S- Sure is a quiet town.ogg-87ec9217c5d79c6cc12f6287b23e1891.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/2S- Sure is a quiet town.ogg"
+dest_files=["res://.godot/imported/2S- Sure is a quiet town.ogg-87ec9217c5d79c6cc12f6287b23e1891.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

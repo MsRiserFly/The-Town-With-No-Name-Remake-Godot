@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://c8dn5x5hhe3ba"
+path="res://.godot/imported/Take ten paces.ogg-e5f2d9b6506def1a505d9f9ff70e8cdb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/OTHER/Take ten paces.ogg"
+dest_files=["res://.godot/imported/Take ten paces.ogg-e5f2d9b6506def1a505d9f9ff70e8cdb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

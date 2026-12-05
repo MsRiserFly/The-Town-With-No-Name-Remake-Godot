@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bpo3omgr7g8yd"
+path="res://.godot/imported/24B- You lose.ogg-21262430ea1c18534022a10311b5c6a6.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/24B- You lose.ogg"
+dest_files=["res://.godot/imported/24B- You lose.ogg-21262430ea1c18534022a10311b5c6a6.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -3,7 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://rcctj6traycx" path="res://assets/animated cutscene/intro prologue ch0/select menu 0/1STWHATNOW_McJp.png" id="1_mhwk4"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_rx24y"]
 [ext_resource type="Script" uid="uid://duu4ualvye2h6" path="res://script/custom_classes/interactive examine area2d/Interactive Examine area2d custom class.gd" id="3_vmcc2"]
-[ext_resource type="AudioStream" uid="uid://ce73nm7o51tvc" path="res://assets/audio/sfx/GUN2.wav" id="4_m73da"]
+[ext_resource type="AudioStream" uid="uid://bcdl2at1kwn1" path="res://assets/audio/OUT/GUN2.ogg" id="4_ki2x3"]
+[ext_resource type="AudioStream" uid="uid://c1kjj06xbmqub" path="res://assets/audio/OUT/TWANG.ogg" id="5_ki2x3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(715, 72)
@@ -65,8 +66,11 @@ color = Color(0, 0, 0, 0.18039216)
 
 [node name="coctos" type="Area2D" parent="." unique_id=59004580]
 script = ExtResource("3_vmcc2")
-audio_file = ExtResource("4_m73da")
+audio_file = ExtResource("4_ki2x3")
 metadata/_custom_type_script = "uid://duu4ualvye2h6"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="coctos" unique_id=389821387]
 polygon = PackedVector2Array(96, 36, 48, 277, 59, 310, 86, 329, 81, 391, 96, 408, 134, 407, 101, 594, 154, 598, 204, 589, 218, 463, 349, 462, 386, 436, 393, 224, 376, 215, 363, 227, 345, 432, 222, 430, 257, 144, 241, 120, 218, 106, 184, 113, 171, 139, 147, 307, 131, 304, 146, 191, 134, 181, 116, 184, 141, 50, 129, 30, 110, 29)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=882810117]
+stream = ExtResource("5_ki2x3")

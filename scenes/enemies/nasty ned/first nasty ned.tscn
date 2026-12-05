@@ -51,33 +51,18 @@
 [ext_resource type="SpriteFrames" uid="uid://dphcjswdvse1x" path="res://resource/spriteframes/outside/back in town/back in town.tres" id="49_id7ku"]
 [ext_resource type="SpriteFrames" uid="uid://b035s0a1mo5p1" path="res://resource/spriteframes/outside/vulture sens telegraph.tres" id="50_jqpdl"]
 [ext_resource type="SpriteFrames" uid="uid://dnuinct43brvx" path="res://resource/spriteframes/outside/take telegraph.tres" id="51_85kud"]
-[ext_resource type="Texture2D" uid="uid://c18b8cor1o21b" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_1.png" id="52_21lv5"]
-[ext_resource type="Texture2D" uid="uid://2hujsltos6s5" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_2.png" id="53_v5je2"]
-[ext_resource type="Texture2D" uid="uid://o2std8ynu6vx" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_3.png" id="54_esci8"]
-[ext_resource type="Texture2D" uid="uid://ctrswmflkc5b8" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_4.png" id="55_nlqxt"]
-[ext_resource type="Texture2D" uid="uid://dxdk011wbiqr6" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_5.png" id="56_o18w8"]
-[ext_resource type="Texture2D" uid="uid://usrlwfqr8133" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_6.png" id="57_ytwlg"]
-[ext_resource type="Texture2D" uid="uid://deabnmtkwkxwc" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_7.png" id="58_mylph"]
-[ext_resource type="Texture2D" uid="uid://bksu6s4e8hp2w" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_8.png" id="59_eln46"]
-[ext_resource type="Texture2D" uid="uid://cnv4dqahvq1pj" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_9.png" id="60_ni2ax"]
-[ext_resource type="Texture2D" uid="uid://ck6tfphfudgvt" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_10.png" id="61_b8nh7"]
-[ext_resource type="Texture2D" uid="uid://cd4jj30qkb0iv" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_11.png" id="62_o8t8b"]
-[ext_resource type="Texture2D" uid="uid://dbd2pto8i1eio" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_12.png" id="63_73eqc"]
-[ext_resource type="Texture2D" uid="uid://b8qflapth8fxg" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_13.png" id="64_m4xqd"]
-[ext_resource type="Texture2D" uid="uid://bnjm7353l2q7o" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_14.png" id="65_snj2c"]
-[ext_resource type="Texture2D" uid="uid://dxmdp7gvoui0n" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_15.png" id="66_fswkn"]
-[ext_resource type="Texture2D" uid="uid://dit7kj0la7ru" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_16.png" id="67_3wjx1"]
-[ext_resource type="Texture2D" uid="uid://b7ulwmdvfyamb" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_17.png" id="68_i1jc7"]
-[ext_resource type="Texture2D" uid="uid://oy2sncw3cmnm" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_18.png" id="69_5lhem"]
-[ext_resource type="Texture2D" uid="uid://bm7v5nwngj8m6" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_19.png" id="70_w73h4"]
-[ext_resource type="Texture2D" uid="uid://blvncynuihau2" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_20.png" id="71_r7jj4"]
-[ext_resource type="Texture2D" uid="uid://fatyh65medcs" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_21.png" id="72_aub87"]
-[ext_resource type="Texture2D" uid="uid://dwfkm3ec4q2pd" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_22.png" id="73_2pihk"]
-[ext_resource type="Texture2D" uid="uid://dmmcpfdexjvy0" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_23.png" id="74_2rjms"]
-[ext_resource type="Texture2D" uid="uid://3wpexxlaabj5" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_24.png" id="75_id5bt"]
-[ext_resource type="Texture2D" uid="uid://cgkmpupt5o0jq" path="res://assets/animated cutscene/evil/nasty ned/nasty ned telegraph/LOWERTELEANIM_McJp_25.png" id="76_f2qfq"]
+[ext_resource type="SpriteFrames" uid="uid://byto2i8j1o7t4" path="res://resource/spriteframes/enemies/nasty ned/nasty ned explain why kills you.tres" id="52_4bg6b"]
+[ext_resource type="AudioStream" uid="uid://c8dn5x5hhe3ba" path="res://assets/audio/voice/OTHER/Take ten paces.ogg" id="62_2rv6h"]
+[ext_resource type="AudioStream" uid="uid://c5p0rv84437xl" path="res://assets/audio/music/walk into town/INTOTOWNTUNE.ogg" id="63_flpcn"]
 [ext_resource type="SpriteFrames" uid="uid://b3m1kfwukqlo8" path="res://resource/spriteframes/outside/sherif explain to notshane.tres" id="77_esci8"]
 [ext_resource type="SpriteFrames" uid="uid://c0jmyx7x1vqa5" path="res://resource/spriteframes/outside/overhead duel.tres" id="77_v5je2"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="79_islgx"]
+[ext_resource type="AudioStream" uid="uid://dnw6jam704jum" path="res://assets/audio/voice/OTHER/Meanwhile.ogg" id="80_c11a2"]
+[ext_resource type="AudioStream" uid="uid://o4are0sd062m" path="res://assets/audio/TOWN/BEATPK (loops).ogg" id="81_gw5v1"]
+[ext_resource type="AudioStream" uid="uid://bu106px62tnmb" path="res://assets/audio/voice/OTHER/Telegram.ogg" id="81_nagv7"]
+[ext_resource type="AudioStream" uid="uid://dehhahde3mvte" path="res://assets/audio/TOWN/MORSEPK.ogg" id="82_cjtgs"]
+[ext_resource type="AudioStream" uid="uid://p050lf2jfqba" path="res://assets/audio/voice/OTHER/Back in town.ogg" id="82_gmpri"]
+[ext_resource type="AudioStream" uid="uid://bh8eq5dkq6tpt" path="res://assets/audio/voice/NASTY NED/1- You killed him Senor.ogg" id="82_gw5v1"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_sathh"]
 animations = [{
@@ -233,91 +218,15 @@ animations = [{
 "speed": 12.0
 }]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_tqqdy"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("52_21lv5")
-}, {
-"duration": 1.0,
-"texture": ExtResource("53_v5je2")
-}, {
-"duration": 1.0,
-"texture": ExtResource("54_esci8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("55_nlqxt")
-}, {
-"duration": 1.0,
-"texture": ExtResource("56_o18w8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("57_ytwlg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("58_mylph")
-}, {
-"duration": 1.0,
-"texture": ExtResource("59_eln46")
-}, {
-"duration": 1.0,
-"texture": ExtResource("60_ni2ax")
-}, {
-"duration": 1.0,
-"texture": ExtResource("61_b8nh7")
-}, {
-"duration": 1.0,
-"texture": ExtResource("62_o8t8b")
-}, {
-"duration": 1.0,
-"texture": ExtResource("63_73eqc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("64_m4xqd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("65_snj2c")
-}, {
-"duration": 1.0,
-"texture": ExtResource("66_fswkn")
-}, {
-"duration": 1.0,
-"texture": ExtResource("67_3wjx1")
-}, {
-"duration": 1.0,
-"texture": ExtResource("68_i1jc7")
-}, {
-"duration": 1.0,
-"texture": ExtResource("69_5lhem")
-}, {
-"duration": 1.0,
-"texture": ExtResource("70_w73h4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("71_r7jj4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("72_aub87")
-}, {
-"duration": 1.0,
-"texture": ExtResource("73_2pihk")
-}, {
-"duration": 1.0,
-"texture": ExtResource("74_2rjms")
-}, {
-"duration": 1.0,
-"texture": ExtResource("75_id5bt")
-}, {
-"duration": 12.0,
-"texture": ExtResource("76_f2qfq")
-}],
-"loop": 0,
-"name": &"default",
-"speed": 12.0
-}]
-
 [node name="FirstNastyNed" type="AnimatedSprite2D" unique_id=649262596]
 script = ExtResource("1_sathh")
 next_scene_path = "res://scenes/enemies/nasty ned/nasty ned duel.tscn"
-sprite_array = Array[SpriteFrames]([ExtResource("2_iwmgq"), SubResource("SpriteFrames_sathh"), SubResource("SpriteFrames_o8rry"), ExtResource("49_id7ku"), ExtResource("50_jqpdl"), ExtResource("51_85kud"), SubResource("SpriteFrames_tqqdy"), ExtResource("77_esci8"), ExtResource("77_v5je2")])
+sprite_array = Array[SpriteFrames]([ExtResource("2_iwmgq"), SubResource("SpriteFrames_sathh"), SubResource("SpriteFrames_o8rry"), ExtResource("49_id7ku"), ExtResource("50_jqpdl"), ExtResource("51_85kud"), ExtResource("52_4bg6b"), ExtResource("77_esci8"), ExtResource("77_v5je2")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="List of audios" type="Node" parent="." unique_id=1852042975 node_paths=PackedStringArray("animated_sprite")]
+script = ExtResource("79_islgx")
+animated_sprite = NodePath("..")
+audiolist = Array[AudioStream]([ExtResource("80_c11a2"), ExtResource("81_gw5v1"), null, ExtResource("82_gmpri"), ExtResource("82_cjtgs"), ExtResource("81_nagv7"), ExtResource("82_gw5v1"), ExtResource("62_2rv6h"), ExtResource("63_flpcn")])
+
+[connection signal="sprite_frames_changed" from="." to="List of audios" method="_on_first_nasty_ned_sprite_frames_changed"]

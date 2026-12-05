@@ -35,6 +35,7 @@
 [ext_resource type="Texture2D" uid="uid://bhwvk17whm6x2" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_32.png" id="33_64wau"]
 [ext_resource type="Texture2D" uid="uid://byhk7xskqvm4o" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_33.png" id="34_sciyw"]
 [ext_resource type="Texture2D" uid="uid://bj86qkkf25bga" path="res://assets/animated cutscene/outside/jail to cementary transition/JAILGRAVEANIM_McJp_34.png" id="35_rqtnf"]
+[ext_resource type="AudioStream" uid="uid://cqo0vggwytuok" path="res://assets/audio/JUSTIN/UPNOVERFX.ogg" id="36_s3vl8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_iunl1"]
 animations = [{
@@ -138,7 +139,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("34_sciyw")
 }, {
-"duration": 1.0,
+"duration": 48.0,
 "texture": ExtResource("35_rqtnf")
 }],
 "loop": 0,
@@ -148,6 +149,10 @@ animations = [{
 
 [node name="RotationToGraveyardAfterVictory" type="AnimatedSprite2D" unique_id=195137615]
 script = ExtResource("1_fyiif")
-next_scene_path = "res://scenes/wherenow.tscn"
+next_scene_path = "res://scenes/wherenow whatnow.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_iunl1")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=815718979]
+stream = ExtResource("36_s3vl8")
+autoplay = true

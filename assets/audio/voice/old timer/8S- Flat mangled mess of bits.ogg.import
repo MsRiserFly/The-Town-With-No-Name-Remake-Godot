@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://biem4ipv5i4es"
+path="res://.godot/imported/8S- Flat mangled mess of bits.ogg-cc946c8906dd3ffc60ad8b754f369ff9.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/8S- Flat mangled mess of bits.ogg"
+dest_files=["res://.godot/imported/8S- Flat mangled mess of bits.ogg-cc946c8906dd3ffc60ad8b754f369ff9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

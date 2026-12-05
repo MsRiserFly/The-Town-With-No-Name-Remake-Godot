@@ -2,9 +2,16 @@
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_estlp"]
 [ext_resource type="SpriteFrames" uid="uid://ofi5qsim1u8x" path="res://resource/spriteframes/head into town after choice 1/notshane looking at stores.tres" id="2_estlp"]
+[ext_resource type="AudioStream" uid="uid://hgti3nwk7k5g" path="res://assets/audio/TOWN/INTOTPK.ogg" id="3_inkbj"]
+[ext_resource type="Script" uid="uid://d12lnueligexl" path="res://scenes/head into town ch2/notshane look at town stores/audio_stream_player.gd" id="4_rsvi8"]
 
 [node name="NotshaneLookAtTownStores" type="AnimatedSprite2D" unique_id=1157562843]
 script = ExtResource("1_estlp")
 next_scene_path = "res://scenes/head into town ch2/kidbro shooting/kidbro shooting.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_estlp")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=597380341]
+stream = ExtResource("3_inkbj")
+autoplay = true
+script = ExtResource("4_rsvi8")

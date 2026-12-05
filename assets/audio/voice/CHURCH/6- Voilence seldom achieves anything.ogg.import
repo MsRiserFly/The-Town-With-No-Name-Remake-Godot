@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ctwwm38iu4uim"
+path="res://.godot/imported/6- Voilence seldom achieves anything.ogg-2ab805ab2df8cbd1c7da19ab0cadcf48.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/CHURCH/6- Voilence seldom achieves anything.ogg"
+dest_files=["res://.godot/imported/6- Voilence seldom achieves anything.ogg-2ab805ab2df8cbd1c7da19ab0cadcf48.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cinqsx7odd17e"
+path="res://.godot/imported/21B- Chase the ace.ogg-8c72ff53720f87ae9be6f2776630bdfb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/21B- Chase the ace.ogg"
+dest_files=["res://.godot/imported/21B- Chase the ace.ogg-8c72ff53720f87ae9be6f2776630bdfb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

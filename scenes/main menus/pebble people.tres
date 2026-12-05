@@ -5,7 +5,7 @@
 [resource]
 animations = [{
 "frames": [{
-"duration": 4.0,
+"duration": 8.0,
 "texture": ExtResource("1_2dt4l")
 }],
 "loop": 0,

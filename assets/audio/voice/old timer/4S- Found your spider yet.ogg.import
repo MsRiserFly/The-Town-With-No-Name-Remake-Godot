@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ca0wbwo5wm2td"
+path="res://.godot/imported/4S- Found your spider yet.ogg-47faec44bcd94e7efa81298ac714df04.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/4S- Found your spider yet.ogg"
+dest_files=["res://.godot/imported/4S- Found your spider yet.ogg-47faec44bcd94e7efa81298ac714df04.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

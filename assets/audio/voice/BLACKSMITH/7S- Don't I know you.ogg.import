@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://comlns3hhwc2w"
+path="res://.godot/imported/7S- Don't I know you.ogg-b4ae65881d7a5db49ffebb9c01abc25b.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/BLACKSMITH/7S- Don't I know you.ogg"
+dest_files=["res://.godot/imported/7S- Don't I know you.ogg-b4ae65881d7a5db49ffebb9c01abc25b.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://2exet718s7b4"
+path="res://.godot/imported/7- Graveyard is positively swell.ogg-b0a317845b14222e997627f9100f60e9.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/CHURCH/7- Graveyard is positively swell.ogg"
+dest_files=["res://.godot/imported/7- Graveyard is positively swell.ogg-b0a317845b14222e997627f9100f60e9.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

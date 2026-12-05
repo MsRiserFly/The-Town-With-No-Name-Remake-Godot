@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://25lgd8ilrwsf"
+path="res://.godot/imported/8C- Limitations.ogg-5696bef30781666a10f90137dcb1cc8c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/BLACKSMITH/8C- Limitations.ogg"
+dest_files=["res://.godot/imported/8C- Limitations.ogg-5696bef30781666a10f90137dcb1cc8c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

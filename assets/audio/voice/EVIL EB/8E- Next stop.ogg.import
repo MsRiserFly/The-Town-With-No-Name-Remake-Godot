@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cyoa3d7fjyavp"
+path="res://.godot/imported/8E- Next stop.ogg-50d5daaf3c762610b87e8f906e266154.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/8E- Next stop.ogg"
+dest_files=["res://.godot/imported/8E- Next stop.ogg-50d5daaf3c762610b87e8f906e266154.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

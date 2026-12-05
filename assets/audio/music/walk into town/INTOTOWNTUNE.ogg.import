@@ -2,7 +2,7 @@
 
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
-uid="uid://d0sk1ibslqvtg"
+uid="uid://c5p0rv84437xl"
 path="res://.godot/imported/INTOTOWNTUNE.ogg-670ce37bdc910128e06fe41575bc0979.oggvorbisstr"
 
 [deps]
@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/INTOTOWNTUNE.ogg-670ce37bdc910128e06fe41575bc
 [params]
 
 loop=false
-loop_offset=4.0
-bpm=0.0
+loop_offset=0
+bpm=0
 beat_count=0
 bar_beats=4

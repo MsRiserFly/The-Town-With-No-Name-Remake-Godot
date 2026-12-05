@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cfjjiojnh16l4"
+path="res://.godot/imported/18S- Deodorant just failed 1.ogg-26d815571653634774a386cd686a6f10.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/18S- Deodorant just failed 1.ogg"
+dest_files=["res://.godot/imported/18S- Deodorant just failed 1.ogg-26d815571653634774a386cd686a6f10.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

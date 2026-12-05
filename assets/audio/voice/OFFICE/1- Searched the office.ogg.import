@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://ctyg3aojngars"
+path="res://.godot/imported/1- Searched the office.ogg-30d1e540fcabd548e4bfa50f8cebf182.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/OFFICE/1- Searched the office.ogg"
+dest_files=["res://.godot/imported/1- Searched the office.ogg-30d1e540fcabd548e4bfa50f8cebf182.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

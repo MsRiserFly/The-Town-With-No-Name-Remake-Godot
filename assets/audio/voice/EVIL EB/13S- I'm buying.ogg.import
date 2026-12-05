@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bdxoua035ss70"
+path="res://.godot/imported/13S- I'm buying.ogg-94da4a4b5867b51ae56a67a9ef7bf591.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/13S- I'm buying.ogg"
+dest_files=["res://.godot/imported/13S- I'm buying.ogg-94da4a4b5867b51ae56a67a9ef7bf591.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

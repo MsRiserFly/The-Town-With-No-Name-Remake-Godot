@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://b8couu6opa7bo"
+path="res://.godot/imported/17O- Old enough to start shaving.ogg-ab7b0df383517e4ee944c9a5797ecf7d.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/17O- Old enough to start shaving.ogg"
+dest_files=["res://.godot/imported/17O- Old enough to start shaving.ogg-ab7b0df383517e4ee944c9a5797ecf7d.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

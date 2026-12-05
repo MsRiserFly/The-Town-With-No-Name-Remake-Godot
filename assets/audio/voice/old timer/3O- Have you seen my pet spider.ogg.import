@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://yarv52u2meub"
+path="res://.godot/imported/3O- Have you seen my pet spider.ogg-69f84536e08d9f84e2f31117e3921c3c.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/3O- Have you seen my pet spider.ogg"
+dest_files=["res://.godot/imported/3O- Have you seen my pet spider.ogg-69f84536e08d9f84e2f31117e3921c3c.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

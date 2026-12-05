@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfec5s6hr3hyk"
+path="res://.godot/imported/LETTINGMEWINFX.ogg-3ce78d6817f8af52e95f477b7c639302.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/wild card wcee/LETTINGMEWINFX.ogg"
+dest_files=["res://.godot/imported/LETTINGMEWINFX.ogg-3ce78d6817f8af52e95f477b7c639302.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

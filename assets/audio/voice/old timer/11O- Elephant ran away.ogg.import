@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://bifdsuleyrnpr"
+path="res://.godot/imported/11O- Elephant ran away.ogg-a6e8d09f9072ca050865a9437b71f3b8.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/old timer/11O- Elephant ran away.ogg"
+dest_files=["res://.godot/imported/11O- Elephant ran away.ogg-a6e8d09f9072ca050865a9437b71f3b8.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

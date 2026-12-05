@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://y4aj6mvoljdl"
+path="res://.godot/imported/HATETN part1 (intro).ogg-c5428a9ec3803c716a7fb0b449082dac.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/TOWN/HATETN part1 (intro).ogg"
+dest_files=["res://.godot/imported/HATETN part1 (intro).ogg-c5428a9ec3803c716a7fb0b449082dac.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

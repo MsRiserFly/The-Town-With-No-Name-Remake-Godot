@@ -5,7 +5,7 @@
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_l3twd"]
 [ext_resource type="Script" uid="uid://du0c0ep8klm2d" path="res://scenes/main menus/full_credits.gd" id="4_l3twd"]
 [ext_resource type="Script" uid="uid://duu4ualvye2h6" path="res://script/custom_classes/interactive examine area2d/Interactive Examine area2d custom class.gd" id="5_kc3as"]
-[ext_resource type="AudioStream" uid="uid://b5rhfaxp11hux" path="res://assets/audio/voice/pebble people/pebble cry.ogg" id="6_b4ghp"]
+[ext_resource type="AudioStream" uid="uid://b8sbdci80bqfp" path="res://assets/audio/JUSTIN/FISH!CAT.ogg" id="6_b4ghp"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(323, 117.5)

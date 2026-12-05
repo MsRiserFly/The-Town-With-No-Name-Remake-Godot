@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://knkfl644pj60"
+path="res://.godot/imported/10C- No.ogg-399e29b86df1a5862224f6805949bb04.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/BLACKSMITH/10C- No.ogg"
+dest_files=["res://.godot/imported/10C- No.ogg-399e29b86df1a5862224f6805949bb04.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

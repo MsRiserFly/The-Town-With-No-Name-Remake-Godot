@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://tkaxtp8qpuik"
+path="res://.godot/imported/10E- Life's rich tapestry.ogg-1ad8a264c6de346c44b3d8359f5001eb.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/10E- Life's rich tapestry.ogg"
+dest_files=["res://.godot/imported/10E- Life's rich tapestry.ogg-1ad8a264c6de346c44b3d8359f5001eb.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://cdk2kwv77ente"
+path="res://.godot/imported/2E- Finish me off.ogg-2e5fa9d863a6943fbf678ceb1480a466.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/2E- Finish me off.ogg"
+dest_files=["res://.godot/imported/2E- Finish me off.ogg-2e5fa9d863a6943fbf678ceb1480a466.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

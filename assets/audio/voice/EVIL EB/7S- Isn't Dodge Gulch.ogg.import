@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d2dwgfl587dxr"
+path="res://.godot/imported/7S- Isn't Dodge Gulch.ogg-81ba15c0b13f2da5262dc1e48a692d1f.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EVIL EB/7S- Isn't Dodge Gulch.ogg"
+dest_files=["res://.godot/imported/7S- Isn't Dodge Gulch.ogg-81ba15c0b13f2da5262dc1e48a692d1f.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://3nh8whxv8efn"
+path="res://.godot/imported/5B- Till the hour of closing.ogg-0b5fff8cd6f94a8c038fbd6d73729853.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/5B- Till the hour of closing.ogg"
+dest_files=["res://.godot/imported/5B- Till the hour of closing.ogg-0b5fff8cd6f94a8c038fbd6d73729853.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

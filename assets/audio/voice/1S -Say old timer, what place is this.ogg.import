@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://by86khbjqgy3y"
+path="res://.godot/imported/1S -Say old timer, what place is this.ogg-eff122a1578165e7324c218b60523f33.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/1S -Say old timer, what place is this.ogg"
+dest_files=["res://.godot/imported/1S -Say old timer, what place is this.ogg-eff122a1578165e7324c218b60523f33.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

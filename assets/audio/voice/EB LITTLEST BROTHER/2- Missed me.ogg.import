@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://6s66mep21noe"
+path="res://.godot/imported/2- Missed me.ogg-95332e5c7ae9249786564677986be594.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/EB LITTLEST BROTHER/2- Missed me.ogg"
+dest_files=["res://.godot/imported/2- Missed me.ogg-95332e5c7ae9249786564677986be594.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

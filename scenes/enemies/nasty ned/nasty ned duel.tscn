@@ -184,3 +184,6 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=529799825]
 polygon = PackedVector2Array(100, 101, 95, 98, 95, 77, 90, 54, 101, 37, 101, 24, 123, -29, 146, -31, 154, -42, 154, -57, 147, -59, 149, -72, 142, -90, 150, -93, 163, -86, 162, 102)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=928899249]
+autoplay = true

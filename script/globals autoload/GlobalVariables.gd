@@ -22,7 +22,7 @@ enum Kill_progression { ##enum used for progressing the story and enemies come f
 	Bad_bart
 }
 
-@export var Current_kill_progression : Kill_progression 
+@export var Current_kill_progression : Kill_progression
 @export var immortal_issac_damaged : bool 
 #if the game wasn't linear this wouldnt's solve the issue
 #i guess i would have made a dictionary and and add the inital value of false or 0 for persons death

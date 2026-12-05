@@ -2,9 +2,14 @@
 
 [ext_resource type="SpriteFrames" uid="uid://cebbxuqaoj3sx" path="res://resource/spriteframes/head into town after choice 1/head into town notshane view rotation to back.tres" id="2_x2gfb"]
 [ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://script/custom_classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="3_x2gfb"]
+[ext_resource type="AudioStream" uid="uid://hgti3nwk7k5g" path="res://assets/audio/TOWN/INTOTPK.ogg" id="3_yfj2g"]
 
 [node name="Headintotown" type="AnimatedSprite2D" unique_id=1237678476]
 script = ExtResource("3_x2gfb")
 next_scene_path = "res://scenes/head into town ch2/notshane look at town stores/notshane look at town stores.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_x2gfb")])
 metadata/_custom_type_script = "uid://ufi4lln7jkoy"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2036858415]
+stream = ExtResource("3_yfj2g")
+autoplay = true

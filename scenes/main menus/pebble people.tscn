@@ -2,8 +2,14 @@
 
 [ext_resource type="Script" uid="uid://ufi4lln7jkoy" path="res://script/custom_classes/animated cutscene sprite with transition/animated cutscene sprite with transition.gd" id="1_u3wj8"]
 [ext_resource type="SpriteFrames" uid="uid://djfu4yee2w28r" path="res://scenes/main menus/pebble people.tres" id="2_u3wj8"]
+[ext_resource type="AudioStream" uid="uid://6v2l60qauiht" path="res://assets/audio/voice/pebble people/PEBPEEP1IFF.ogg" id="4_tgala"]
 
 [node name="AnimatedCutsceneSprite2D_with_transition" type="AnimatedSprite2D" unique_id=1382588423]
 script = ExtResource("1_u3wj8")
+next_scene_path = "res://scenes/main menus/main menu 2 no credit.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_u3wj8")])
 metadata/_custom_type_script = "uid://ufi4lln7jkoy"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1660406644]
+stream = ExtResource("4_tgala")
+autoplay = true

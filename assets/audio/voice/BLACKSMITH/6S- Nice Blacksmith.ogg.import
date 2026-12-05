@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dfgwjpg2u3ooe"
+path="res://.godot/imported/6S- Nice Blacksmith.ogg-bba1f61eaceae07ab3d25d07b0f55d27.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/BLACKSMITH/6S- Nice Blacksmith.ogg"
+dest_files=["res://.godot/imported/6S- Nice Blacksmith.ogg-bba1f61eaceae07ab3d25d07b0f55d27.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

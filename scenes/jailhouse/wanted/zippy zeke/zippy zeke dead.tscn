@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://jcec815cayc3"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_fqfxo"]
+[ext_resource type="Script" uid="uid://c1mi4qv7nj61d" path="res://scenes/jailhouse/wanted/zippy zeke/zippy_zeke_alive.gd" id="1_fqfxo"]
 [ext_resource type="Texture2D" uid="uid://owmhpff8t44e" path="res://assets/animated cutscene/jailhouse/wa zippy zeke dead/XWANTEDZIPPYZEKE_McJp_1.png" id="2_cd446"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]

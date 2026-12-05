@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dx2np0ni12gum"]
+
+[ext_resource type="Script" uid="uid://b3c6qkahyarci" path="res://scenes/jailhouse/wanted/massive jake/massive_jake_alive.gd" id="1_s21n8"]
+[ext_resource type="Texture2D" uid="uid://bhu2j3wgsnnvv" path="res://assets/animated cutscene/jailhouse/wa massive jake alive/WANTEDMASSIVEJAKE_McJp_1.png" id="3_h8g4f"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7sf35"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_h8g4f")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1801724356]
+script = ExtResource("1_s21n8")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_7sf35")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

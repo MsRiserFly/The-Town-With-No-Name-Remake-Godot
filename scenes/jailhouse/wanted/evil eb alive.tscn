@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d1mfallpmnlal"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_6ninf"]
+[ext_resource type="Texture2D" uid="uid://digalprkkd6cd" path="res://assets/animated cutscene/jailhouse/wa evil eb/WANTEDEVILEB_McJp.png" id="2_hxcfd"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_85a7d"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_hxcfd")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1742549482]
+script = ExtResource("1_6ninf")
+next_scene_path = "res://scenes/jailhouse/what now jailhouse.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_85a7d")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

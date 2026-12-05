@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dh6mqyhe5ehdd"]
+
+[ext_resource type="Script" uid="uid://2fvogk60r1v7" path="res://scenes/jailhouse/wanted/bad bart alive/bad_bart_alive.gd" id="1_l6w2u"]
+[ext_resource type="Texture2D" uid="uid://dfomxae37t0mf" path="res://assets/animated cutscene/jailhouse/wa bard bart alive/WANTEDBADBART_McJp_1.png" id="2_87o6c"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("2_87o6c")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1742549482]
+script = ExtResource("1_l6w2u")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

@@ -6,7 +6,7 @@
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
 "frames": [{
-"duration": 3.0,
+"duration": 2.0,
 "texture": ExtResource("2_vexn5")
 }],
 "loop": 0,

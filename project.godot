@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="the town with no name hardcoded"
-run/main_scene="uid://b7c2lfgmepypr"
+run/main_scene="uid://da1dmmu0skecj"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
 [autoload]

@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://w180qo04lr5a"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_mbvjd"]
+[ext_resource type="Script" uid="uid://di3pfr62c7cdj" path="res://scenes/jailhouse/wanted/nasty ned/nasty_ned_alive.gd" id="1_mbvjd"]
 [ext_resource type="Texture2D" uid="uid://fdcbh1iww71d" path="res://assets/animated cutscene/jailhouse/wa nasty ned dead/XWANTEDNASTYNED_McJp.png" id="2_mbvjd"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_k3kpo"]
 animations = [{
 "frames": [{
-"duration": 3.0,
+"duration": 2.0,
 "texture": ExtResource("2_mbvjd")
 }],
 "loop": 0,

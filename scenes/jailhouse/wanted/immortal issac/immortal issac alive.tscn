@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://mafc67xbso7m"]
+
+[ext_resource type="Script" uid="uid://dimvkow2pmg3b" path="res://scenes/jailhouse/wanted/immortal issac/immortal_issac_alive.gd" id="1_3tjn5"]
+[ext_resource type="Texture2D" uid="uid://c7clf0yvipfy" path="res://assets/animated cutscene/jailhouse/wa immortal issac alive/WANTEDISAAC_McJp.png" id="3_maic2"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wrvch"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("3_maic2")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=995570045]
+script = ExtResource("1_3tjn5")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_wrvch")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

@@ -49,80 +49,6 @@
 [ext_resource type="Texture2D" uid="uid://ccsj2scfea86n" path="res://assets/animated cutscene/jailhouse/go directly to jail/GOTOJAILFREEANIM_McJp_24.png" id="47_crrcw"]
 [ext_resource type="Texture2D" uid="uid://rrhh471r3ib" path="res://assets/animated cutscene/jailhouse/go directly to jail/GOTOJAILFREEANIM_McJp_25.png" id="48_80nmw"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("2_ht6kq")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_jvwkf")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_7nxbg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_flysx")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_r0rjj")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_twj3e")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_a36s6")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_hr018")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_x24yc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_d2ko0")
-}, {
-"duration": 1.0,
-"texture": ExtResource("12_bha1c")
-}, {
-"duration": 1.0,
-"texture": ExtResource("13_84oq1")
-}, {
-"duration": 1.0,
-"texture": ExtResource("14_sli1x")
-}, {
-"duration": 1.0,
-"texture": ExtResource("15_5o3ys")
-}, {
-"duration": 1.0,
-"texture": ExtResource("16_i3aeg")
-}, {
-"duration": 1.0,
-"texture": ExtResource("17_o7j0u")
-}, {
-"duration": 1.0,
-"texture": ExtResource("18_qwibd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("19_c5fws")
-}, {
-"duration": 1.0,
-"texture": ExtResource("20_xbjgd")
-}, {
-"duration": 1.0,
-"texture": ExtResource("21_5oylo")
-}, {
-"duration": 1.0,
-"texture": ExtResource("22_ulgy4")
-}, {
-"duration": 1.0,
-"texture": ExtResource("23_de1dw")
-}],
-"loop": 0,
-"name": &"default",
-"speed": 12.0
-}]
-
 [sub_resource type="SpriteFrames" id="SpriteFrames_wrvch"]
 animations = [{
 "frames": [{
@@ -206,8 +132,82 @@ animations = [{
 "speed": 12.0
 }]
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ht6kq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jvwkf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7nxbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_flysx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_r0rjj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_twj3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_a36s6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_hr018")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_x24yc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_d2ko0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bha1c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_84oq1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_sli1x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_5o3ys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_i3aeg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_o7j0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_qwibd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_c5fws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xbjgd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_5oylo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ulgy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_de1dw")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
 [node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1328686081]
 script = ExtResource("1_1072j")
 next_scene_path = "res://scenes/jailhouse/what now jailhouse.tscn"
-sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx"), SubResource("SpriteFrames_wrvch")])
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_wrvch"), SubResource("SpriteFrames_qetgx")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

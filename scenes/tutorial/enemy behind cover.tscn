@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://601f5b22pbi6"]
+
+[ext_resource type="SpriteFrames" uid="uid://118ligdj0war" path="res://resource/spriteframes/tutorial/enemy behind cover.tres" id="1_gqq7n"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="2_661ry"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_661ry"]
+[ext_resource type="AudioStream" uid="uid://b3usqeyfrbfvb" path="res://assets/audio/voice/TUTORIAL/Tutorial 6- take2.ogg" id="4_6nadf"]
+
+[sub_resource type="Animation" id="Animation_gqq7n"]
+resource_name = "new_animation"
+length = 2.000008392938226
+loop_mode = 1
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 24]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("InteractiveChoiceArea2D/CollisionPolygon2D:polygon")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.083333336, 0.16666667, 0.25, 0.33333334, 0.5833333, 0.6666667, 0.9166667, 1, 1.0833333, 1.1666667, 1.25, 1.5, 1.5833333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [PackedVector2Array(-46, 8, -51, 7, -46, 4, -46, 0, -52, 2, -44, -3, -44, 9), PackedVector2Array(-45, 28, -49, 24, -46, 19, -50, 16, -47, 14, -48, 10, -53, 5, -62, 4, -55, -1, -55, -4, -63, -1, -56, -7, -56, -12, -50, -17, -45, -17), PackedVector2Array(-46, 45, -61, 23, -60, 17, -62, 16, -60, 11, -64, 4, -77, 3, -69, -3, -70, -5, -77, -3, -70, -11, -64, -18, -56, -19, -50, -25, -49, -21, -53, -19, -44, -17), PackedVector2Array(-46, 49, -64, 24, -65, 17, -66, 13, -64, 10, -66, 5, -78, 2, -71, -6, -79, -5, -74, -12, -68, -19, -63, -21, -54, -25, -52, -20, -52.59091, -17.727278, -44, -15.818187), PackedVector2Array(-46, 49, -64, 24, -65, 17, -66, 13, -64, 10, -66, 5, -78, 2, -71, -6, -79, -5, -74, -12, -68, -19, -63, -21, -54, -25, -52, -20, -52.59091, -17.727278, -44, -15.818187), PackedVector2Array(-45, 28, -49, 24, -46, 19, -50, 16, -47, 14, -48, 10, -53, 5, -62, 4, -55, -1, -55, -4, -63, -1, -56, -7, -56, -12, -50, -17, -45, -17), PackedVector2Array(-45, 28, -49, 24, -46, 19, -50, 16, -47, 14, -48, 10, -53, 5, -62, 4, -55, -1, -55, -4, -63, -1, -56, -7, -56, -12, -50, -17, -45, -17), PackedVector2Array(-46, 8, -51, 7, -46, 4, -46, 0, -52, 2, -44, -3, -44, 9), PackedVector2Array(-45, 28, -49, 24, -46, 19, -50, 16, -47, 14, -48, 10, -53, 5, -62, 4, -55, -1, -55, -4, -63, -1, -56, -7, -56, -12, -50, -17, -45, -17), PackedVector2Array(-42.597, 51.031998, -61.000008, 23.000002, -60.00001, 17, -62.000008, 15.999993, -60.000008, 10.999998, -64.00001, 4.0000024, -77, 2.9999976, -69.00001, -3.000007, -70.00002, -5, -76.99999, -3.000021, -69.99999, -11.000018, -63.999996, -18.000008, -55.999996, -19.000013, -50.000004, -24.999989, -49.000008, -20.999992, -52.99998, -18.999992, -44, -16.999998), PackedVector2Array(-46, 49, -64, 24, -65, 17, -66, 13, -64, 10, -66, 5, -78, 2, -71, -6, -79, -5, -74, -12, -68, -19, -63, -21, -54, -25, -52, -20, -52.59091, -17.727278, -44, -15.818187), PackedVector2Array(-46, 49, -64, 24, -65, 17, -66, 13, -64, 10, -66, 5, -78, 2, -71, -6, -79, -5, -74, -12, -68, -19, -63, -21, -54, -25, -52, -20, -52.59091, -17.727278, -44, -15.818187), PackedVector2Array(-45, 28, -49, 24, -46, 19, -50, 16, -47, 14, -48, 10, -53, 5, -62, 4, -55, -1, -55, -4, -63, -1, -56, -7, -56, -12, -50, -17, -45, -17)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("InteractiveChoiceArea2D/CollisionPolygon2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.33333334, 0.41666666, 0.5, 0.5833333, 0.6666667, 0.8333333, 0.9166667, 1, 1.1666667, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 0), Vector2(4, 3), Vector2(6.204999, 4.264999), Vector2(8, 6), Vector2(2, 10), Vector2(2, 10), Vector2(-26, 18), Vector2(-16, 7), Vector2(-16.597, 3.9680011), Vector2(-26, 18)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("InteractiveChoiceArea2D/CollisionPolygon2D:scale")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.8333334, 0.9166667, 2),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 1), Vector2(-1, 1), Vector2(-1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_661ry"]
+_data = {
+&"new_animation": SubResource("Animation_gqq7n")
+}
+
+[node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" unique_id=2092602890]
+sprite_frames = ExtResource("1_gqq7n")
+script = ExtResource("2_661ry")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=79610873]
+libraries/ = SubResource("AnimationLibrary_661ry")
+autoplay = &"new_animation"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=51495061]
+script = ExtResource("3_661ry")
+next_choiced_scene = "uid://5ylbu6ix1b2c"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=831011637]
+polygon = PackedVector2Array(-45.833336, 11.333277, -50.66667, 9.833285, -46, 6.499957, -46.666656, 2.6666212, -51.16668, 3.9999657, -44.666656, -0.8333702, -45.499973, 8.333344, -46.999947, 8.166681, -45.8333, 7.3333616, -45.8333, 6.83337, -47.16661, 7.3333616, -45.999966, 6.333379, -45.999966, 5.500059, -44.999985, 4.6667404, -44.166664, 4.6667404)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2112350423]
+stream = ExtResource("4_6nadf")
+autoplay = true
+bus = &"Voice"

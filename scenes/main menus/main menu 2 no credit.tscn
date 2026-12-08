@@ -45,10 +45,20 @@ polygon = PackedVector2Array(-218, -131, -239, -25, 321, 30, 358, -114)
 
 [node name="Full credits" type="Area2D" parent="." unique_id=1250567737]
 script = ExtResource("4_l3twd")
+next_choiced_scene = "uid://i5m5se1jjbqy"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Full credits" unique_id=1653794334]
 polygon = PackedVector2Array(359, 309, 344, 409, 864, 544, 898, 412)
+
+[node name="main menu" type="Area2D" parent="." unique_id=1266311771]
+script = ExtResource("3_l3twd")
+next_choiced_scene = "uid://nxmineeqrr22"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="main menu" type="CollisionPolygon2D" parent="main menu" unique_id=164149409]
+position = Vector2(23, -121)
+polygon = PackedVector2Array(353, 321, 348, 419, 878, 525, 909, 384)
 
 [node name="pebble2 people cry" type="Area2D" parent="." unique_id=794707297]
 script = ExtResource("5_kc3as")
@@ -59,5 +69,3 @@ polygon = PackedVector2Array(543, 535, 502, 550, 495, 570, 471, 584, 456, 608, 4
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="pebble2 people cry" unique_id=796089589]
 polygon = PackedVector2Array(616, 577, 608, 586, 586, 586, 563, 601, 553, 623, 563, 634, 595, 635, 636, 633, 645, 615, 636, 601, 652, 597, 656, 582, 644, 569, 627, 567)
-
-[node name="no collision for now" type="Node" parent="." unique_id=1112148872]

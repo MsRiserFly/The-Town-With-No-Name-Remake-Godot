@@ -24,6 +24,7 @@ AmigaTransition="*uid://b88c2iw7irs15"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+window/ios/allow_high_refresh_rate=false
 
 [input]
 

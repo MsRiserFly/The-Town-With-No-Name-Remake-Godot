@@ -1,0 +1,210 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dt12smp5tcix8"]
+
+[ext_resource type="Texture2D" uid="uid://rnrjrmoulmel" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_1.png" id="1_h24i8"]
+[ext_resource type="Texture2D" uid="uid://bwtlym1vaokb" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_2.png" id="2_bhh0q"]
+[ext_resource type="Texture2D" uid="uid://bpttihg5acb2n" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_3.png" id="3_hwpwx"]
+[ext_resource type="Texture2D" uid="uid://cwe8ni1xrbakd" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_4.png" id="4_ki6eu"]
+[ext_resource type="Texture2D" uid="uid://bc2cjeiiu1euo" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_5.png" id="5_j748v"]
+[ext_resource type="Texture2D" uid="uid://bjrfas1m5dwum" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_6.png" id="6_sj331"]
+[ext_resource type="Texture2D" uid="uid://c8wlfd2tucfer" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_7.png" id="7_ecn5j"]
+[ext_resource type="Texture2D" uid="uid://d2id13a7hqv5k" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_8.png" id="8_4kqfc"]
+[ext_resource type="Texture2D" uid="uid://14bodt6hargd" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_9.png" id="9_yv1e8"]
+[ext_resource type="Texture2D" uid="uid://cismtaw0bpbig" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_10.png" id="10_gklgr"]
+[ext_resource type="Texture2D" uid="uid://0pypm40tuxha" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_11.png" id="11_tbj7d"]
+[ext_resource type="Texture2D" uid="uid://cpos2r3hisc63" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_12.png" id="12_osboq"]
+[ext_resource type="Texture2D" uid="uid://c1n8oh6d30cbp" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_13.png" id="13_te37v"]
+[ext_resource type="Texture2D" uid="uid://b0286vjsac84v" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_14.png" id="14_637ld"]
+[ext_resource type="Texture2D" uid="uid://b2tqcjq06bgsa" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_15.png" id="15_deijp"]
+[ext_resource type="Texture2D" uid="uid://bi2e5s65xmgof" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_16.png" id="16_usa3r"]
+[ext_resource type="Texture2D" uid="uid://2cdt22vf7d3" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_17.png" id="17_7yea1"]
+[ext_resource type="Texture2D" uid="uid://clxagr8obgp12" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_18.png" id="18_5364i"]
+[ext_resource type="Texture2D" uid="uid://5rko5mfaxxic" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_19.png" id="19_17sn1"]
+[ext_resource type="Texture2D" uid="uid://c42b0ya1317b" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_20.png" id="20_ir7ig"]
+[ext_resource type="Texture2D" uid="uid://bgh0x8vpij5jj" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_21.png" id="21_wiwa8"]
+[ext_resource type="Texture2D" uid="uid://cu0tp1sgys2b1" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_22.png" id="22_bopic"]
+[ext_resource type="Texture2D" uid="uid://pwis2la5iwvu" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_23.png" id="23_sybyd"]
+[ext_resource type="Texture2D" uid="uid://cvd0mlltu40bl" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_24.png" id="24_vic4g"]
+[ext_resource type="Texture2D" uid="uid://dvmdv6nilrhb5" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_25.png" id="25_blydk"]
+[ext_resource type="Texture2D" uid="uid://1kqfqmufivgy" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_26.png" id="26_k2opy"]
+[ext_resource type="Texture2D" uid="uid://5vxk8dgw2gyr" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_27.png" id="27_bg36q"]
+[ext_resource type="Texture2D" uid="uid://bi045mub20fht" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_28.png" id="28_e3je8"]
+[ext_resource type="Texture2D" uid="uid://wrvo3ppfy88v" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_29.png" id="29_p3r21"]
+[ext_resource type="Texture2D" uid="uid://cuofj8fh7adto" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_30.png" id="30_36r0d"]
+[ext_resource type="Texture2D" uid="uid://bikb8ojo7l1jd" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_31.png" id="31_lt27c"]
+[ext_resource type="Texture2D" uid="uid://dmgtss3350wty" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_32.png" id="32_fseg2"]
+[ext_resource type="Texture2D" uid="uid://ct6t1n1icav25" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_33.png" id="33_j2rdb"]
+[ext_resource type="Texture2D" uid="uid://b6kbao433yj5g" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_34.png" id="34_qfbto"]
+[ext_resource type="Texture2D" uid="uid://0iv5ncp2a07v" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_35.png" id="35_okcp8"]
+[ext_resource type="Texture2D" uid="uid://c0t67uvdw1rei" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_36.png" id="36_n5ot5"]
+[ext_resource type="Texture2D" uid="uid://pe8bsqkjv27d" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_37.png" id="37_g1smt"]
+[ext_resource type="Texture2D" uid="uid://b2q32tht3tsgq" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_38.png" id="38_sqiy8"]
+[ext_resource type="Texture2D" uid="uid://cd5lkpgnviwq6" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_39.png" id="39_poxxa"]
+[ext_resource type="Texture2D" uid="uid://bcwoy0p4edgcs" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_40.png" id="40_hnc3e"]
+[ext_resource type="Texture2D" uid="uid://bfvy4pwthewpw" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_41.png" id="41_mb7bm"]
+[ext_resource type="Texture2D" uid="uid://but3h73gjon7e" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_42.png" id="42_jooqr"]
+[ext_resource type="Texture2D" uid="uid://bcyro8bnrank8" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_43.png" id="43_yqa8k"]
+[ext_resource type="Texture2D" uid="uid://doyhs2rhi0lys" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_44.png" id="44_8p6uy"]
+[ext_resource type="Texture2D" uid="uid://u22nomb6qatk" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_45.png" id="45_1r2tt"]
+[ext_resource type="Texture2D" uid="uid://bmg833r3c2rd7" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_46.png" id="46_81y45"]
+[ext_resource type="Texture2D" uid="uid://bkbuhrcc2kfxh" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_47.png" id="47_7aa7c"]
+[ext_resource type="Texture2D" uid="uid://raoxejpkr8hc" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_48.png" id="48_k0bxc"]
+[ext_resource type="Texture2D" uid="uid://drenqy3ob62pc" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_49.png" id="49_8mfn0"]
+[ext_resource type="Texture2D" uid="uid://b4rewwfcswrth" path="res://assets/animated cutscene/tutorial/cdtv remote anim/CDTVREMOTEANIM_McJp_50.png" id="50_30qus"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_h24i8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_bhh0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hwpwx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ki6eu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_j748v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_sj331")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ecn5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4kqfc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yv1e8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gklgr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tbj7d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_osboq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_te37v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_637ld")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_deijp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_usa3r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_7yea1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_5364i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_17sn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ir7ig")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_wiwa8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_bopic")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_sybyd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_vic4g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_blydk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_k2opy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_bg36q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_e3je8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_p3r21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_36r0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_lt27c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_fseg2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_j2rdb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_qfbto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_okcp8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_n5ot5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_g1smt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sqiy8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_poxxa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_hnc3e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_mb7bm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_jooqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_yqa8k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_8p6uy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1r2tt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_81y45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_7aa7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_k0bxc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_8mfn0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_30qus")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]

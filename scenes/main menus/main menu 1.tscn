@@ -2,6 +2,14 @@
 
 [ext_resource type="Texture2D" uid="uid://bne1tsvsjy1k0" path="res://assets/animated cutscene/main menu/OPTIONSIGN.png" id="1_n48mh"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_wk6ux"]
+[ext_resource type="Script" uid="uid://ou320bhoq42g" path="res://script/autosave progress/load autosave progression.gd" id="3_npb17"]
+[ext_resource type="Script" uid="uid://c5cw2uj0n2ma7" path="res://scenes/main menus/settings.gd" id="4_3shaj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3shaj"]
+size = Vector2(323, 117.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(219, 86)
 
 [node name="Control" type="TextureRect" unique_id=959840566]
 anchors_preset = 15
@@ -13,6 +21,7 @@ texture = ExtResource("1_n48mh")
 
 [node name="tutorial" type="Area2D" parent="." unique_id=1054880737]
 script = ExtResource("2_wk6ux")
+next_choiced_scene = "uid://dmveac8wm03c7"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="tutorial" unique_id=1558223492]
@@ -28,6 +37,7 @@ polygon = PackedVector2Array(378, 203, 363, 299, 902, 396, 937, 259)
 
 [node name="main menu" type="Area2D" parent="." unique_id=2069905870]
 script = ExtResource("2_wk6ux")
+next_choiced_scene = "uid://nxmineeqrr22"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="main menu" unique_id=361801030]
@@ -42,3 +52,47 @@ polygon = PackedVector2Array(543, 535, 502, 550, 495, 570, 471, 584, 456, 608, 4
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="pebble people" unique_id=487868508]
 polygon = PackedVector2Array(616, 577, 608, 586, 586, 586, 563, 601, 553, 623, 563, 634, 595, 635, 636, 633, 645, 615, 636, 601, 652, 597, 656, 582, 644, 569, 627, 567)
+
+[node name="continue" type="Area2D" parent="." unique_id=903303905]
+script = ExtResource("3_npb17")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="continue" unique_id=1705259797]
+position = Vector2(174.5, 151.25)
+shape = SubResource("RectangleShape2D_3shaj")
+
+[node name="Label" type="Label" parent="continue" unique_id=86341294]
+offset_left = 23.0
+offset_top = 102.0
+offset_right = 94.0
+offset_bottom = 125.0
+theme_override_font_sizes/font_size = 69
+text = "Continue"
+metadata/_edit_use_anchors_ = true
+
+[node name="Settings" type="Area2D" parent="." unique_id=1858610571]
+position = Vector2(75, 502)
+script = ExtResource("4_3shaj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Settings" unique_id=401816926]
+visible = false
+position = Vector2(99.5, 33)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="Label" type="Label" parent="Settings" unique_id=1226034027]
+offset_right = 197.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 51
+text = "Settings"
+
+[node name="ColorRect" type="ColorRect" parent="Settings/Label" unique_id=75092609]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.32999998, 0.32999998, 1, 0.5411765)

@@ -275,3 +275,6 @@ script = ExtResource("1_c2gd8")
 next_scene_path = "res://scenes/stable/what now stable.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx"), SubResource("SpriteFrames_wrvch")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1475492987]
+autoplay = true

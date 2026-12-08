@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://nxmineeqrr22"]
+
+[ext_resource type="Texture2D" uid="uid://ct4qc6hodlf01" path="res://assets/animated cutscene/main menu/MAINMENUPICCY_01.png" id="1_dbqai"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_napu8"]
+[ext_resource type="Script" uid="uid://du0c0ep8klm2d" path="res://scenes/main menus/full_credits.gd" id="2_sr363"]
+[ext_resource type="AudioStream" uid="uid://byymstt382d37" path="res://assets/audio/JUSTIN/SPACEDOORS.ogg" id="3_napu8"]
+[ext_resource type="Script" uid="uid://c3sxk83hbrbpv" path="res://scenes/main menus/making_of_town.gd" id="3_v4i3c"]
+[ext_resource type="AudioStream" uid="uid://caj1phabveyto" path="res://assets/audio/sfx/enter where now/WUSCH.ogg" id="6_nht1l"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(1013, 91)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v4i3c"]
+size = Vector2(861, 72)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sr363"]
+size = Vector2(1009.5, 151)
+
+[node name="ExtrasMainMenu" type="TextureRect" unique_id=447627330]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_dbqai")
+
+[node name="back to previous" type="Area2D" parent="." unique_id=777296226]
+script = ExtResource("2_sr363")
+next_choiced_scene = "uid://chd82p7b3doca"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="back to previous" unique_id=1788030206]
+position = Vector2(544.5, 184.5)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="special mystery" type="Area2D" parent="." unique_id=1391193161]
+script = ExtResource("2_napu8")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="special mystery" unique_id=1315380386]
+position = Vector2(471.5, 278)
+shape = SubResource("RectangleShape2D_v4i3c")
+
+[node name="making of town" type="Area2D" parent="." unique_id=2018255906]
+script = ExtResource("3_v4i3c")
+next_choiced_scene = "uid://cv4r08iu6gt0v"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="making of town" unique_id=757018849]
+position = Vector2(546.25, 397.5)
+shape = SubResource("RectangleShape2D_sr363")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="making of town" unique_id=1797043714]
+stream = ExtResource("3_napu8")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1838361458]
+stream = ExtResource("6_nht1l")
+autoplay = true

@@ -7,6 +7,8 @@
 process_mode = 3
 layer = 5
 script = ExtResource("1_a4bvs")
+transition_start_duration = 1.0
+transition_end_duration = 1.5
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=2051743508]
 material = ExtResource("1_bta6n")

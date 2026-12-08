@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://5ylbu6ix1b2c"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_ujnbg"]
+[ext_resource type="SpriteFrames" uid="uid://dt12smp5tcix8" path="res://resource/spriteframes/tutorial/remote cdtv.tres" id="2_hf4wr"]
+[ext_resource type="Texture2D" uid="uid://bdfcee0y4xwpb" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_1.png" id="3_qw5co"]
+[ext_resource type="Texture2D" uid="uid://f5ow8ddd28i3" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_2.png" id="4_s6hcv"]
+[ext_resource type="Texture2D" uid="uid://eyswx175xeb5" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_3.png" id="5_x0o8b"]
+[ext_resource type="Texture2D" uid="uid://tiayg84be7hd" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_4.png" id="6_1c3l4"]
+[ext_resource type="Texture2D" uid="uid://bsj4fta3wc4ne" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_5.png" id="7_k78th"]
+[ext_resource type="Texture2D" uid="uid://drlv53nbsesjs" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_6.png" id="8_603d1"]
+[ext_resource type="Texture2D" uid="uid://dhkt1ym5dv4v1" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_7.png" id="9_lbhks"]
+[ext_resource type="Texture2D" uid="uid://cnvbsw34tysxr" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_8.png" id="10_k2ate"]
+[ext_resource type="Texture2D" uid="uid://c1d0s8llryoc7" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_9.png" id="11_wgxbt"]
+[ext_resource type="Texture2D" uid="uid://8gnwr8txexa3" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_10.png" id="12_pfa8i"]
+[ext_resource type="Texture2D" uid="uid://dtn4kkxbheqj3" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_11.png" id="13_8ei0q"]
+[ext_resource type="Texture2D" uid="uid://bwe6hpa46m158" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_12.png" id="14_nppox"]
+[ext_resource type="Texture2D" uid="uid://wt8i0f8xj60e" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_13.png" id="15_r0ats"]
+[ext_resource type="Texture2D" uid="uid://d3htjdxl6omue" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_14.png" id="16_1f4pt"]
+[ext_resource type="Texture2D" uid="uid://dd5rlksofojjs" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_15.png" id="17_p3y53"]
+[ext_resource type="Texture2D" uid="uid://cxxynr7wpgloc" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_16.png" id="18_buyc4"]
+[ext_resource type="Texture2D" uid="uid://c66o6wn6pquma" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_17.png" id="19_4a11j"]
+[ext_resource type="Texture2D" uid="uid://cabtv5ko8xrkq" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_18.png" id="20_ttibw"]
+[ext_resource type="Texture2D" uid="uid://bmtbo1vt8p8iw" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_19.png" id="21_w8hcg"]
+[ext_resource type="Texture2D" uid="uid://b2yniwkwtkqa2" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_20.png" id="22_o75q4"]
+[ext_resource type="Texture2D" uid="uid://bxvouqsr3tb7f" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_21.png" id="23_skgjb"]
+[ext_resource type="Texture2D" uid="uid://liy8777pa8ip" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_22.png" id="24_d7tb1"]
+[ext_resource type="Texture2D" uid="uid://b3nrvcruen86k" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_23.png" id="25_7goeo"]
+[ext_resource type="Texture2D" uid="uid://5a0p2rhtbll1" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_24.png" id="26_lf2q6"]
+[ext_resource type="Texture2D" uid="uid://cq61risqg6acy" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_25.png" id="27_1cwu3"]
+[ext_resource type="Texture2D" uid="uid://bxlkw7jbfkhp3" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_26.png" id="28_ll3ur"]
+[ext_resource type="Texture2D" uid="uid://dnmobr048i3r7" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_27.png" id="29_j4ynd"]
+[ext_resource type="Texture2D" uid="uid://cewenxka0wlm6" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_28.png" id="30_3oonc"]
+[ext_resource type="Texture2D" uid="uid://pajbn5m8cuo3" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_29.png" id="31_l0al6"]
+[ext_resource type="Texture2D" uid="uid://db1jad7cqj72p" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_30.png" id="32_dient"]
+[ext_resource type="Texture2D" uid="uid://bw3u3teoxi1fh" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_31.png" id="33_klcr6"]
+[ext_resource type="Texture2D" uid="uid://d2n2x61pwg76v" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_32.png" id="34_3s4gw"]
+[ext_resource type="Texture2D" uid="uid://rc3smir1hun4" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_33.png" id="35_dwljq"]
+[ext_resource type="Texture2D" uid="uid://c4d7fnph7y6t4" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_34.png" id="36_4djan"]
+[ext_resource type="Texture2D" uid="uid://cymjtv5d1rcyp" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_35.png" id="37_in3he"]
+[ext_resource type="Texture2D" uid="uid://ksne0wteex8x" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_36.png" id="38_f8iu6"]
+[ext_resource type="Texture2D" uid="uid://dfefwlpb685x" path="res://assets/animated cutscene/tutorial/the town with no name landscape cover/TTWNNTITLENTSC.png" id="39_1panc"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="40_5adxw"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_aj33m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qw5co")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s6hcv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x0o8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1c3l4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_k78th")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_603d1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lbhks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_k2ate")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wgxbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_pfa8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_8ei0q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nppox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_r0ats")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_1f4pt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_p3y53")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_buyc4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_4a11j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ttibw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_w8hcg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_o75q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_skgjb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_d7tb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_7goeo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_lf2q6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_1cwu3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_ll3ur")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_j4ynd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_3oonc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_l0al6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_dient")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_klcr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_3s4gw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_dwljq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_4djan")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_in3he")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_f8iu6")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_elmo0"]
+animations = [{
+"frames": [{
+"duration": 6.0,
+"texture": ExtResource("39_1panc")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=717693887]
+script = ExtResource("1_ujnbg")
+next_scene_path = "res://scenes/main menus/main menu 1.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_hf4wr"), SubResource("SpriteFrames_aj33m"), SubResource("SpriteFrames_elmo0")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=1104199072]
+script = ExtResource("40_5adxw")
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"

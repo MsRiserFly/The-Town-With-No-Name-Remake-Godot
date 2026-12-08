@@ -2,9 +2,14 @@
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_qgnob"]
 [ext_resource type="SpriteFrames" uid="uid://dr4qm17jkrwpl" path="res://resource/spriteframes/notshane/just one more page.tres" id="2_l2jgo"]
+[ext_resource type="AudioStream" uid="uid://bidi4835bhvxj" path="res://assets/audio/voice/OTHER/Just one more page.ogg" id="3_l2jgo"]
 
 [node name="NotshaneDies1" type="AnimatedSprite2D" unique_id=122959991]
 script = ExtResource("1_qgnob")
 next_scene_path = "res://scenes/notshane/notshane gameover screen.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_l2jgo")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=257982207]
+stream = ExtResource("3_l2jgo")
+autoplay = true

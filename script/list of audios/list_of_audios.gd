@@ -9,7 +9,6 @@ func _ready() -> void:
 	if get_parent():
 		if get_parent() is AnimatedCutsceneSprite2D_sprite_array:
 			animated_sprite = $'..'
-		
 	if not animated_sprite.sprite_frames_changed.is_connected(_on_first_nasty_ned_sprite_frames_changed):
 		animated_sprite.sprite_frames_changed.connect(_on_first_nasty_ned_sprite_frames_changed)
 

@@ -1,60 +1,9 @@
 [gd_scene format=3 uid="uid://bgw605hnwrd2p"]
 
-[ext_resource type="Texture2D" uid="uid://cq5353fm3ink7" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_1.png" id="1_l374y"]
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="1_pdtpg"]
-[ext_resource type="Texture2D" uid="uid://dne86wwjdyoll" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_2.png" id="2_e5fkc"]
-[ext_resource type="Texture2D" uid="uid://bpklvmgd7u1dc" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_3.png" id="3_ic1td"]
-[ext_resource type="Texture2D" uid="uid://dvxyynkyx8sqk" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_4.png" id="4_rrk5y"]
-[ext_resource type="Texture2D" uid="uid://coa78e5ex2c2g" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_5.png" id="5_0ly3v"]
-[ext_resource type="Texture2D" uid="uid://c5ooqdjupk4v5" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_6.png" id="6_qhn26"]
-[ext_resource type="Texture2D" uid="uid://hfcu3hlimj2" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_7.png" id="7_0lgec"]
-[ext_resource type="Texture2D" uid="uid://ckge5r2bet45y" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_8.png" id="8_6opaa"]
-[ext_resource type="Texture2D" uid="uid://ywmvrkw3na37" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_9.png" id="9_x5dc8"]
-[ext_resource type="Texture2D" uid="uid://dwtj2o0hfg0hq" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_10.png" id="10_tfe6x"]
-[ext_resource type="Texture2D" uid="uid://uipf03kjhykq" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/grab drink qte/SLIDEGLASSANIM_McJp_11.png" id="11_q1ahn"]
+[ext_resource type="SpriteFrames" uid="uid://c525dhwg2502a" path="res://resource/spriteframes/saloon packed scene/drinking/qte drink bartender.tres" id="1_ysdg1"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="13_wq64l"]
 [ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="14_e5fkc"]
-
-[sub_resource type="SpriteFrames" id="SpriteFrames_gp4fx"]
-animations = [{
-"frames": [{
-"duration": 1.0,
-"texture": ExtResource("1_l374y")
-}, {
-"duration": 1.0,
-"texture": ExtResource("2_e5fkc")
-}, {
-"duration": 1.0,
-"texture": ExtResource("3_ic1td")
-}, {
-"duration": 1.0,
-"texture": ExtResource("4_rrk5y")
-}, {
-"duration": 1.0,
-"texture": ExtResource("5_0ly3v")
-}, {
-"duration": 1.0,
-"texture": ExtResource("6_qhn26")
-}, {
-"duration": 1.0,
-"texture": ExtResource("7_0lgec")
-}, {
-"duration": 1.0,
-"texture": ExtResource("8_6opaa")
-}, {
-"duration": 1.0,
-"texture": ExtResource("9_x5dc8")
-}, {
-"duration": 1.0,
-"texture": ExtResource("10_tfe6x")
-}, {
-"duration": 1.0,
-"texture": ExtResource("11_q1ahn")
-}],
-"loop": 0,
-"name": &"default",
-"speed": 10.0
-}]
 
 [sub_resource type="Animation" id="Animation_ic1td"]
 length = 1.0000100149013105
@@ -122,7 +71,7 @@ _data = {
 [node name="NotshaneQteDrink" type="AnimatedSprite2D" unique_id=2044336181]
 position = Vector2(575.99994, 324)
 scale = Vector2(3.6, 3.24)
-sprite_frames = SubResource("SpriteFrames_gp4fx")
+sprite_frames = ExtResource("1_ysdg1")
 script = ExtResource("1_pdtpg")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
 

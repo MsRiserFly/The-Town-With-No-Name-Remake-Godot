@@ -13,3 +13,4 @@ metadata/_custom_type_script = "uid://ufi4lln7jkoy"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2036858415]
 stream = ExtResource("3_yfj2g")
 autoplay = true
+bus = &"Music"

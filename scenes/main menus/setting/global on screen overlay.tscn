@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://cx6hil4l3sar1"]
+
+[ext_resource type="Script" uid="uid://bjban4dyqqct7" path="res://scenes/main menus/setting/global_on_screen_overlay.gd" id="1_o3t3i"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=34432972]
+process_mode = 3
+layer = 5
+visible = false
+script = ExtResource("1_o3t3i")
+
+[node name="Control" type="Control" parent="." unique_id=1219738404]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=1442751100]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="setting" type="Button" parent="Control/HBoxContainer" unique_id=92460116]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Setting"
+
+[node name="main menu" type="Button" parent="Control/HBoxContainer" unique_id=349269394]
+layout_mode = 2
+text = "main menu"
+
+[connection signal="pressed" from="Control/HBoxContainer/setting" to="." method="_on_setting_pressed"]
+[connection signal="pressed" from="Control/HBoxContainer/main menu" to="." method="_on_main_menu_pressed"]

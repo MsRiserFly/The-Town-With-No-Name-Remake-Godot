@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://crkkqu0nqdevx" path="res://assets/animated cutscene/jailhouse/what now/WHATNOW_005_McJp_1.png" id="1_wpppm"]
 [ext_resource type="Script" uid="uid://d1b835tebbiqt" path="res://scenes/saloon/what now/out_in_street.gd" id="2_k8dow"]
 [ext_resource type="Script" uid="uid://bxeqa7sng0xi0" path="res://scenes/jailhouse/checkout jail gallery.gd" id="3_k8dow"]
+[ext_resource type="AudioStream" uid="uid://caj1phabveyto" path="res://assets/audio/sfx/enter where now/WUSCH.ogg" id="4_biqhr"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(630, 96)
@@ -34,3 +35,8 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="InteractiveChoiceArea2D2" unique_id=1084403084]
 position = Vector2(772, 375)
 shape = SubResource("RectangleShape2D_k8dow")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=193924839]
+stream = ExtResource("4_biqhr")
+autoplay = true
+bus = &"Sfx"

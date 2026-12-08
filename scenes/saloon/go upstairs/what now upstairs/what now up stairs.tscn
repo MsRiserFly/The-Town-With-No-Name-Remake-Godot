@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://eapyts0f63a0" path="res://assets/animated cutscene/saloon packed folder/what now/WHATNOW02_McJp_1.png" id="1_h7ul8"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_qu0p7"]
+[ext_resource type="AudioStream" uid="uid://caj1phabveyto" path="res://assets/audio/sfx/enter where now/WUSCH.ogg" id="3_o2qys"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(598, 76)
@@ -62,3 +63,8 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="4 last foor" unique_id=2093497602]
 position = Vector2(9.5, -4.5)
 shape = SubResource("RectangleShape2D_v63l2")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1710925865]
+stream = ExtResource("3_o2qys")
+autoplay = true
+bus = &"Sfx"

@@ -13,4 +13,5 @@ sprite_array = Array[SpriteFrames]([ExtResource("2_mg7pe"), ExtResource("3_dch8b
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=512394094]
+bus = &"Music"
 script = ExtResource("5_mg7pe")

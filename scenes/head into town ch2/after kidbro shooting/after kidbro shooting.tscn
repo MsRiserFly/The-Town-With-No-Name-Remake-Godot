@@ -17,4 +17,5 @@ metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 script = ExtResource("4_6hi38")
 animated_sprite = NodePath("..")
 audiolist = Array[AudioStream]([ExtResource("5_6hi38"), ExtResource("6_dpfiy")])
+audio_bus_array = Array[int]([2, 1])
 metadata/_custom_type_script = "uid://x7hm4rguj4vk"

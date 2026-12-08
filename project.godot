@@ -11,14 +11,19 @@ config_version=5
 [application]
 
 config/name="the town with no name hardcoded"
-run/main_scene="uid://da1dmmu0skecj"
+run/main_scene="uid://i5m5se1jjbqy"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[audio]
+
+buses/default_bus_layout="uid://nv64dsavxpso"
 
 [autoload]
 
 SettingsAutoload="*uid://dded5dsa5ot5n"
 GlobalVariables="*uid://b3bxld7sbct5b"
 AmigaTransition="*uid://b88c2iw7irs15"
+GlobalOnScreenOverlay="*uid://cx6hil4l3sar1"
 
 [display]
 

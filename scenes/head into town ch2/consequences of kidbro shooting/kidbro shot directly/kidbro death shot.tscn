@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bn7u7oywpdw8x"]
 
 [ext_resource type="Script" uid="uid://chue5bse86mas" path="res://scenes/head into town ch2/consequences of kidbro shooting/kidbro shot directly/kidbro_death_shot.gd" id="1_0dtrx"]
-[ext_resource type="AudioStream" uid="uid://dqudakgu08en4" path="res://assets/audio/voice/EB LITTLEST BROTHER/1- Thats torn it.wav" id="2_3ijjy"]
+[ext_resource type="AudioStream" uid="uid://5amwttwojstg" path="res://assets/audio/voice/EB LITTLEST BROTHER/1- Thats torn it.ogg" id="2_3ijjy"]
 
 [node name="KidbroDeathShot" type="AnimatedSprite2D" unique_id=1652121437]
 script = ExtResource("1_0dtrx")
@@ -11,3 +11,4 @@ metadata/_custom_type_script = "uid://bu532j6njksdf"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1903893711]
 stream = ExtResource("2_3ijjy")
 autoplay = true
+bus = &"Voice"

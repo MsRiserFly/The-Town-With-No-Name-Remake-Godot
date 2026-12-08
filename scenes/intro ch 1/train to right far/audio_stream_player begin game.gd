@@ -6,8 +6,6 @@ extends AudioStreamPlayer
 var target_stop_scene: String = 'res://scenes/intro ch 1/choice menu/where_now_intro.tscn'
 
 func _ready() -> void:
-	if SettingsAutoload:
-		SettingsAutoload.Version_Type = 1
 		
 	match SettingsAutoload.Version_Type:
 		0:
@@ -23,8 +21,16 @@ func _ready() -> void:
 	if not get_tree().node_added.is_connected(_on_node_added):
 		get_tree().node_added.connect(_on_node_added)
 
+	GlobalOnScreenOverlay.main_menu_pressed.connect(_on_main_menu_pressed_signal)
+
 func _on_node_added(node :Node):
 	if node.scene_file_path == target_stop_scene:
-		queue_free()
+		call_deferred('queue_free')
+
+func _on_main_menu_pressed_signal():
+	print("main menu pressed")
+	call_deferred('queue_free')
+
+
 
 #didn't know _on_node_added exist suggested by gemini ai

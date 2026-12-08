@@ -113,6 +113,7 @@ shape = SubResource("RectangleShape2D_qetgx")
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1012142548]
 stream = ExtResource("4_xwop0")
 autoplay = true
+bus = &"Music"
 script = ExtResource("5_1wupj")
 
 [node name="HSlider" type="HSlider" parent="AudioStreamPlayer" unique_id=203493512]

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://m4xb0et50dc5" path="res://scenes/main menus/settings_canvas_layer.gd" id="1_31d4l"]
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=588257844]
+process_mode = 3
 script = ExtResource("1_31d4l")
 
 [node name="Control" type="Control" parent="." unique_id=1204354186]
@@ -63,7 +64,7 @@ size_flags_vertical = 3
 
 [node name="master" type="Label" parent="Control/MarginContainer/AspectRatioContainer/PanelContainer/VBoxContainer/VSplitContainer/MarginContainer/GridContainer" unique_id=137624952]
 layout_mode = 2
-text = "Master"
+text = "Master Audio"
 
 [node name="master HSlider" type="HSlider" parent="Control/MarginContainer/AspectRatioContainer/PanelContainer/VBoxContainer/VSplitContainer/MarginContainer/GridContainer" unique_id=506584085]
 unique_name_in_owner = true

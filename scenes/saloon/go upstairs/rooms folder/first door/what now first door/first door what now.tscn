@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cvmfqan4uex1t" path="res://assets/animated cutscene/saloon packed folder/what now/BATHORNOT_McJp_1.png" id="1_3be2m"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_ua18q"]
+[ext_resource type="AudioStream" uid="uid://caj1phabveyto" path="res://assets/audio/sfx/enter where now/WUSCH.ogg" id="3_wt3on"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(250, 80)
@@ -35,3 +36,8 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="2 nope" unique_id=1067183633]
 position = Vector2(22, 0)
 shape = SubResource("RectangleShape2D_wt3on")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1242473249]
+stream = ExtResource("3_wt3on")
+autoplay = true
+bus = &"Sfx"

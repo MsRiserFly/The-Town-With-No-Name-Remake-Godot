@@ -4,6 +4,10 @@ class_name AudioQueue_Array
 @export var audiolist : Array[AudioStream]
 var audio_stream_player : AudioStreamPlayer
 
+enum AudioBusName {Sfx, Music, Voice}
+
+@export var audio_bus_array : Array[AudioBusName]
+@export var audio_bus_array_stringed : Array[String]
 func _ready() -> void:
 	create_audiostreamplayer()
 	if get_parent():
@@ -12,12 +16,18 @@ func _ready() -> void:
 	if not animated_sprite.sprite_frames_changed.is_connected(_on_first_nasty_ned_sprite_frames_changed):
 		animated_sprite.sprite_frames_changed.connect(_on_first_nasty_ned_sprite_frames_changed)
 
+	print(audio_bus_enum_to_string(0))
+
+
 func _on_first_nasty_ned_sprite_frames_changed() -> void:
 	if not audio_stream_player:
 		create_audiostreamplayer()
 	
-	if audiolist[animated_sprite.index_sprite_array]:
+	
+	if audiolist.get(animated_sprite.index_sprite_array):
 		audio_stream_player.stream = audiolist[animated_sprite.index_sprite_array]
+		#audio_stream_player.bus = audio_bus_enum_to_string(animated_sprite.index_sprite_array)
+		#print(audio_bus_enum_to_string(0))
 		audio_stream_player.play()
 
 func create_audiostreamplayer():
@@ -25,3 +35,13 @@ func create_audiostreamplayer():
 		audio_stream_player = AudioStreamPlayer.new()
 	if not audio_stream_player.is_inside_tree():
 		add_child(audio_stream_player)
+
+func audio_bus_enum_to_string(selected_audiobus:int) -> String:
+	match selected_audiobus:
+		0:
+			"Sfx"
+		AudioBusName.Music:
+			"Music"
+		AudioBusName.Voice:
+			"Voice"
+	return "Error"

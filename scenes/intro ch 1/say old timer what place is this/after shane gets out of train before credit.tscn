@@ -3,9 +3,18 @@
 [ext_resource type="Script" uid="uid://cwarpva5jsbgp" path="res://scenes/intro ch 1/say old timer what place is this/after_shane_gets_out_of_train_before_credit.gd" id="1_d6qou"]
 [ext_resource type="SpriteFrames" uid="uid://cmv0rdfk237a1" path="res://resource/spriteframes/intro ch1/notshane talking to oldtimer.tres" id="2_ggi12"]
 [ext_resource type="SpriteFrames" uid="uid://47vo4olmh75m" path="res://resource/spriteframes/intro ch1/old timer talking.tres" id="3_447w6"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="4_euqrq"]
+[ext_resource type="AudioStream" uid="uid://bdrvogmy4snsw" path="res://assets/audio/voice/old timer/1S -Say old timer, what place is this.ogg" id="5_xx1aq"]
+[ext_resource type="AudioStream" uid="uid://br7eyordnjd18" path="res://assets/audio/voice/old timer/2O- Don't you know where you are.ogg" id="6_duyxq"]
 
 [node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1879391441]
 script = ExtResource("1_d6qou")
 next_scene_path = "res://scenes/intro ch 1/credit.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_ggi12"), ExtResource("3_447w6")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=171063260]
+script = ExtResource("4_euqrq")
+audiolist = Array[AudioStream]([ExtResource("5_xx1aq"), ExtResource("6_duyxq")])
+audio_bus_name = "Voice"
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"

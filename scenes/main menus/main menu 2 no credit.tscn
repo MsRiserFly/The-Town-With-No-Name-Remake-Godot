@@ -6,9 +6,13 @@
 [ext_resource type="Script" uid="uid://du0c0ep8klm2d" path="res://scenes/main menus/full_credits.gd" id="4_l3twd"]
 [ext_resource type="Script" uid="uid://duu4ualvye2h6" path="res://script/custom_classes/interactive examine area2d/Interactive Examine area2d custom class.gd" id="5_kc3as"]
 [ext_resource type="AudioStream" uid="uid://b8sbdci80bqfp" path="res://assets/audio/JUSTIN/FISH!CAT.ogg" id="6_b4ghp"]
+[ext_resource type="Script" uid="uid://c5cw2uj0n2ma7" path="res://scenes/main menus/settings.gd" id="7_yr8gn"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(323, 117.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_t3av2"]
+size = Vector2(219, 86)
 
 [node name="TextureRect" type="TextureRect" unique_id=1157358188]
 anchors_preset = 15
@@ -69,3 +73,31 @@ polygon = PackedVector2Array(543, 535, 502, 550, 495, 570, 471, 584, 456, 608, 4
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="pebble2 people cry" unique_id=796089589]
 polygon = PackedVector2Array(616, 577, 608, 586, 586, 586, 563, 601, 553, 623, 563, 634, 595, 635, 636, 633, 645, 615, 636, 601, 652, 597, 656, 582, 644, 569, 627, 567)
+
+[node name="Settings" type="Area2D" parent="." unique_id=1180895143]
+position = Vector2(75, 502)
+script = ExtResource("7_yr8gn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Settings" unique_id=769868403]
+visible = false
+position = Vector2(99.5, 33)
+shape = SubResource("RectangleShape2D_t3av2")
+
+[node name="Label" type="Label" parent="Settings" unique_id=1233067779]
+offset_right = 197.0
+offset_bottom = 70.0
+theme_override_font_sizes/font_size = 51
+text = "Settings"
+
+[node name="ColorRect" type="ColorRect" parent="Settings/Label" unique_id=2019742754]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -13.0
+offset_right = 13.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.32999998, 0.32999998, 1, 0.5411765)

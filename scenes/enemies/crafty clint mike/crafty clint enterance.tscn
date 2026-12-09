@@ -1,0 +1,264 @@
+[gd_scene format=3 uid="uid://byxrsy7mj34mv"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_47vji"]
+[ext_resource type="SpriteFrames" uid="uid://b8ieam2hxq0tx" path="res://resource/spriteframes/outside/meanwhile/meanwhile.tres" id="2_4b3gk"]
+[ext_resource type="Texture2D" uid="uid://c6k0v61dvsvjf" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_1.png" id="3_k3cu0"]
+[ext_resource type="Texture2D" uid="uid://xv5mu1e5hw0v" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_2.png" id="4_8sk0k"]
+[ext_resource type="Texture2D" uid="uid://dlsbbvf4766vv" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_3.png" id="5_cluoe"]
+[ext_resource type="Texture2D" uid="uid://c3wucbu6lun0t" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_4.png" id="6_cyce2"]
+[ext_resource type="Texture2D" uid="uid://2sxemy458vfa" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_5.png" id="7_mygve"]
+[ext_resource type="Texture2D" uid="uid://8xmtsre2oome" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_6.png" id="8_8e7xk"]
+[ext_resource type="Texture2D" uid="uid://dlpce73wtar70" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_7.png" id="9_4q8mn"]
+[ext_resource type="Texture2D" uid="uid://csex4ihfn3r16" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_8.png" id="10_qx1hk"]
+[ext_resource type="Texture2D" uid="uid://c5hv1ht38hw4i" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_9.png" id="11_ltyf5"]
+[ext_resource type="Texture2D" uid="uid://ythbtfh7fsok" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_10.png" id="12_tsd4j"]
+[ext_resource type="Texture2D" uid="uid://bp7scidil2k7k" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_11.png" id="13_8xo12"]
+[ext_resource type="Texture2D" uid="uid://ehndeh3o3i8x" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_12.png" id="14_n5nej"]
+[ext_resource type="Texture2D" uid="uid://cc8y454lg3pq2" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_13.png" id="15_flh0c"]
+[ext_resource type="Texture2D" uid="uid://biwfm5mgx11so" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_14.png" id="16_hbsod"]
+[ext_resource type="Texture2D" uid="uid://cirijdx4vl6wc" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_15.png" id="17_0elx3"]
+[ext_resource type="Texture2D" uid="uid://byuswsy1kfc3k" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_16.png" id="18_m5gt3"]
+[ext_resource type="Texture2D" uid="uid://cvbb684xa8b8h" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_17.png" id="19_6p0sk"]
+[ext_resource type="Texture2D" uid="uid://bfmqwgmlthglx" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_18.png" id="20_h653f"]
+[ext_resource type="Texture2D" uid="uid://cogxfuaa8dvlj" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_19.png" id="21_0v14u"]
+[ext_resource type="Texture2D" uid="uid://376gu61rjd0r" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_20.png" id="22_xxh75"]
+[ext_resource type="Texture2D" uid="uid://deiqx70hcbx1r" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_21.png" id="23_qr3q4"]
+[ext_resource type="Texture2D" uid="uid://du20e7e2365if" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_22.png" id="24_xqlpd"]
+[ext_resource type="Texture2D" uid="uid://butj8736efc20" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_23.png" id="25_i55li"]
+[ext_resource type="Texture2D" uid="uid://o4oeye82almy" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_24.png" id="26_yfges"]
+[ext_resource type="Texture2D" uid="uid://dn0m8rvtua6n1" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_25.png" id="27_mw11r"]
+[ext_resource type="Texture2D" uid="uid://gjo7yahd6o5s" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_26.png" id="28_yr776"]
+[ext_resource type="SpriteFrames" uid="uid://dphcjswdvse1x" path="res://resource/spriteframes/outside/back in town/back in town.tres" id="29_h2sdn"]
+[ext_resource type="SpriteFrames" uid="uid://b035s0a1mo5p1" path="res://resource/spriteframes/outside/vulture sens telegraph.tres" id="30_awulp"]
+[ext_resource type="Texture2D" uid="uid://cgmtmu01kiaco" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_1.png" id="31_kbaek"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="31_xymgs"]
+[ext_resource type="Texture2D" uid="uid://dq1n0vkgnm6hn" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_2.png" id="32_4v4ry"]
+[ext_resource type="Texture2D" uid="uid://bgnlmqgwiogi7" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_3.png" id="33_nj1ox"]
+[ext_resource type="Texture2D" uid="uid://6ufoq36qabe2" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_4.png" id="34_wm27x"]
+[ext_resource type="Texture2D" uid="uid://bdyxlar4dj0d6" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_5.png" id="35_p01jv"]
+[ext_resource type="Texture2D" uid="uid://1amwb6tomknu" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_6.png" id="36_vadbp"]
+[ext_resource type="Texture2D" uid="uid://benymjyx0s02u" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_7.png" id="37_377ir"]
+[ext_resource type="Texture2D" uid="uid://dgk0jj0qedqch" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_8.png" id="38_vjmse"]
+[ext_resource type="Texture2D" uid="uid://lvwt55gobiom" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_9.png" id="39_sbl6i"]
+[ext_resource type="Texture2D" uid="uid://dkmfdrvgl3m0x" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_10.png" id="40_uolkl"]
+[ext_resource type="Texture2D" uid="uid://dgwwokfn3gg5n" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_11.png" id="41_5dhjr"]
+[ext_resource type="Texture2D" uid="uid://daxxdmmbsw7dc" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_12.png" id="42_er40w"]
+[ext_resource type="Texture2D" uid="uid://b4goigbcjmhd1" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_13.png" id="43_m03xk"]
+[ext_resource type="Texture2D" uid="uid://bg13cfa4ufy2" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_14.png" id="44_672io"]
+[ext_resource type="Texture2D" uid="uid://d3u8f3cyrv83f" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_15.png" id="45_8eshk"]
+[ext_resource type="Texture2D" uid="uid://dbr223hybvyk2" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_16.png" id="46_8afuc"]
+[ext_resource type="Texture2D" uid="uid://cl1cn7chcxvil" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_17.png" id="47_b7dtp"]
+[ext_resource type="Texture2D" uid="uid://doiji8ea3tcjy" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_18.png" id="48_0en40"]
+[ext_resource type="Texture2D" uid="uid://dqmecu5rf43aq" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_19.png" id="49_08d05"]
+[ext_resource type="Texture2D" uid="uid://bwyi7w0tldy46" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_20.png" id="50_1ghec"]
+[ext_resource type="Texture2D" uid="uid://biai8bkg108tv" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_21.png" id="51_6tvya"]
+[ext_resource type="Texture2D" uid="uid://bds2byydh5roy" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_22.png" id="52_1ruei"]
+[ext_resource type="Texture2D" uid="uid://bnia5bpw48i5x" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_23.png" id="53_j348e"]
+[ext_resource type="Texture2D" uid="uid://f2onssgpfqex" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_24.png" id="54_a4phx"]
+[ext_resource type="Texture2D" uid="uid://syf4fyq4yxlq" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_25.png" id="55_lh4cc"]
+[ext_resource type="Texture2D" uid="uid://c71b4k7gdkc27" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_26.png" id="56_yhtx4"]
+[ext_resource type="Texture2D" uid="uid://bs8qjj8bgll51" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_27.png" id="57_dck7r"]
+[ext_resource type="Texture2D" uid="uid://vl38246xdwys" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_28.png" id="58_ecwf3"]
+[ext_resource type="Texture2D" uid="uid://bbudhjscooa5w" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_29.png" id="59_xynru"]
+[ext_resource type="Texture2D" uid="uid://bg8y2srrj17g" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_30.png" id="60_664c2"]
+[ext_resource type="Texture2D" uid="uid://dj60selv0avws" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_31.png" id="61_jxq6k"]
+[ext_resource type="Texture2D" uid="uid://c4uqm7om0vg7r" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_32.png" id="62_fvbla"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_k3cu0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_8sk0k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_cluoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cyce2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mygve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8e7xk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4q8mn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_qx1hk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ltyf5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_tsd4j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_8xo12")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_n5nej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_flh0c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hbsod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0elx3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_m5gt3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6p0sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_h653f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_0v14u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_xxh75")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_qr3q4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_xqlpd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_i55li")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_yfges")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_mw11r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_yr776")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_47vji"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("31_kbaek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_4v4ry")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_nj1ox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_wm27x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_p01jv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_vadbp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_377ir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_vjmse")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_sbl6i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_uolkl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_5dhjr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_er40w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_m03xk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_672io")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_8eshk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_8afuc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_b7dtp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_0en40")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_08d05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_1ghec")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_6tvya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_1ruei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_j348e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_a4phx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_lh4cc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_yhtx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_dck7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_ecwf3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_xynru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_664c2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_jxq6k")
+}, {
+"duration": 48.0,
+"texture": ExtResource("62_fvbla")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1834392364]
+script = ExtResource("1_47vji")
+sprite_array = Array[SpriteFrames]([ExtResource("2_4b3gk"), SubResource("SpriteFrames_qetgx"), ExtResource("29_h2sdn"), ExtResource("30_awulp"), SubResource("SpriteFrames_47vji")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=1878281380]
+script = ExtResource("31_xymgs")
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"

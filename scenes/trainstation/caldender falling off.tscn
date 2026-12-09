@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://5uh6ewq6chdo"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_aukcm"]
+[ext_resource type="SpriteFrames" uid="uid://cihs7e2l7ckl1" path="res://resource/spriteframes/saloon packed scene/calender falling off.tres" id="2_f4tqd"]
+[ext_resource type="AudioStream" uid="uid://bp2g8tgu3e67s" path="res://assets/audio/JUSTIN/WHISTLERFX.ogg" id="3_iwwvg"]
+
+[node name="CaldenderFallingOff" type="AnimatedSprite2D" unique_id=1875199621]
+script = ExtResource("1_aukcm")
+next_scene_path = "res://scenes/trainstation/train comes back.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_f4tqd")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1880909259]
+stream = ExtResource("3_iwwvg")
+autoplay = true
+bus = &"Sfx"

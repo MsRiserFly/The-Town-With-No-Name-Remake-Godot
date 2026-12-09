@@ -70,6 +70,7 @@
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="68_b41bs"]
 [ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="69_ofry0"]
 [ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="70_2rmvn"]
+[ext_resource type="AudioStream" uid="uid://bcdl2at1kwn1" path="res://assets/audio/OUT/GUN2.ogg" id="71_2rmvn"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -275,21 +276,96 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("67_hgxoy")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"default",
 "speed": 12.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(26, 68)
+
+[sub_resource type="Animation" id="Animation_vfehw"]
+resource_name = "new_animation"
+length = 6.250008519598097
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 66]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("InteractiveChoiceArea2D/CollisionShape2D:position")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.16666667, 0.6666667, 1.3333334, 2.25, 2.6666667, 3.4166667, 4.166667, 4.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-145, 44), Vector2(-44, 31), Vector2(-105, -47), Vector2(-10.000001, 23), Vector2(126, 37), Vector2(101.00001, -39), Vector2(48, 31), Vector2(-10, 24)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("InteractiveChoiceArea2D/CollisionShape2D:scale")
+tracks/2/interp = 0
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.5833334, 0.6666667, 2.1666667, 2.25, 4.166667, 4.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.59999996, 0.49999997), Vector2(0.59999996, 0.49999997), Vector2(1.055, 0.872), Vector2(0.63299996, 0.5232), Vector2(1.5191998, 0.47087997)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("AudioStreamPlayer:playing")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 1,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_2rmvn"]
+_data = {
+&"new_animation": SubResource("Animation_vfehw")
+}
+
 [node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" unique_id=634971927]
 sprite_frames = SubResource("SpriteFrames_qetgx")
-autoplay = "default"
 script = ExtResource("68_b41bs")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
+metadata/_edit_lock_ = true
 
 [node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=368917086]
 script = ExtResource("69_ofry0")
+next_choiced_scene = "uid://op8t8qjik622"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+metadata/_edit_lock_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=2087751997]
+position = Vector2(-145, 44)
+shape = SubResource("RectangleShape2D_qetgx")
 
 [node name="AnimationPlayer_Interactive" type="AnimationPlayer" parent="." unique_id=924524847]
+libraries/ = SubResource("AnimationLibrary_2rmvn")
 script = ExtResource("70_2rmvn")
+next_scene_path_animationplayer = "res://scenes/notshane/notshane dies grave rotate.tscn"
 metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2018775148]
+stream = ExtResource("71_2rmvn")
+autoplay = true
+bus = &"Sfx"
+parameters/looping = true

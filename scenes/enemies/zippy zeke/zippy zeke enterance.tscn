@@ -30,6 +30,7 @@
 [ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="27_ljkff"]
 [ext_resource type="AudioStream" uid="uid://dnw6jam704jum" path="res://assets/audio/voice/OTHER/Meanwhile.ogg" id="28_7lhcn"]
 [ext_resource type="SpriteFrames" uid="uid://dphcjswdvse1x" path="res://resource/spriteframes/outside/back in town/back in town.tres" id="28_gq8o8"]
+[ext_resource type="SpriteFrames" uid="uid://b035s0a1mo5p1" path="res://resource/spriteframes/outside/vulture sens telegraph.tres" id="29_gq8o8"]
 [ext_resource type="Texture2D" uid="uid://cv7tun5ktmtke" path="res://assets/animated cutscene/evil/zippy zeke/zeke telegraph/ZEKETELEANIM_McJp_1.png" id="29_p2lb1"]
 [ext_resource type="AudioStream" uid="uid://dlbxnh7glkxoo" path="res://assets/audio/JUSTIN/SFXZEKEMEEP.ogg" id="29_yn2ik"]
 [ext_resource type="Texture2D" uid="uid://b3bpu5atmtojt" path="res://assets/animated cutscene/evil/zippy zeke/zeke telegraph/ZEKETELEANIM_McJp_2.png" id="30_eij61"]
@@ -255,7 +256,7 @@ animations = [{
 
 [node name="ZippyZekeEnterance" type="AnimatedSprite2D" unique_id=68626696]
 script = ExtResource("1_k5ut6")
-sprite_array = Array[SpriteFrames]([ExtResource("2_kwtgb"), SubResource("SpriteFrames_yn2ik"), ExtResource("28_gq8o8"), SubResource("SpriteFrames_wgcw0")])
+sprite_array = Array[SpriteFrames]([ExtResource("2_kwtgb"), SubResource("SpriteFrames_yn2ik"), ExtResource("28_gq8o8"), ExtResource("29_gq8o8"), SubResource("SpriteFrames_wgcw0")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 
 [node name="AudioQueue_Array" type="Node" parent="." unique_id=944133314]

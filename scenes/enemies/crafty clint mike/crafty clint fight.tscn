@@ -1,0 +1,166 @@
+[gd_scene format=3 uid="uid://q1m735fm1o2a"]
+
+[ext_resource type="Texture2D" uid="uid://ca8uq8541frw6" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_1.png" id="1_6kw4d"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="1_nxt2u"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="2_n5n01"]
+[ext_resource type="Texture2D" uid="uid://b0d1yq6dbdj4u" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_2.png" id="2_ug04t"]
+[ext_resource type="AudioStream" uid="uid://bcdl2at1kwn1" path="res://assets/audio/OUT/GUN2.ogg" id="3_s7ih8"]
+[ext_resource type="Texture2D" uid="uid://dghjeek13lwei" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_3.png" id="3_xoskm"]
+[ext_resource type="Texture2D" uid="uid://c2ow0ti12444f" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_4.png" id="4_clo3s"]
+[ext_resource type="Texture2D" uid="uid://blufoneae1kml" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_5.png" id="5_x66ve"]
+[ext_resource type="Texture2D" uid="uid://w6s6i4s3ug0q" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_6.png" id="6_d68eb"]
+[ext_resource type="Texture2D" uid="uid://lu7h6momp6ir" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_7.png" id="7_vqewq"]
+[ext_resource type="Texture2D" uid="uid://bi6fwphnq4da0" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_8.png" id="8_y841n"]
+[ext_resource type="Texture2D" uid="uid://bjswwu8s3hk6a" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_9.png" id="9_b2nla"]
+[ext_resource type="Texture2D" uid="uid://drrcx6w1fm1ht" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_10.png" id="10_c3k1u"]
+[ext_resource type="Texture2D" uid="uid://dpoijib8aam2c" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_11.png" id="11_i6sch"]
+[ext_resource type="Texture2D" uid="uid://s38q7i4pcv5a" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_12.png" id="12_y5hco"]
+[ext_resource type="Texture2D" uid="uid://dgpll1tq8j8vt" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_13.png" id="13_p7720"]
+[ext_resource type="Texture2D" uid="uid://dme7ntcylmr4w" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_14.png" id="14_gjyok"]
+[ext_resource type="Texture2D" uid="uid://dmhw6gw23fjdb" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_15.png" id="15_foy1o"]
+[ext_resource type="Texture2D" uid="uid://dd4i1tcghv4fr" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_16.png" id="16_5cgre"]
+[ext_resource type="Texture2D" uid="uid://cnedc0e28omwd" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_17.png" id="17_myc2u"]
+[ext_resource type="Texture2D" uid="uid://ci1w3m15c1e0d" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_18.png" id="18_8c2nb"]
+[ext_resource type="Texture2D" uid="uid://bsw080efq1a8l" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_19.png" id="19_pc5py"]
+[ext_resource type="Texture2D" uid="uid://bgaskgvnrejtu" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_20.png" id="20_c4i2c"]
+[ext_resource type="Texture2D" uid="uid://j4sbouncdcu0" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_21.png" id="21_mb2vq"]
+[ext_resource type="Texture2D" uid="uid://i772fg4ppg8r" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_22.png" id="22_ijtc6"]
+[ext_resource type="Texture2D" uid="uid://ceekoy2wx1bpg" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_23.png" id="23_pcn66"]
+[ext_resource type="Texture2D" uid="uid://dayks8pul3qal" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_24.png" id="24_r8f5f"]
+[ext_resource type="Texture2D" uid="uid://yalr6dw07xwp" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_25.png" id="25_7cqwo"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="29_ug04t"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_s7ih8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6kw4d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ug04t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_xoskm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_clo3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x66ve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_d68eb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vqewq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_y841n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_b2nla")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_c3k1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_i6sch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y5hco")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_p7720")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_gjyok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_foy1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_5cgre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_myc2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_8c2nb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_pc5py")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_c4i2c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_mb2vq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ijtc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_pcn66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_r8f5f")
+}, {
+"duration": 12.0,
+"texture": ExtResource("25_7cqwo")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="Animation" id="Animation_6kw4d"]
+resource_name = "new_animation"
+length = 2.6666750794731082
+step = 0.083333336
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 2),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 24]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ug04t"]
+_data = {
+&"new_animation": SubResource("Animation_6kw4d")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(34, 85)
+
+[node name="CraftyClintFight" type="AnimatedSprite2D" unique_id=2024213726]
+sprite_frames = SubResource("SpriteFrames_s7ih8")
+frame = 7
+script = ExtResource("1_nxt2u")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AnimationPlayer_Interactive" type="AnimationPlayer" parent="." unique_id=922950090]
+libraries/ = SubResource("AnimationLibrary_ug04t")
+script = ExtResource("2_n5n01")
+next_scene_path_animationplayer = "res://scenes/notshane/notshane dies grave rotate.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=87852906]
+stream = ExtResource("3_s7ih8")
+autoplay = true
+bus = &"Sfx"
+parameters/looping = true
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=910653522]
+script = ExtResource("29_ug04t")
+next_choiced_scene = "uid://op8t8qjik622"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=1466081438]
+position = Vector2(140, 56.5)
+shape = SubResource("RectangleShape2D_qetgx")

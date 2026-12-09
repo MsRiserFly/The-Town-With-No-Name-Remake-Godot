@@ -6,7 +6,17 @@ extends Node
 
 var saved_setting_path := "user://saved_setting.tres"
 func _ready() -> void:
-	var saved_setting : SaveSetting = ResourceLoader.load(saved_setting_path)
+	var saved_setting : SaveSetting
+	if ResourceLoader.exists(saved_setting_path, "SaveSetting"):
+		if saved_setting is SaveSetting:
+			saved_setting = ResourceLoader.load(saved_setting_path, "SaveSetting")
+		else:
+			saved_setting = SaveSetting.new()
+			ResourceSaver.save(saved_setting,saved_setting_path)
+	else:
+		saved_setting = SaveSetting.new()
+		ResourceSaver.save(saved_setting,saved_setting_path)
+	
 	AudioServer.set_bus_volume_linear(0,saved_setting.master_volume/100)
 	AudioServer.set_bus_volume_linear(1,saved_setting.sfx_volume/100)
 	AudioServer.set_bus_volume_linear(2,saved_setting.music_volume/100)

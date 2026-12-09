@@ -52,7 +52,7 @@ func _configure_spriteframes():
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed('ui_accept'):
 		_next_animation()
-		print(index_sprite_array)
+
 
 func _on_sprite_array_finished():
 	#print("parent empty sprite array finished")

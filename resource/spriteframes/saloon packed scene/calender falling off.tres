@@ -1,0 +1,198 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cihs7e2l7ckl1"]
+
+[ext_resource type="Texture2D" uid="uid://cp8177rlqa7wq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_1.png" id="1_8s75d"]
+[ext_resource type="Texture2D" uid="uid://b6qwpy2uh4yqx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_2.png" id="2_1pcse"]
+[ext_resource type="Texture2D" uid="uid://c6kx84tg4fgcq" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_3.png" id="3_tbpbl"]
+[ext_resource type="Texture2D" uid="uid://bka372kho6mj7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_4.png" id="4_7ffy0"]
+[ext_resource type="Texture2D" uid="uid://bx0xnf67l5xkx" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_5.png" id="5_pa48c"]
+[ext_resource type="Texture2D" uid="uid://cg3ednqi26v6o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_6.png" id="6_8swtc"]
+[ext_resource type="Texture2D" uid="uid://yg56ojwcqr4i" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_7.png" id="7_gg7ow"]
+[ext_resource type="Texture2D" uid="uid://cuge40m4a1xah" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_8.png" id="8_o5xav"]
+[ext_resource type="Texture2D" uid="uid://f01gatar1tvp" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_9.png" id="9_6dja8"]
+[ext_resource type="Texture2D" uid="uid://c0cjmhm0gocmi" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_10.png" id="10_u5nd2"]
+[ext_resource type="Texture2D" uid="uid://cvmrgu025hb60" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_11.png" id="11_b7nn4"]
+[ext_resource type="Texture2D" uid="uid://cnibhsb5y43u0" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_12.png" id="12_udvtb"]
+[ext_resource type="Texture2D" uid="uid://c7l0rcongp0hh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_13.png" id="13_oio8f"]
+[ext_resource type="Texture2D" uid="uid://cpg1p6k4ko2mv" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_14.png" id="14_dvnes"]
+[ext_resource type="Texture2D" uid="uid://qju5b7eoshyo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_15.png" id="15_76neu"]
+[ext_resource type="Texture2D" uid="uid://c1thh084eir4d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_16.png" id="16_6y1ff"]
+[ext_resource type="Texture2D" uid="uid://cicrm5wfimeq8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_17.png" id="17_40p8e"]
+[ext_resource type="Texture2D" uid="uid://b8aio8fdbx375" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_18.png" id="18_23dr6"]
+[ext_resource type="Texture2D" uid="uid://crs6e4jj6srku" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_19.png" id="19_8u2tp"]
+[ext_resource type="Texture2D" uid="uid://4lujhb7yw8ca" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_20.png" id="20_ccfw0"]
+[ext_resource type="Texture2D" uid="uid://b0nn00ri7ghfc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_21.png" id="21_r4ukm"]
+[ext_resource type="Texture2D" uid="uid://ph4g4it62w7u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_22.png" id="22_e80sb"]
+[ext_resource type="Texture2D" uid="uid://bxmoqi07s5841" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_23.png" id="23_if02m"]
+[ext_resource type="Texture2D" uid="uid://cjogmjrriuwhm" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_24.png" id="24_urtlj"]
+[ext_resource type="Texture2D" uid="uid://cfus6bh7uhg0u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_25.png" id="25_ir43s"]
+[ext_resource type="Texture2D" uid="uid://j5delfohx7x8" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_26.png" id="26_cw44o"]
+[ext_resource type="Texture2D" uid="uid://cfi6fjrl3hm61" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_27.png" id="27_c13dg"]
+[ext_resource type="Texture2D" uid="uid://bcksx4uhp4mme" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_28.png" id="28_pry14"]
+[ext_resource type="Texture2D" uid="uid://1oi2qe6wl8ss" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_29.png" id="29_q3xlo"]
+[ext_resource type="Texture2D" uid="uid://c2p15wnsnp2l5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_30.png" id="30_uo3yd"]
+[ext_resource type="Texture2D" uid="uid://ckw4wop07g1fr" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_31.png" id="31_5egca"]
+[ext_resource type="Texture2D" uid="uid://dyn67m3ov4y3s" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_32.png" id="32_vsxv6"]
+[ext_resource type="Texture2D" uid="uid://cipm03g640k21" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_33.png" id="33_7bfn8"]
+[ext_resource type="Texture2D" uid="uid://bbq04mu8ic4pu" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_34.png" id="34_m0p1p"]
+[ext_resource type="Texture2D" uid="uid://jidvs3m633jo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_35.png" id="35_eg00m"]
+[ext_resource type="Texture2D" uid="uid://wanp67dshrty" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_36.png" id="36_2unfa"]
+[ext_resource type="Texture2D" uid="uid://d1vmd5ssybpik" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_37.png" id="37_j2ybt"]
+[ext_resource type="Texture2D" uid="uid://ctyefesgghf7u" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_38.png" id="38_q7hq8"]
+[ext_resource type="Texture2D" uid="uid://1mginu3blg03" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_39.png" id="39_pg35g"]
+[ext_resource type="Texture2D" uid="uid://cvlx1efifcj06" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_40.png" id="40_xv5py"]
+[ext_resource type="Texture2D" uid="uid://cefiseuoafb7c" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_41.png" id="41_0chpb"]
+[ext_resource type="Texture2D" uid="uid://cw1f36myqw7a6" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_42.png" id="42_fk3to"]
+[ext_resource type="Texture2D" uid="uid://b835uxmqnk56" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_43.png" id="43_cttcg"]
+[ext_resource type="Texture2D" uid="uid://b62kehakvdfeo" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_44.png" id="44_ovee7"]
+[ext_resource type="Texture2D" uid="uid://2uqe3n1vfflt" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_45.png" id="45_pujt8"]
+[ext_resource type="Texture2D" uid="uid://ppstvbneic1o" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_46.png" id="46_l78gn"]
+[ext_resource type="Texture2D" uid="uid://c7j7dpn0052fj" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/calender as days passes/CALENDARANIM_McJp_47.png" id="47_kfqsi"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8s75d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1pcse")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_tbpbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7ffy0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pa48c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_8swtc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_gg7ow")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_o5xav")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6dja8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_u5nd2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_b7nn4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_udvtb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_oio8f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dvnes")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_76neu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6y1ff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_40p8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_23dr6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_8u2tp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ccfw0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_r4ukm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_e80sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_if02m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_urtlj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ir43s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_cw44o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_c13dg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_pry14")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_q3xlo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_uo3yd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_5egca")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_vsxv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_7bfn8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_m0p1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_eg00m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_2unfa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_j2ybt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_q7hq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_pg35g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_xv5py")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_0chpb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_fk3to")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_cttcg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_ovee7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_pujt8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_l78gn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_kfqsi")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]

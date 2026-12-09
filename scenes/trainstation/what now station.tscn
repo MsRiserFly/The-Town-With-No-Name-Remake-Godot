@@ -28,7 +28,7 @@ shape = SubResource("RectangleShape2D_qetgx")
 
 [node name="wait for a train" type="Area2D" parent="." unique_id=1624851281]
 script = ExtResource("2_y70vo")
-next_choiced_scene = "uid://clrudsypjob2t"
+next_choiced_scene = "uid://5uh6ewq6chdo"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D3" type="CollisionShape2D" parent="wait for a train" unique_id=2145684120]

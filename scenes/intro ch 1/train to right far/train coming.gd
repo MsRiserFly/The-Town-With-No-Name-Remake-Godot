@@ -1,9 +1,9 @@
 extends AnimatedCutsceneSprite2D_sprite_array
 
 
-func _ready() -> void:
-	if "sprite_array" in self:
-		print("test")
+#func _ready() -> void:
+	#if "sprite_array" in self:
+		#print("test")
 
 #func _on_sprite_array_finished():
 	#print("Sprite array finished")

@@ -28,8 +28,8 @@ func _on_main_menu_pressed() -> void:
 	main_menu_pressed.emit()
 
 func _on_node_added(node : Node):
-	print(node)
-	print(node.scene_file_path)
+	#print(node)
+	#print(node.scene_file_path)
 	if node.scene_file_path:
 		if node.scene_file_path == target_scene:
 			hide()

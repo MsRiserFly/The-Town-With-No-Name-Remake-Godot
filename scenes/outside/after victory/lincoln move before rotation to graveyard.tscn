@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_7rltl"]
 [ext_resource type="SpriteFrames" uid="uid://bvoh6bq32pqeg" path="res://resource/spriteframes/outside/lincoln move.tres" id="2_1n0gj"]
-[ext_resource type="AudioStream" uid="uid://cy12pmn80qf8q" path="res://assets/audio/music/walk into town/DEATHMARCH.ogg" id="3_1n0gj"]
+[ext_resource type="AudioStream" uid="uid://bfmichorjp175" path="res://assets/audio/music/walk into town/DEATHMARCH.ogg" id="3_1n0gj"]
 
 [node name="LincolnMove" type="AnimatedSprite2D" unique_id=1300855972]
 script = ExtResource("1_7rltl")
@@ -13,3 +13,4 @@ metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1807736308]
 stream = ExtResource("3_1n0gj")
 autoplay = true
+bus = &"Music"

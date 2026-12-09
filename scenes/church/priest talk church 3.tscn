@@ -1,0 +1,224 @@
+[gd_scene format=3 uid="uid://dtwl863vcd2ka"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_2tvav"]
+[ext_resource type="SpriteFrames" uid="uid://s42i664oixr5" path="res://resource/spriteframes/church/priest to right fade in.tres" id="2_m2ljj"]
+[ext_resource type="SpriteFrames" uid="uid://bk1ygbgelkv87" path="res://resource/spriteframes/church/priest to up fade out.tres" id="13_4dlnl"]
+[ext_resource type="Texture2D" uid="uid://c3276dvdic7uo" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_01.png" id="23_7jt2f"]
+[ext_resource type="Texture2D" uid="uid://djguadvfy3a1w" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_02.png" id="24_6611o"]
+[ext_resource type="Texture2D" uid="uid://b5hpr4q0odw6y" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_03.png" id="25_qccat"]
+[ext_resource type="Texture2D" uid="uid://bd8tytwbupln0" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_04.png" id="26_082rj"]
+[ext_resource type="Texture2D" uid="uid://ckggk4npf5t6h" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_05.png" id="27_ca17p"]
+[ext_resource type="Texture2D" uid="uid://cbkbyxvnl8s6p" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_06.png" id="28_nu0ma"]
+[ext_resource type="Texture2D" uid="uid://b0u6sqtfwudco" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_07.png" id="29_o5kny"]
+[ext_resource type="Texture2D" uid="uid://v0ltxpnjnjuy" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_08.png" id="30_eypqa"]
+[ext_resource type="Texture2D" uid="uid://cytq02f78hrlh" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_09.png" id="31_85lrs"]
+[ext_resource type="Texture2D" uid="uid://ddf7ejopanjj6" path="res://assets/animated cutscene/CHU/PRIESTTALKANIM/PRIESTTALKANIM_10.png" id="32_2hhsq"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="70_c8kaq"]
+[ext_resource type="AudioStream" uid="uid://hi1un7rfma3d" path="res://assets/audio/JUSTIN/1STCHOIRFX.ogg" id="71_bvuca"]
+[ext_resource type="AudioStream" uid="uid://b8pj5c7aua26a" path="res://assets/audio/voice/CHURCH/3- Good to see you.ogg" id="71_k30jk"]
+[ext_resource type="AudioStream" uid="uid://b3jv8syf0tpn4" path="res://assets/audio/JUSTIN/2NDCHOIRFX.ogg" id="71_pru20"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_t2mgb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("23_7jt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6611o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qccat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_082rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ca17p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nu0ma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5kny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eypqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_85lrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2hhsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7jt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6611o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qccat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_082rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ca17p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nu0ma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5kny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eypqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_85lrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2hhsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7jt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6611o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qccat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_082rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ca17p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nu0ma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5kny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eypqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_85lrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2hhsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7jt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6611o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qccat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_082rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ca17p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nu0ma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5kny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eypqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_85lrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2hhsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7jt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6611o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qccat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_082rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ca17p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nu0ma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5kny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eypqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_85lrs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2hhsq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_7jt2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_6611o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_qccat")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_082rj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ca17p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_nu0ma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_o5kny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eypqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_85lrs")
+}, {
+"duration": 12.0,
+"texture": ExtResource("32_2hhsq")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=642580042]
+script = ExtResource("1_2tvav")
+next_scene_path = "res://scenes/church/what now.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_m2ljj"), SubResource("SpriteFrames_t2mgb"), ExtResource("13_4dlnl")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=1924077735]
+script = ExtResource("70_c8kaq")
+audiolist = Array[AudioStream]([null, ExtResource("71_k30jk"), ExtResource("71_bvuca")])
+audio_bus_array = Array[int]([1, 2, 1])
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2055118793]
+stream = ExtResource("71_pru20")
+autoplay = true
+bus = &"Music"

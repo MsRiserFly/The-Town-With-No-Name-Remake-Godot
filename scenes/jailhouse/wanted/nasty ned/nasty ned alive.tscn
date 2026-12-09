@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://di3pfr62c7cdj" path="res://scenes/jailhouse/wanted/nasty ned/nasty_ned_alive.gd" id="1_glhtu"]
 [ext_resource type="Texture2D" uid="uid://c4whr47tjgcoq" path="res://assets/animated cutscene/jailhouse/wa nasty ned alive/WANTEDNASTYNED_McJp.png" id="2_vexn5"]
+[ext_resource type="AudioStream" uid="uid://blydty62gc3hg" path="res://assets/audio/JUSTIN/CREEPY.ogg" id="3_vexn5"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -18,3 +19,8 @@ animations = [{
 script = ExtResource("1_glhtu")
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1371921014]
+stream = ExtResource("3_vexn5")
+autoplay = true
+bus = &"Sfx"

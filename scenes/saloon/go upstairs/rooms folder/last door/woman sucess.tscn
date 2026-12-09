@@ -22,6 +22,7 @@
 [ext_resource type="Texture2D" uid="uid://bvahypk0v0x2h" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/woman kiss not shane anim/KISSANIM_McJp_19.png" id="20_n3rw7"]
 [ext_resource type="Texture2D" uid="uid://w0idg26tpalh" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/woman kiss not shane anim/KISSANIM_McJp_20.png" id="21_jkv0j"]
 [ext_resource type="Texture2D" uid="uid://cct3kvajhv8d5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/woman kiss not shane anim/KISSANIM_McJp_21.png" id="22_s32tk"]
+[ext_resource type="AudioStream" uid="uid://gnhkcskkxtar" path="res://assets/audio/JUSTIN/KISSKISSFX.ogg" id="23_oy82u"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_xxhku"]
 animations = [{
@@ -99,3 +100,8 @@ script = ExtResource("1_p4ty1")
 next_scene_path = "res://scenes/saloon/go upstairs/rooms folder/last door/after woman kiss sucess.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_xxhku")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=993903127]
+stream = ExtResource("23_oy82u")
+autoplay = true
+bus = &"Sfx"

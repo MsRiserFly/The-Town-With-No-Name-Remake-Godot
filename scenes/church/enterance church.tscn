@@ -1,0 +1,214 @@
+[gd_scene format=3 uid="uid://dusne6n77ufh7"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_v6w6p"]
+[ext_resource type="Texture2D" uid="uid://be3er6wc1fyvv" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_01.png" id="2_vqrov"]
+[ext_resource type="Texture2D" uid="uid://dkm8r3dustvou" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_02.png" id="3_fx6lg"]
+[ext_resource type="Texture2D" uid="uid://b3e4fbf8jsyy0" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_03.png" id="4_n77ch"]
+[ext_resource type="Texture2D" uid="uid://csgaef6dy08ps" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_04.png" id="5_yc754"]
+[ext_resource type="Texture2D" uid="uid://6mgkxx160x8y" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_05.png" id="6_st1v8"]
+[ext_resource type="Texture2D" uid="uid://bdi8c75fno12k" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_06.png" id="7_03vth"]
+[ext_resource type="Texture2D" uid="uid://jgg0148k0anb" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_07.png" id="8_40w5k"]
+[ext_resource type="Texture2D" uid="uid://b8ywshniyjjx6" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_08.png" id="9_oihha"]
+[ext_resource type="Texture2D" uid="uid://c8hkeeg08j3sl" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_09.png" id="10_lxgkm"]
+[ext_resource type="Texture2D" uid="uid://dt1kvtorqpdqu" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_10.png" id="11_tp1hu"]
+[ext_resource type="Texture2D" uid="uid://d4kggojusva8x" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_11.png" id="12_5m4nq"]
+[ext_resource type="Texture2D" uid="uid://d4ddcyv1mgps3" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_12.png" id="13_eyoh0"]
+[ext_resource type="Texture2D" uid="uid://36a4pd48rh1t" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_13.png" id="14_0r76m"]
+[ext_resource type="Texture2D" uid="uid://b4nuugu3i3g4x" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_14.png" id="15_kajwb"]
+[ext_resource type="Texture2D" uid="uid://b1h22i2p7juy0" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_15.png" id="16_hl0c7"]
+[ext_resource type="Texture2D" uid="uid://cd77yacxkvn3i" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_16.png" id="17_tgnsb"]
+[ext_resource type="Texture2D" uid="uid://cxe4l453je6i5" path="res://assets/animated cutscene/CHU/GOTOCHURCHANIM/GOTOCHURCHANIM_17.png" id="18_hy2gt"]
+[ext_resource type="Texture2D" uid="uid://bm7iolaiin6ib" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_01.png" id="19_v7sg4"]
+[ext_resource type="Texture2D" uid="uid://cwb6ywagjbylm" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_02.png" id="20_kl1dn"]
+[ext_resource type="Texture2D" uid="uid://ypo4y1n2mel" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_03.png" id="21_uajeq"]
+[ext_resource type="Texture2D" uid="uid://x0t88arfq4a" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_04.png" id="22_iilps"]
+[ext_resource type="Texture2D" uid="uid://cw541wo057em1" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_05.png" id="23_8u8hb"]
+[ext_resource type="Texture2D" uid="uid://r7pyo7uco8n4" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_06.png" id="24_cap3b"]
+[ext_resource type="Texture2D" uid="uid://b5pebgjvncs5l" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_07.png" id="25_s6ddw"]
+[ext_resource type="Texture2D" uid="uid://suanntpso2gf" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_08.png" id="26_g35wj"]
+[ext_resource type="Texture2D" uid="uid://ehr4jsyd2owo" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_09.png" id="27_uiv1b"]
+[ext_resource type="Texture2D" uid="uid://b63ffbo6m2dok" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_10.png" id="28_k5hsj"]
+[ext_resource type="Texture2D" uid="uid://dnolqi5rulfdk" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_11.png" id="29_olbxx"]
+[ext_resource type="Texture2D" uid="uid://bi2m3k6a8d1yf" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_12.png" id="30_faa3w"]
+[ext_resource type="Texture2D" uid="uid://cjk083btphmsa" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_13.png" id="31_7o62q"]
+[ext_resource type="Texture2D" uid="uid://dvs5yu0i1baot" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_14.png" id="32_aro43"]
+[ext_resource type="Texture2D" uid="uid://buhbwt4jbtsm6" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_15.png" id="33_3kfv3"]
+[ext_resource type="Texture2D" uid="uid://nxj0e2uhbisl" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_16.png" id="34_xrqap"]
+[ext_resource type="Texture2D" uid="uid://bmcppnax86gw1" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_17.png" id="35_hpw52"]
+[ext_resource type="Texture2D" uid="uid://dhbx7qth53hj6" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_18.png" id="36_330lg"]
+[ext_resource type="Texture2D" uid="uid://dawx2pajst7vo" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_19.png" id="37_3oigb"]
+[ext_resource type="Texture2D" uid="uid://4sjnmnqadypg" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_20.png" id="38_j7tbh"]
+[ext_resource type="Texture2D" uid="uid://kh4ajkoolxn3" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_21.png" id="39_kribs"]
+[ext_resource type="Texture2D" uid="uid://cj55fxn4h6us8" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_22.png" id="40_q2oy8"]
+[ext_resource type="Texture2D" uid="uid://bruk5ym1t7h30" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_23.png" id="41_0ad3h"]
+[ext_resource type="Texture2D" uid="uid://kmbl073epvt6" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_24.png" id="42_vvj7s"]
+[ext_resource type="Texture2D" uid="uid://cdffwyuqtr753" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_25.png" id="43_1lcao"]
+[ext_resource type="Texture2D" uid="uid://rckm63c2xgmh" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_26.png" id="44_5dq03"]
+[ext_resource type="Texture2D" uid="uid://ii5tebt7g2ui" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_27.png" id="45_bdaq2"]
+[ext_resource type="Texture2D" uid="uid://bptli3c2ls5gy" path="res://assets/animated cutscene/CHU/CHURCHPANANIM/CHURCHPANANIM_28.png" id="46_yivq8"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="47_n77ch"]
+[ext_resource type="AudioStream" uid="uid://co7r2nh6et37u" path="res://assets/audio/CHU/1STORGAN1.ogg" id="48_yc754"]
+[ext_resource type="AudioStream" uid="uid://dfxwwid3fmgod" path="res://assets/audio/CHU/2NDORGAN1.ogg" id="49_st1v8"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wrvch"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_vqrov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_fx6lg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_n77ch")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yc754")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_st1v8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_03vth")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_40w5k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_oihha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_lxgkm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tp1hu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_5m4nq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_eyoh0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_0r76m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_kajwb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hl0c7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_tgnsb")
+}, {
+"duration": 41.0,
+"texture": ExtResource("18_hy2gt")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bgjrk"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_v7sg4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_kl1dn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_uajeq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_iilps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_8u8hb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_cap3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_s6ddw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_g35wj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_uiv1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_k5hsj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_olbxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_faa3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_7o62q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_aro43")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_3kfv3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_xrqap")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_hpw52")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_330lg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_3oigb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_j7tbh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_kribs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_q2oy8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_0ad3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_vvj7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_1lcao")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_5dq03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_bdaq2")
+}, {
+"duration": 48.0,
+"texture": ExtResource("46_yivq8")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=695426221]
+script = ExtResource("1_v6w6p")
+next_scene_path = "res://scenes/church/what now.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_wrvch"), SubResource("SpriteFrames_bgjrk")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=253560444]
+script = ExtResource("47_n77ch")
+audiolist = Array[AudioStream]([ExtResource("48_yc754"), ExtResource("49_st1v8")])
+audio_bus_array = Array[int]([1, 1])
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"

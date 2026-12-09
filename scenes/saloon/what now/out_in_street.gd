@@ -3,7 +3,7 @@ extends InteractiveChoiceArea2D
 func _ready() -> void:
 	match GlobalVariables.Current_kill_progression:
 		GlobalVariables.Kill_progression.First_Kill:
-			next_choiced_scene = 'uid://b4epy7060gdou'
+			next_choiced_scene = 'res://scenes/enemies/nasty ned/first nasty ned.tscn'
 			pass
 		GlobalVariables.Kill_progression.Nasty_Ned:
 			#next_choiced_scene = zippy zeke
@@ -12,7 +12,12 @@ func _ready() -> void:
 #			nex scene crafty clint
 			pass
 		GlobalVariables.Kill_progression.Crafty_Clint:
-			#what now
-			pass
-		_:
 			next_choiced_scene = 'res://scenes/wherenow whatnow.tscn'
+			pass
+		
+		GlobalVariables.Kill_progression.Wildcard_McVEE:
+			next_choiced_scene = 'res://scenes/church/priest talk church 5.tscn'
+		GlobalVariables.Kill_progression.Massive_Jake:
+			next_choiced_scene = 'res://scenes/church/priest talk church 6.tscn'
+		GlobalVariables.Kill_progression.Bad_bart:
+			next_choiced_scene = 'res://scenes/church/priest talk church 7.tscn'

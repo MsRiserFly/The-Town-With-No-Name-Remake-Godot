@@ -1,0 +1,146 @@
+[gd_scene format=3 uid="uid://c37hrlscchqw2"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_ap0vb"]
+[ext_resource type="Texture2D" uid="uid://da27jomgx48q1" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_1.png" id="2_8p4ov"]
+[ext_resource type="Texture2D" uid="uid://bcrei0plnt248" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_2.png" id="3_hw17g"]
+[ext_resource type="Texture2D" uid="uid://bxirti4qndrkg" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_3.png" id="4_0fyps"]
+[ext_resource type="Texture2D" uid="uid://coqy16meedg88" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_4.png" id="5_mnvvr"]
+[ext_resource type="Texture2D" uid="uid://cc47g54vk1ii0" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_5.png" id="6_vt4pq"]
+[ext_resource type="Texture2D" uid="uid://pgrndlv6l5wg" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_6.png" id="7_5pm3d"]
+[ext_resource type="Texture2D" uid="uid://c6f58jpd4fx8m" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_7.png" id="8_sen32"]
+[ext_resource type="Texture2D" uid="uid://vdrkwv65x5xj" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_8.png" id="9_xwdcq"]
+[ext_resource type="Texture2D" uid="uid://bwfvwcx46xvdw" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_9.png" id="10_76bej"]
+[ext_resource type="Texture2D" uid="uid://cbfsqcawhf141" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_10.png" id="11_ar2ai"]
+[ext_resource type="Texture2D" uid="uid://c6hj7wanlct1c" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_11.png" id="12_rbtxv"]
+[ext_resource type="Texture2D" uid="uid://tn2pu7dxgsa6" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_12.png" id="13_jewnp"]
+[ext_resource type="Texture2D" uid="uid://b67ai314x4k6l" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_13.png" id="14_f4mfe"]
+[ext_resource type="Texture2D" uid="uid://dcb6xrhwtrmtp" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_14.png" id="15_6tdik"]
+[ext_resource type="Texture2D" uid="uid://cc5ppsgcjfaad" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_15.png" id="16_rwdl1"]
+[ext_resource type="Texture2D" uid="uid://dy1u2vlfgrkvs" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_16.png" id="17_a7jy0"]
+[ext_resource type="Texture2D" uid="uid://cbwdrb0pciqqh" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_17.png" id="18_ny07d"]
+[ext_resource type="Texture2D" uid="uid://c7tf4f8gcl3fr" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_18.png" id="19_bowb2"]
+[ext_resource type="Texture2D" uid="uid://bgpm8dk8fntfi" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_19.png" id="20_73vaa"]
+[ext_resource type="Texture2D" uid="uid://mogqx43hdfvd" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_20.png" id="21_pol4f"]
+[ext_resource type="Texture2D" uid="uid://cqgv0h047yk2w" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_21.png" id="22_r26vk"]
+[ext_resource type="Texture2D" uid="uid://dvqybmiai27rc" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_22.png" id="23_n5vt8"]
+[ext_resource type="Texture2D" uid="uid://he7uyuyhb4vi" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_23.png" id="24_shnst"]
+[ext_resource type="Texture2D" uid="uid://dyxwndjy0t8gu" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_24.png" id="25_ttcmq"]
+[ext_resource type="Texture2D" uid="uid://c325rl7mxs1qi" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_25.png" id="26_m1b2p"]
+[ext_resource type="Texture2D" uid="uid://by4fgrwftndi5" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_26.png" id="27_j5bok"]
+[ext_resource type="Texture2D" uid="uid://bfyweqcwx5xfs" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_27.png" id="28_suhoh"]
+[ext_resource type="Texture2D" uid="uid://daf6sa3lnypv" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_28.png" id="29_87g15"]
+[ext_resource type="Texture2D" uid="uid://dmhgcxmfykhvm" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_29.png" id="30_6xkou"]
+[ext_resource type="Texture2D" uid="uid://ci4w6qsi2qsga" path="res://assets/animated cutscene/station packed folder/train to space/SPACETRAINANIM_McJp_30.png" id="31_0m7e3"]
+[ext_resource type="AudioStream" uid="uid://ddxr5rount2c" path="res://assets/audio/STA/STARWARSFX.ogg" id="32_hw17g"]
+[ext_resource type="Script" uid="uid://1dg52mtq3qie" path="res://script/custom_classes/audio stream player multi version/audio_stream_player multi version.gd" id="33_0fyps"]
+[ext_resource type="AudioStream" uid="uid://b8wo5l5ekf2sq" path="res://assets/audio/JUSTIN/SFXSPACETRAIN.ogg" id="34_mnvvr"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eoeni"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_8p4ov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hw17g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0fyps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_mnvvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_vt4pq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5pm3d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_sen32")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xwdcq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_76bej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ar2ai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rbtxv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jewnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_f4mfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_6tdik")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_rwdl1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_a7jy0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ny07d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bowb2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_73vaa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_pol4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_r26vk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_n5vt8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_shnst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ttcmq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_m1b2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_j5bok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_suhoh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_87g15")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6xkou")
+}, {
+"duration": 60.0,
+"texture": ExtResource("31_0m7e3")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="TrainToSpaceEnding" type="AnimatedSprite2D" unique_id=1916787611]
+script = ExtResource("1_ap0vb")
+next_scene_path = "res://scenes/main menus/main menu 1.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_eoeni")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1641393265]
+bus = &"Music"
+script = ExtResource("33_0fyps")
+audio_amiga_version = ExtResource("32_hw17g")
+audio_dos_version = ExtResource("34_mnvvr")

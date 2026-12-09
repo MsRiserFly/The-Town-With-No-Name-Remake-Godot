@@ -1,0 +1,521 @@
+[gd_scene format=3 uid="uid://djiss48463bat"]
+
+[ext_resource type="Script" uid="uid://bu532j6njksdf" path="res://scenes/intro ch 1/notshane get out train/animatedcutscene2d_censored.gd" id="1_7j8d4"]
+[ext_resource type="Texture2D" uid="uid://cm13cgl1ltshx" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0000.png" id="2_sfxod"]
+[ext_resource type="Texture2D" uid="uid://ck44mb0n75thb" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0001.png" id="3_jaj0i"]
+[ext_resource type="Texture2D" uid="uid://dije5nkja8obk" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0002.png" id="4_0m1fs"]
+[ext_resource type="Texture2D" uid="uid://dnjvcn4c2g5lg" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0003.png" id="5_yqn7o"]
+[ext_resource type="Texture2D" uid="uid://2fc22lr3ffyd" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0004.png" id="6_p24hs"]
+[ext_resource type="Texture2D" uid="uid://da41irdgyn2go" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0005.png" id="7_od65x"]
+[ext_resource type="Texture2D" uid="uid://datisj800gb1q" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0006.png" id="8_rn7dq"]
+[ext_resource type="Texture2D" uid="uid://b2ao170kj88t1" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0007.png" id="9_ikd55"]
+[ext_resource type="Texture2D" uid="uid://dqbu4mi6vrwe1" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0008.png" id="10_vvlwo"]
+[ext_resource type="Texture2D" uid="uid://dh8oaqiv6er5u" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0009.png" id="11_vfkl7"]
+[ext_resource type="Texture2D" uid="uid://dpqerrgeyslb4" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0010.png" id="12_rdbgv"]
+[ext_resource type="Texture2D" uid="uid://c8sdr7cb00r4w" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0011.png" id="13_jbr2o"]
+[ext_resource type="Texture2D" uid="uid://hjtpr0feg80b" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0012.png" id="14_2oh2l"]
+[ext_resource type="Texture2D" uid="uid://di4o5k5gu1xtd" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0013.png" id="15_kwb1t"]
+[ext_resource type="Texture2D" uid="uid://dl8y4mdlukmxs" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0014.png" id="16_porwh"]
+[ext_resource type="Texture2D" uid="uid://gmlggjjdqw5h" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0015.png" id="17_2xete"]
+[ext_resource type="Texture2D" uid="uid://c2gpk1ibn7h1a" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0016.png" id="18_ak4pk"]
+[ext_resource type="Texture2D" uid="uid://cgl4luh0eh112" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0017.png" id="19_sl8a1"]
+[ext_resource type="Texture2D" uid="uid://b10silipoxfuu" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0018.png" id="20_5bg1g"]
+[ext_resource type="Texture2D" uid="uid://dfscn6bfsf5vg" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0019.png" id="21_tpnof"]
+[ext_resource type="Texture2D" uid="uid://drhx273umxk77" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0020.png" id="22_txfgc"]
+[ext_resource type="Texture2D" uid="uid://c7fsp3qmbgpg3" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0021.png" id="23_62b7e"]
+[ext_resource type="Texture2D" uid="uid://b7biash1t12fi" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0022.png" id="24_3a6a7"]
+[ext_resource type="Texture2D" uid="uid://dp6uu4jsj8ywo" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0023.png" id="25_sh12i"]
+[ext_resource type="Texture2D" uid="uid://cmmnluxtqkpnn" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0024.png" id="26_tgeb1"]
+[ext_resource type="Texture2D" uid="uid://qtbjuv433a3d" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0025.png" id="27_6jpp1"]
+[ext_resource type="Texture2D" uid="uid://cvmbh26gy4wnw" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0026.png" id="28_f2pag"]
+[ext_resource type="Texture2D" uid="uid://b2a5dabckishj" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0027.png" id="29_uvufk"]
+[ext_resource type="Texture2D" uid="uid://fyf7pm881aq8" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0028.png" id="30_8ed00"]
+[ext_resource type="Texture2D" uid="uid://buvw2sab3tfhp" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0029.png" id="31_3gw4b"]
+[ext_resource type="Texture2D" uid="uid://d0bl4rre1w8a" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0030.png" id="32_dmpvu"]
+[ext_resource type="Texture2D" uid="uid://bu3bo55gbxl6c" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0031.png" id="33_2tri2"]
+[ext_resource type="Texture2D" uid="uid://bw8ceipg7uadj" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0032.png" id="34_uu08v"]
+[ext_resource type="Texture2D" uid="uid://clkioosh5alu4" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0033.png" id="35_xj5ar"]
+[ext_resource type="Texture2D" uid="uid://bpxtdqfmrpqc1" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0034.png" id="36_iru3j"]
+[ext_resource type="Texture2D" uid="uid://18rujkiebtdg" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0035.png" id="37_vtts3"]
+[ext_resource type="Texture2D" uid="uid://da4pnj0bw3bnj" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0036.png" id="38_kawvq"]
+[ext_resource type="Texture2D" uid="uid://cgngbtlrmrfs4" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0037.png" id="39_5x56w"]
+[ext_resource type="Texture2D" uid="uid://dahu4mc44hxug" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0038.png" id="40_37kyw"]
+[ext_resource type="Texture2D" uid="uid://dn6455t3ovcpc" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no blood/CensoringNogGreSpiderBouncingBackToTrain0039.png" id="41_ux01a"]
+[ext_resource type="Texture2D" uid="uid://bmnpmd4niaeqp" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0000.png" id="42_vupvw"]
+[ext_resource type="Texture2D" uid="uid://1a1cg2doo1du" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0001.png" id="43_v6dmy"]
+[ext_resource type="Texture2D" uid="uid://dnvv01wbs2xnk" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0002.png" id="44_bt626"]
+[ext_resource type="Texture2D" uid="uid://dmr7hpfb8iyng" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0003.png" id="45_0rhuv"]
+[ext_resource type="Texture2D" uid="uid://be1we38okorjp" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0004.png" id="46_c4ihk"]
+[ext_resource type="Texture2D" uid="uid://c2e5tahjoqa35" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0005.png" id="47_l0c1j"]
+[ext_resource type="Texture2D" uid="uid://bhinutbj15rrc" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0006.png" id="48_tf8dh"]
+[ext_resource type="Texture2D" uid="uid://ctovt16i07j1m" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0007.png" id="49_wbngi"]
+[ext_resource type="Texture2D" uid="uid://cau54v72ooy6g" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0008.png" id="50_t0cts"]
+[ext_resource type="Texture2D" uid="uid://b2fhqvx7lqxa1" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0009.png" id="51_vkcye"]
+[ext_resource type="Texture2D" uid="uid://db37siufhsbu4" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0010.png" id="52_vdlop"]
+[ext_resource type="Texture2D" uid="uid://dafpnmlecrdb7" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0011.png" id="53_a50gt"]
+[ext_resource type="Texture2D" uid="uid://tjvw34yu7j5i" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0012.png" id="54_10t2p"]
+[ext_resource type="Texture2D" uid="uid://ddbyxpq7kg6o5" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0013.png" id="55_ri5gv"]
+[ext_resource type="Texture2D" uid="uid://yn01ijrj5jbj" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0014.png" id="56_5er51"]
+[ext_resource type="Texture2D" uid="uid://yamean5h34he" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0015.png" id="57_nrp0e"]
+[ext_resource type="Texture2D" uid="uid://bfv4c030i2xf2" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0016.png" id="58_qfpa3"]
+[ext_resource type="Texture2D" uid="uid://cy8juhaftjxob" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0017.png" id="59_cgcnc"]
+[ext_resource type="Texture2D" uid="uid://dal0awfn4fddd" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0018.png" id="60_mjwlt"]
+[ext_resource type="Texture2D" uid="uid://cpormcfxxsr75" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0019.png" id="61_06xff"]
+[ext_resource type="Texture2D" uid="uid://lyyyy722fvle" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0020.png" id="62_uev61"]
+[ext_resource type="Texture2D" uid="uid://cu2jwtg7yt2h1" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0021.png" id="63_1fr8v"]
+[ext_resource type="Texture2D" uid="uid://m1uujpey83rs" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0022.png" id="64_kg47p"]
+[ext_resource type="Texture2D" uid="uid://l74nox4fpvi6" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0023.png" id="65_cyvta"]
+[ext_resource type="Texture2D" uid="uid://dgvvndsoh04vl" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0024.png" id="66_i57mb"]
+[ext_resource type="Texture2D" uid="uid://xnvpgt4amov1" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0025.png" id="67_8i4sq"]
+[ext_resource type="Texture2D" uid="uid://davfxfb833qs6" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0026.png" id="68_cxq4k"]
+[ext_resource type="Texture2D" uid="uid://bj34xtnaop4hy" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0027.png" id="69_yso2n"]
+[ext_resource type="Texture2D" uid="uid://c03y3urn47lbi" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0028.png" id="70_6nxa0"]
+[ext_resource type="Texture2D" uid="uid://de0mvkcyu4yim" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0029.png" id="71_3kv2g"]
+[ext_resource type="Texture2D" uid="uid://bv6t18pi7vmet" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0030.png" id="72_dvnvj"]
+[ext_resource type="Texture2D" uid="uid://cjl6oyn7h484r" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0031.png" id="73_8fdoe"]
+[ext_resource type="Texture2D" uid="uid://djalfk5o0hgtk" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0032.png" id="74_7lybg"]
+[ext_resource type="Texture2D" uid="uid://bou55p04c4c8d" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0033.png" id="75_5xuvo"]
+[ext_resource type="Texture2D" uid="uid://0juseht0cnxx" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0034.png" id="76_ajt4c"]
+[ext_resource type="Texture2D" uid="uid://225rg0ubwl0t" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0035.png" id="77_2nnt1"]
+[ext_resource type="Texture2D" uid="uid://b8iu7suhntl8c" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0036.png" id="78_ah7k1"]
+[ext_resource type="Texture2D" uid="uid://b4coolo1bchys" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0037.png" id="79_kk208"]
+[ext_resource type="Texture2D" uid="uid://dexw7jdpi1q2s" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0038.png" id="80_mputr"]
+[ext_resource type="Texture2D" uid="uid://c6c5vxi0xuols" path="res://assets/animated cutscene/station packed folder/not shane bouncing to train censored no spider/BouncingBackToTrainCensored0039.png" id="81_umptb"]
+[ext_resource type="Texture2D" uid="uid://c436njm1jaqi8" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_1.png" id="82_f5dpk"]
+[ext_resource type="Texture2D" uid="uid://ch3jpl7f513jd" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_2.png" id="83_gb5pd"]
+[ext_resource type="Texture2D" uid="uid://btltukiuxx4ln" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_3.png" id="84_kbrn1"]
+[ext_resource type="Texture2D" uid="uid://c238tmge443cw" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_4.png" id="85_ahfxa"]
+[ext_resource type="Texture2D" uid="uid://dlypfsi4m465k" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_5.png" id="86_38sie"]
+[ext_resource type="Texture2D" uid="uid://xgbj0iurm3h3" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_6.png" id="87_m726v"]
+[ext_resource type="Texture2D" uid="uid://dl5p7x8avtj8" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_7.png" id="88_tnpvu"]
+[ext_resource type="Texture2D" uid="uid://c4w8bttrf1656" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_8.png" id="89_mda0x"]
+[ext_resource type="Texture2D" uid="uid://bovhjk55dyqoa" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_9.png" id="90_5338f"]
+[ext_resource type="Texture2D" uid="uid://qctmb0w8p6p7" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_10.png" id="91_ljrub"]
+[ext_resource type="Texture2D" uid="uid://cu6mmk01g5eka" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_11.png" id="92_jww6a"]
+[ext_resource type="Texture2D" uid="uid://uyoyrq1jv6eb" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_12.png" id="93_1asoq"]
+[ext_resource type="Texture2D" uid="uid://b3e7m5ftl878p" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_13.png" id="94_m5vwj"]
+[ext_resource type="Texture2D" uid="uid://dgmrejgpejwq5" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_14.png" id="95_vvmxv"]
+[ext_resource type="Texture2D" uid="uid://d1h23oc4hmb7r" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_15.png" id="96_t5cck"]
+[ext_resource type="Texture2D" uid="uid://vven4u2vnnp6" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_16.png" id="97_jnp3a"]
+[ext_resource type="Texture2D" uid="uid://bvei00ejhh5l3" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_17.png" id="98_pebbt"]
+[ext_resource type="Texture2D" uid="uid://dmtdlkqjx1g4s" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_18.png" id="99_2mhm4"]
+[ext_resource type="Texture2D" uid="uid://718knlnd4lmx" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_19.png" id="100_k54v0"]
+[ext_resource type="Texture2D" uid="uid://cy57k5qcxqfb1" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_20.png" id="101_1dsdr"]
+[ext_resource type="Texture2D" uid="uid://10hi4mt6g6f" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_21.png" id="102_61quo"]
+[ext_resource type="Texture2D" uid="uid://cedj4hi2wqtnl" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_22.png" id="103_1wrkf"]
+[ext_resource type="Texture2D" uid="uid://ca481eo6l04e4" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_23.png" id="104_dolsa"]
+[ext_resource type="Texture2D" uid="uid://ccvtjl3u8bos5" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_24.png" id="105_eln7l"]
+[ext_resource type="Texture2D" uid="uid://ybfudnkb3b7d" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_25.png" id="106_qyft1"]
+[ext_resource type="Texture2D" uid="uid://cmi4c1e3geb2c" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_26.png" id="107_rp5rc"]
+[ext_resource type="Texture2D" uid="uid://crd2ipx0fxux" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_27.png" id="108_bvo80"]
+[ext_resource type="Texture2D" uid="uid://b5bnys1tmlrex" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_28.png" id="109_26v03"]
+[ext_resource type="Texture2D" uid="uid://dkls8ufjecw3c" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_29.png" id="110_j7rh8"]
+[ext_resource type="Texture2D" uid="uid://bg062d55ow54j" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_30.png" id="111_f5qq0"]
+[ext_resource type="Texture2D" uid="uid://1umveiexsvuw" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_31.png" id="112_c2xva"]
+[ext_resource type="Texture2D" uid="uid://bxsngfjgmp6ec" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_32.png" id="113_klj7r"]
+[ext_resource type="Texture2D" uid="uid://bbuod5igpylu6" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_33.png" id="114_xb7ll"]
+[ext_resource type="Texture2D" uid="uid://dli5wlh6jerbx" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_34.png" id="115_gm0sk"]
+[ext_resource type="Texture2D" uid="uid://btre826fv5o8d" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_35.png" id="116_hbm3f"]
+[ext_resource type="Texture2D" uid="uid://dp5mryo84lumw" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_36.png" id="117_7hgim"]
+[ext_resource type="Texture2D" uid="uid://4iso31a7hnqf" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_37.png" id="118_dc4hq"]
+[ext_resource type="Texture2D" uid="uid://bf77hdkskblnv" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_38.png" id="119_78bp4"]
+[ext_resource type="Texture2D" uid="uid://ctme1q43hswna" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_39.png" id="120_t7fyi"]
+[ext_resource type="Texture2D" uid="uid://bsxov1hh2uqwu" path="res://assets/animated cutscene/station packed folder/back to train not shane bouncing to train/BOUNCEABOARDANIM_McJp_40.png" id="121_j7l5e"]
+[ext_resource type="AudioStream" uid="uid://dmxpogfnlwckc" path="res://assets/audio/JUSTIN/SFXRESQUASH01.ogg" id="122_v6dmy"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jypiu"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_sfxod")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_jaj0i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0m1fs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yqn7o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_p24hs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_od65x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rn7dq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ikd55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vvlwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vfkl7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_rdbgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_jbr2o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_2oh2l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_kwb1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_porwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_2xete")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ak4pk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_sl8a1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_5bg1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_tpnof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_txfgc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_62b7e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_3a6a7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_sh12i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_tgeb1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_6jpp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_f2pag")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_uvufk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_8ed00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_3gw4b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_dmpvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_2tri2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_uu08v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_xj5ar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_iru3j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_vtts3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_kawvq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_5x56w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_37kyw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_ux01a")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qtnyw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("42_vupvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_v6dmy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_bt626")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_0rhuv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_c4ihk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_l0c1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_tf8dh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_wbngi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_t0cts")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_vkcye")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_vdlop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_a50gt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_10t2p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_ri5gv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_5er51")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_nrp0e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_qfpa3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_cgcnc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_mjwlt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_06xff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_uev61")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_1fr8v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_kg47p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_cyvta")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_i57mb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_8i4sq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_cxq4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_yso2n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_6nxa0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_3kv2g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_dvnvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_8fdoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_7lybg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_5xuvo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_ajt4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_2nnt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_ah7k1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_kk208")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_mputr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("81_umptb")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kwsid"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("82_f5dpk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("83_gb5pd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("84_kbrn1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("85_ahfxa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("86_38sie")
+}, {
+"duration": 1.0,
+"texture": ExtResource("87_m726v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("88_tnpvu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("89_mda0x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("90_5338f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("91_ljrub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("92_jww6a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("93_1asoq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("94_m5vwj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("95_vvmxv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("96_t5cck")
+}, {
+"duration": 1.0,
+"texture": ExtResource("97_jnp3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("98_pebbt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("99_2mhm4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("100_k54v0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("101_1dsdr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("102_61quo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("103_1wrkf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("104_dolsa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("105_eln7l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("106_qyft1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("107_rp5rc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("108_bvo80")
+}, {
+"duration": 1.0,
+"texture": ExtResource("109_26v03")
+}, {
+"duration": 1.0,
+"texture": ExtResource("110_j7rh8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("111_f5qq0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("112_c2xva")
+}, {
+"duration": 1.0,
+"texture": ExtResource("113_klj7r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("114_xb7ll")
+}, {
+"duration": 1.0,
+"texture": ExtResource("115_gm0sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("116_hbm3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("117_7hgim")
+}, {
+"duration": 1.0,
+"texture": ExtResource("118_dc4hq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("119_78bp4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("120_t7fyi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("121_j7l5e")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_censored" type="AnimatedSprite2D" unique_id=746306637]
+script = ExtResource("1_7j8d4")
+censored_no_gore_sprite = SubResource("SpriteFrames_jypiu")
+censored_no_death_sprite = SubResource("SpriteFrames_qtnyw")
+next_scene_path = "res://scenes/trainstation/come back shane.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_kwsid")])
+metadata/_custom_type_script = "uid://bu532j6njksdf"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1090197048]
+stream = ExtResource("122_v6dmy")
+autoplay = true
+bus = &"Sfx"

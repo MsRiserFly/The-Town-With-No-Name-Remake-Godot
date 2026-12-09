@@ -1,0 +1,94 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://s42i664oixr5"]
+
+[ext_resource type="Texture2D" uid="uid://o0rmislxouns" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_01.png" id="1_tfvww"]
+[ext_resource type="Texture2D" uid="uid://cy0cce71xbby" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_02.png" id="2_o8xwd"]
+[ext_resource type="Texture2D" uid="uid://cwjf0825pa8kc" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_03.png" id="3_5d0cg"]
+[ext_resource type="Texture2D" uid="uid://clrivaaxmg3xa" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_04.png" id="4_upuuu"]
+[ext_resource type="Texture2D" uid="uid://kegnqtkply52" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_05.png" id="5_aqpor"]
+[ext_resource type="Texture2D" uid="uid://kqgy7lw23f1f" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_06.png" id="6_jyl6q"]
+[ext_resource type="Texture2D" uid="uid://ulmlu743pee3" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_07.png" id="7_ppnwk"]
+[ext_resource type="Texture2D" uid="uid://dgf2kxfudk3re" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_08.png" id="8_thliv"]
+[ext_resource type="Texture2D" uid="uid://dcttptn7pr8co" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_09.png" id="9_bcyvh"]
+[ext_resource type="Texture2D" uid="uid://eevpa4x65sjf" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_10.png" id="10_6mua1"]
+[ext_resource type="Texture2D" uid="uid://rcm5rs723c3c" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_11.png" id="11_mlgr4"]
+[ext_resource type="Texture2D" uid="uid://b7gi6e8w0h32n" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_12.png" id="12_cffb6"]
+[ext_resource type="Texture2D" uid="uid://duivd0c1dy56u" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_13.png" id="13_wdxqs"]
+[ext_resource type="Texture2D" uid="uid://68r6xm6u0tx" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_14.png" id="14_osqoa"]
+[ext_resource type="Texture2D" uid="uid://c3cc5ca483f3u" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_15.png" id="15_3xdue"]
+[ext_resource type="Texture2D" uid="uid://v85s6oi62qde" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_16.png" id="16_rd5g4"]
+[ext_resource type="Texture2D" uid="uid://dgqb2ntd052ku" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_17.png" id="17_33tua"]
+[ext_resource type="Texture2D" uid="uid://bmvpciqd4qbnl" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_18.png" id="18_xsk10"]
+[ext_resource type="Texture2D" uid="uid://n8x6ospbea8k" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_19.png" id="19_xvrt7"]
+[ext_resource type="Texture2D" uid="uid://csnt87g6kt40r" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_20.png" id="20_4qos6"]
+[ext_resource type="Texture2D" uid="uid://ch3j4nh1v4pp4" path="res://assets/animated cutscene/CHU/PRIESTCOMEANIM/PRIESTCOMEANIM_21.png" id="21_dn7gg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_tfvww")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_o8xwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_5d0cg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_upuuu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_aqpor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_jyl6q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ppnwk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_thliv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_bcyvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_6mua1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_mlgr4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_cffb6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_wdxqs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_osqoa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3xdue")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_rd5g4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_33tua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_xsk10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_xvrt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_4qos6")
+}, {
+"duration": 60.0,
+"texture": ExtResource("21_dn7gg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

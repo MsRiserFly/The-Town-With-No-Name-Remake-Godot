@@ -228,5 +228,6 @@ metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 script = ExtResource("79_islgx")
 animated_sprite = NodePath("..")
 audiolist = Array[AudioStream]([ExtResource("80_c11a2"), ExtResource("81_gw5v1"), null, ExtResource("82_gmpri"), ExtResource("82_cjtgs"), ExtResource("81_nagv7"), ExtResource("82_gw5v1"), ExtResource("62_2rv6h"), ExtResource("63_flpcn")])
+audio_bus_array = Array[int]([2, 1, 1, 2, 0, 2, 2, 2, 1])
 
 [connection signal="sprite_frames_changed" from="." to="List of audios" method="_on_first_nasty_ned_sprite_frames_changed"]

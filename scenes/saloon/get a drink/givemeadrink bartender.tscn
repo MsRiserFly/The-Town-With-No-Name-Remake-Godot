@@ -4,9 +4,17 @@
 [ext_resource type="SpriteFrames" uid="uid://3bdtii861dik" path="res://resource/spriteframes/saloon packed scene/drinking/give me a drink bartender.tres" id="2_lhjuw"]
 [ext_resource type="SpriteFrames" uid="uid://dn72pvpmw16mb" path="res://resource/spriteframes/saloon packed scene/drinking/bartender eye squint.tres" id="3_7byuq"]
 [ext_resource type="SpriteFrames" uid="uid://cwdx7u2y7m3ha" path="res://resource/spriteframes/saloon packed scene/drinking/bartender throw drink.tres" id="4_3chcf"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="5_7byuq"]
+[ext_resource type="AudioStream" uid="uid://cn3v6omfxulut" path="res://assets/audio/voice/SALOON/1S- Give me a drink.ogg" id="6_f2dba"]
 
 [node name="GivemeadrinkBartender" type="AnimatedSprite2D" unique_id=1118609873]
 script = ExtResource("1_a6amh")
 next_scene_path = "res://scenes/saloon/get a drink/notshane qte drink.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_lhjuw"), ExtResource("3_7byuq"), ExtResource("4_3chcf")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=126606035]
+script = ExtResource("5_7byuq")
+audiolist = Array[AudioStream]([ExtResource("6_f2dba"), null, null])
+audio_bus_array = Array[int]([2, 0, 0])
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"

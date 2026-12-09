@@ -11,10 +11,132 @@
 [ext_resource type="Texture2D" uid="uid://dylwphxl2xalm" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/not shane in bath bathroom room 1/INBATHANIM_McJp_8.png" id="9_v6ixq"]
 [ext_resource type="Texture2D" uid="uid://buejc1retc2bf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/not shane in bath bathroom room 1/INBATHANIM_McJp_9.png" id="10_p4l1g"]
 [ext_resource type="Texture2D" uid="uid://dihq7rv3f1k0d" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 1 left upstairs/not shane in bath bathroom room 1/INBATHANIM_McJp_10.png" id="11_wwxir"]
+[ext_resource type="AudioStream" uid="uid://0nwll6kdfdl" path="res://assets/audio/JUSTIN/FISH!WATER.ogg" id="12_3cnve"]
+[ext_resource type="AudioStream" uid="uid://c06fyk44xbwtx" path="res://assets/audio/JUSTIN/SPLASH1.ogg" id="13_hs2t0"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ua18q"]
 animations = [{
 "frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_prk1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1b4pb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_3cnve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_hs2t0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dgl1i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_fyy5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_g8ywv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_v6ixq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_p4l1g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_wwxir")
+}, {
 "duration": 1.0,
 "texture": ExtResource("2_prk1w")
 }, {
@@ -145,3 +267,13 @@ script = ExtResource("1_prk1w")
 next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ua18q")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1440521078]
+stream = ExtResource("12_3cnve")
+autoplay = true
+bus = &"Sfx"
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1565587779]
+stream = ExtResource("13_hs2t0")
+autoplay = true
+bus = &"Sfx"

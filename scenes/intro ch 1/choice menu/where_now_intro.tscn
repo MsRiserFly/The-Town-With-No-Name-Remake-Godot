@@ -5,6 +5,7 @@
 [ext_resource type="Script" uid="uid://duu4ualvye2h6" path="res://script/custom_classes/interactive examine area2d/Interactive Examine area2d custom class.gd" id="3_vmcc2"]
 [ext_resource type="AudioStream" uid="uid://bcdl2at1kwn1" path="res://assets/audio/OUT/GUN2.ogg" id="4_ki2x3"]
 [ext_resource type="AudioStream" uid="uid://c1kjj06xbmqub" path="res://assets/audio/OUT/TWANG.ogg" id="5_ki2x3"]
+[ext_resource type="AudioStream" uid="uid://bxjgha48rtxpr" path="res://assets/audio/SAL/WUSCH.ogg" id="6_hk5ki"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
 size = Vector2(715, 72)
@@ -25,6 +26,7 @@ texture = ExtResource("1_mhwk4")
 
 [node name="1 get back on train" type="Area2D" parent="." unique_id=917260456]
 script = ExtResource("2_rx24y")
+next_choiced_scene = "uid://djiss48463bat"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="1 get back on train" unique_id=841469581]
 position = Vector2(769, 229)
@@ -39,14 +41,6 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 position = Vector2(769, 312)
 shape = SubResource("RectangleShape2D_rx24y")
 
-[node name="ColorRect2" type="ColorRect" parent="2 head on into town" unique_id=1423249605]
-offset_left = 412.0
-offset_top = 274.0
-offset_right = 1119.0
-offset_bottom = 346.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.18039216)
-
 [node name="3 talk to the older timer" type="Area2D" parent="." unique_id=927585591]
 script = ExtResource("2_rx24y")
 next_choiced_scene = "uid://jw1ymts502k1"
@@ -56,15 +50,9 @@ metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 position = Vector2(769, 392)
 shape = SubResource("RectangleShape2D_56p88")
 
-[node name="ColorRect" type="ColorRect" parent="3 talk to the older timer" unique_id=667601491]
-offset_left = 412.0
-offset_top = 356.0
-offset_right = 1119.0
-offset_bottom = 428.0
-mouse_filter = 2
-color = Color(0, 0, 0, 0.18039216)
-
 [node name="coctos" type="Area2D" parent="." unique_id=59004580]
+audio_bus_override = true
+audio_bus_name = &"Sfx"
 script = ExtResource("3_vmcc2")
 audio_file = ExtResource("4_ki2x3")
 metadata/_custom_type_script = "uid://duu4ualvye2h6"
@@ -74,3 +62,9 @@ polygon = PackedVector2Array(96, 36, 48, 277, 59, 310, 86, 329, 81, 391, 96, 408
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=882810117]
 stream = ExtResource("5_ki2x3")
+bus = &"Sfx"
+
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=625599345]
+stream = ExtResource("6_hk5ki")
+autoplay = true
+bus = &"Sfx"

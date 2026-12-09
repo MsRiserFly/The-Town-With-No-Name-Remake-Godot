@@ -11,5 +11,6 @@ func _input_event(viewport: Viewport, event: InputEvent, shape_idx: int) -> void
 				audio_stream_player = AudioStreamPlayer.new()
 				if not audio_stream_player.is_inside_tree():
 					add_child(audio_stream_player)
+			audio_stream_player.bus = audio_bus_name
 			audio_stream_player.stream = audio_file
 			audio_stream_player.play()

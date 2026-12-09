@@ -16,5 +16,5 @@ metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 [node name="AudioQueue_Array" type="Node" parent="." unique_id=171063260]
 script = ExtResource("4_euqrq")
 audiolist = Array[AudioStream]([ExtResource("5_xx1aq"), ExtResource("6_duyxq")])
-audio_bus_name = "Voice"
+audio_bus_array = Array[int]([2, 2])
 metadata/_custom_type_script = "uid://x7hm4rguj4vk"

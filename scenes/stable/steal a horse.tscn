@@ -28,6 +28,7 @@
 [ext_resource type="Texture2D" uid="uid://eocrqvhftcd6" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_25.png" id="26_b6ktj"]
 [ext_resource type="Texture2D" uid="uid://y4rpoqvdmfvu" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_26.png" id="27_rxalh"]
 [ext_resource type="Texture2D" uid="uid://dilb8hmc1r0qm" path="res://assets/animated cutscene/livery stable packed folder/not shane kicked out of stable/STEALHORSEFLYANIM_McJp_27.png" id="28_xiguk"]
+[ext_resource type="AudioStream" uid="uid://bdcw4ucgjx84e" path="res://assets/audio/JUSTIN/SFXHORSETHEFT.ogg" id="29_nfoe8"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -122,3 +123,8 @@ animations = [{
 script = ExtResource("1_185y2")
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=876838624]
+stream = ExtResource("29_nfoe8")
+autoplay = true
+bus = &"Voice"

@@ -1,10 +1,283 @@
 [gd_scene format=3 uid="uid://jw1ymts502k1"]
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_6e5k7"]
-[ext_resource type="SpriteFrames" uid="uid://47vo4olmh75m" path="res://resource/spriteframes/intro ch1/old timer talking.tres" id="2_l3sk6"]
+[ext_resource type="Texture2D" uid="uid://dcvkeyi7ungq2" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_1.png" id="2_wrsrl"]
+[ext_resource type="Texture2D" uid="uid://bmr4l8ie3y8ks" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_2.png" id="3_6hgp1"]
+[ext_resource type="AudioStream" uid="uid://yarv52u2meub" path="res://assets/audio/voice/old timer/3O- Have you seen my pet spider.ogg" id="3_gqjbl"]
+[ext_resource type="Texture2D" uid="uid://cq7gpjcekltaa" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_3.png" id="4_ythnl"]
+[ext_resource type="Texture2D" uid="uid://b7gw2dvwum25r" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_4.png" id="5_6jq3k"]
+[ext_resource type="Texture2D" uid="uid://brs4rrtbhfggh" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_5.png" id="6_3btlc"]
+[ext_resource type="Texture2D" uid="uid://dlpuyxoscodsl" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_6.png" id="7_3trlx"]
+[ext_resource type="Texture2D" uid="uid://dnabifpona8pc" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_7.png" id="8_nbyen"]
+[ext_resource type="Texture2D" uid="uid://ifu51564u48f" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_8.png" id="9_qa765"]
+[ext_resource type="Texture2D" uid="uid://dm0hnttis2c8m" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_9.png" id="10_xg7nj"]
+[ext_resource type="Texture2D" uid="uid://gotg7d1m4n5r" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_10.png" id="11_tni38"]
+[ext_resource type="Texture2D" uid="uid://bcofnk2fwckch" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_11.png" id="12_bx4i3"]
+[ext_resource type="Texture2D" uid="uid://d2myo2t8q2xmc" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_12.png" id="13_alsdh"]
+[ext_resource type="Texture2D" uid="uid://bj3urxedtbtej" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_13.png" id="14_u43mi"]
+[ext_resource type="Texture2D" uid="uid://b55pmnd7uivbu" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_14.png" id="15_iqyln"]
+[ext_resource type="Texture2D" uid="uid://ddwj0tgukjm4b" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_15.png" id="16_lygyv"]
+[ext_resource type="Texture2D" uid="uid://cr7ii1uhb0df8" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_16.png" id="17_wy17q"]
+[ext_resource type="Texture2D" uid="uid://bq8cfe6x7yj6n" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_17.png" id="18_f8hlf"]
+[ext_resource type="Texture2D" uid="uid://cm633rp048nl2" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_18.png" id="19_wy683"]
+[ext_resource type="Texture2D" uid="uid://bai6mgjtmwglp" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_19.png" id="20_xw547"]
+[ext_resource type="Texture2D" uid="uid://d02dxub4ibbch" path="res://assets/animated cutscene/intro prologue ch0/old timer talking/OLDTIMERANIM_20.png" id="21_gysct"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rmtwc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wrsrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6hgp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ythnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6jq3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3btlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3trlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nbyen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qa765")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xg7nj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tni38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bx4i3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_alsdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_u43mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_iqyln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lygyv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wy17q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f8hlf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wy683")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xw547")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gysct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_wrsrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6hgp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ythnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6jq3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3btlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3trlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nbyen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qa765")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xg7nj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tni38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bx4i3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_alsdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_u43mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_iqyln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lygyv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wy17q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f8hlf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wy683")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xw547")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gysct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_wrsrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6hgp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ythnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6jq3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3btlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3trlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nbyen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qa765")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xg7nj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tni38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bx4i3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_alsdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_u43mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_iqyln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lygyv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wy17q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f8hlf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wy683")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xw547")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gysct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_wrsrl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6hgp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ythnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6jq3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3btlc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_3trlx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nbyen")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_qa765")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_xg7nj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tni38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_bx4i3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_alsdh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_u43mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_iqyln")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lygyv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wy17q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_f8hlf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_wy683")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xw547")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_gysct")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
 
 [node name="OldTimerLookingForSpider" type="AnimatedSprite2D" unique_id=1481776870]
 script = ExtResource("1_6e5k7")
-next_scene_path = "res://scenes/intro ch 1/choice menu/where_now _intro.tscn"
-sprite_array = Array[SpriteFrames]([ExtResource("2_l3sk6")])
+next_scene_path = "res://scenes/intro ch 1/choice menu/where_now_intro.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_rmtwc")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1769730031]
+stream = ExtResource("3_gqjbl")
+autoplay = true
+bus = &"Voice"

@@ -13,3 +13,4 @@ metadata/_custom_type_script = "uid://ufi4lln7jkoy"
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1660406644]
 stream = ExtResource("4_tgala")
 autoplay = true
+bus = &"Voice"

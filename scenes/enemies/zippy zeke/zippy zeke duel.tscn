@@ -1,0 +1,295 @@
+[gd_scene format=3 uid="uid://3hs70n06xsl3"]
+
+[ext_resource type="Texture2D" uid="uid://drl5pov044kjh" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_1.png" id="1_mmviw"]
+[ext_resource type="Texture2D" uid="uid://cm82ti0ujucn7" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_2.png" id="2_ofry0"]
+[ext_resource type="Texture2D" uid="uid://daiujc3t6x64p" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_3.png" id="3_vfehw"]
+[ext_resource type="Texture2D" uid="uid://bfkkncioao7a4" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_4.png" id="4_2rmvn"]
+[ext_resource type="Texture2D" uid="uid://bc7dv6jx4uht4" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_5.png" id="5_khq55"]
+[ext_resource type="Texture2D" uid="uid://2wip4cksr6im" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_6.png" id="6_skowx"]
+[ext_resource type="Texture2D" uid="uid://bvxkqcbjvbsy2" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_7.png" id="7_trnii"]
+[ext_resource type="Texture2D" uid="uid://cj65688qccrfn" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_8.png" id="8_u6kfx"]
+[ext_resource type="Texture2D" uid="uid://cv425n70dkpsm" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_9.png" id="9_45e3h"]
+[ext_resource type="Texture2D" uid="uid://ctc5yuq6elphe" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_10.png" id="10_ar045"]
+[ext_resource type="Texture2D" uid="uid://cq5vis8h3pkvf" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_11.png" id="11_lpmuk"]
+[ext_resource type="Texture2D" uid="uid://bac6vq08p0dj5" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_12.png" id="12_51axg"]
+[ext_resource type="Texture2D" uid="uid://bof6av4a2jyuu" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_13.png" id="13_83wxh"]
+[ext_resource type="Texture2D" uid="uid://mgw1ugucqkvd" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_14.png" id="14_nke05"]
+[ext_resource type="Texture2D" uid="uid://cc0gsasm633e5" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_15.png" id="15_n663e"]
+[ext_resource type="Texture2D" uid="uid://bxkcnvgs3pdcf" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_16.png" id="16_lfh07"]
+[ext_resource type="Texture2D" uid="uid://bk8ngttoahmgm" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_17.png" id="17_cu1h3"]
+[ext_resource type="Texture2D" uid="uid://vuviinqyg2qi" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_18.png" id="18_syv3f"]
+[ext_resource type="Texture2D" uid="uid://d0hh7upkbahfe" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_19.png" id="19_68u0n"]
+[ext_resource type="Texture2D" uid="uid://hq8hgk8tvhax" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_20.png" id="20_jbmoy"]
+[ext_resource type="Texture2D" uid="uid://cowlydf8ihe7u" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_21.png" id="21_qev7c"]
+[ext_resource type="Texture2D" uid="uid://da4wmb2w75scw" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_22.png" id="22_cecs7"]
+[ext_resource type="Texture2D" uid="uid://t05xmuda3btp" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_23.png" id="23_m2bkp"]
+[ext_resource type="Texture2D" uid="uid://bp5c7if2goeyx" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_24.png" id="24_f8t4d"]
+[ext_resource type="Texture2D" uid="uid://deak0cgihvr3h" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_25.png" id="25_nhca8"]
+[ext_resource type="Texture2D" uid="uid://iuhc7k1fdrls" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_26.png" id="26_bk3r8"]
+[ext_resource type="Texture2D" uid="uid://b7nptifnr0yq5" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_27.png" id="27_pmgdx"]
+[ext_resource type="Texture2D" uid="uid://chwoajpp765yp" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_28.png" id="28_tn5bu"]
+[ext_resource type="Texture2D" uid="uid://w8nkwl1x2xqx" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_29.png" id="29_uwaw7"]
+[ext_resource type="Texture2D" uid="uid://dtk4g5iia6a4k" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_30.png" id="30_dv87y"]
+[ext_resource type="Texture2D" uid="uid://b4wt33ddxjkra" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_31.png" id="31_2lnsd"]
+[ext_resource type="Texture2D" uid="uid://b0mdip4dd7try" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_32.png" id="32_k6706"]
+[ext_resource type="Texture2D" uid="uid://h2g4eycnvxf1" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_33.png" id="33_hcn3c"]
+[ext_resource type="Texture2D" uid="uid://djkhcw1bvtc16" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_34.png" id="34_hkae6"]
+[ext_resource type="Texture2D" uid="uid://b610l0hmad67c" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_35.png" id="35_c3xvn"]
+[ext_resource type="Texture2D" uid="uid://t30s2i7yyw3e" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_36.png" id="36_mmlhd"]
+[ext_resource type="Texture2D" uid="uid://dev6rb8ais1y1" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_37.png" id="37_1wp2i"]
+[ext_resource type="Texture2D" uid="uid://g3faswu4labt" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_38.png" id="38_1c13j"]
+[ext_resource type="Texture2D" uid="uid://cwefid5w08hsc" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_39.png" id="39_6gt4k"]
+[ext_resource type="Texture2D" uid="uid://cc0jangnabsy" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_40.png" id="40_k2km0"]
+[ext_resource type="Texture2D" uid="uid://dyiayicvhui2u" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_41.png" id="41_5irmk"]
+[ext_resource type="Texture2D" uid="uid://bbe88lb5d0oso" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_42.png" id="42_3lx6x"]
+[ext_resource type="Texture2D" uid="uid://bitmadkuel7dl" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_43.png" id="43_i5i4f"]
+[ext_resource type="Texture2D" uid="uid://wu5umwqagilb" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_44.png" id="44_3rv0u"]
+[ext_resource type="Texture2D" uid="uid://yigc46tkem64" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_45.png" id="45_yb4pp"]
+[ext_resource type="Texture2D" uid="uid://dwnq8gtygkfxn" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_46.png" id="46_t48s3"]
+[ext_resource type="Texture2D" uid="uid://cf7dnb54tcs6i" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_47.png" id="47_kqmbo"]
+[ext_resource type="Texture2D" uid="uid://enoqnks65g" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_48.png" id="48_ibis1"]
+[ext_resource type="Texture2D" uid="uid://d13d6j3n7m7vt" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_49.png" id="49_epya4"]
+[ext_resource type="Texture2D" uid="uid://dsqkcgdwjsku0" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_50.png" id="50_d0pq6"]
+[ext_resource type="Texture2D" uid="uid://c8mulghqrij02" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_51.png" id="51_y6lxs"]
+[ext_resource type="Texture2D" uid="uid://dfgcb1wg1fs7u" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_52.png" id="52_0qrp2"]
+[ext_resource type="Texture2D" uid="uid://kychb1oxfeof" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_53.png" id="53_ixvrt"]
+[ext_resource type="Texture2D" uid="uid://c3karxfx4phkw" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_54.png" id="54_a2wx0"]
+[ext_resource type="Texture2D" uid="uid://c0rf7t30ko81h" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_55.png" id="55_4aewu"]
+[ext_resource type="Texture2D" uid="uid://dmx477lf4t80k" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_56.png" id="56_dnlsy"]
+[ext_resource type="Texture2D" uid="uid://4y4t7kxxsp5c" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_57.png" id="57_4cwbv"]
+[ext_resource type="Texture2D" uid="uid://cvdxbt666taxm" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_58.png" id="58_4iaaq"]
+[ext_resource type="Texture2D" uid="uid://bpid4i6pqhbj1" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_59.png" id="59_fbd5o"]
+[ext_resource type="Texture2D" uid="uid://kt343kw0evbk" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_60.png" id="60_iygve"]
+[ext_resource type="Texture2D" uid="uid://dyk74l5ow6o5v" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_61.png" id="61_7cbwq"]
+[ext_resource type="Texture2D" uid="uid://c15a3wigrohyy" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_62.png" id="62_r8e6v"]
+[ext_resource type="Texture2D" uid="uid://5qew0yvm6ith" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_63.png" id="63_rd7ba"]
+[ext_resource type="Texture2D" uid="uid://djp164ts48koo" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_64.png" id="64_vc8hx"]
+[ext_resource type="Texture2D" uid="uid://bpy2dfvhmtw1e" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_65.png" id="65_8k45w"]
+[ext_resource type="Texture2D" uid="uid://bjwjq7bdx04vc" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_66.png" id="66_pmn0v"]
+[ext_resource type="Texture2D" uid="uid://ip8gtyr67rgn" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_67.png" id="67_hgxoy"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="68_b41bs"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="69_ofry0"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="70_2rmvn"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_mmviw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ofry0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_vfehw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_2rmvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_khq55")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_skowx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_trnii")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_u6kfx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_45e3h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ar045")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_lpmuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_51axg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_83wxh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_nke05")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_n663e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_lfh07")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_cu1h3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_syv3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_68u0n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_jbmoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_qev7c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_cecs7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_m2bkp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_f8t4d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_nhca8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_bk3r8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_pmgdx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_tn5bu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_uwaw7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_dv87y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_2lnsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_k6706")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_hcn3c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_hkae6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_c3xvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_mmlhd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_1wp2i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_1c13j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_6gt4k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_k2km0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_5irmk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_3lx6x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_i5i4f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_3rv0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_yb4pp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_t48s3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_kqmbo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_ibis1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_epya4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_d0pq6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_y6lxs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_0qrp2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_ixvrt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_a2wx0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_4aewu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_dnlsy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_4cwbv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_4iaaq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_fbd5o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_iygve")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_7cbwq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_r8e6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_rd7ba")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_vc8hx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_8k45w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_pmn0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_hgxoy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" unique_id=634971927]
+sprite_frames = SubResource("SpriteFrames_qetgx")
+autoplay = "default"
+script = ExtResource("68_b41bs")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=368917086]
+script = ExtResource("69_ofry0")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="AnimationPlayer_Interactive" type="AnimationPlayer" parent="." unique_id=924524847]
+script = ExtResource("70_2rmvn")
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"

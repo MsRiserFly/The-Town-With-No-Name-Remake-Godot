@@ -1,0 +1,135 @@
+[gd_scene format=3 uid="uid://clrudsypjob2t"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_nu8e0"]
+[ext_resource type="Texture2D" uid="uid://bkn5gtttynga1" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_1.png" id="2_jypiu"]
+[ext_resource type="Texture2D" uid="uid://cwvp4r6xs0mkv" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_2.png" id="3_hfyum"]
+[ext_resource type="Texture2D" uid="uid://c21bel5xncaxi" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_3.png" id="4_kwsid"]
+[ext_resource type="Texture2D" uid="uid://qlf6y35qnv8r" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_4.png" id="5_pakpd"]
+[ext_resource type="Texture2D" uid="uid://dgj6pckt8xamr" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_5.png" id="6_5wcnp"]
+[ext_resource type="Texture2D" uid="uid://c41ct3je0swxq" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_6.png" id="7_lfju2"]
+[ext_resource type="Texture2D" uid="uid://dvjfi4rsijr5w" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_7.png" id="8_8uvdv"]
+[ext_resource type="Texture2D" uid="uid://crn057y1y43ae" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_8.png" id="9_ng7ov"]
+[ext_resource type="Texture2D" uid="uid://q1gwwpxxs3ae" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_9.png" id="10_40hnb"]
+[ext_resource type="Texture2D" uid="uid://dcdv43gqixq1x" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_10.png" id="11_m624j"]
+[ext_resource type="Texture2D" uid="uid://bmr6agnptcj5m" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_11.png" id="12_w2qy7"]
+[ext_resource type="Texture2D" uid="uid://duyci7f07obxp" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_12.png" id="13_ntrro"]
+[ext_resource type="Texture2D" uid="uid://crl4kfc1bl3tr" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_13.png" id="14_8ky6i"]
+[ext_resource type="Texture2D" uid="uid://diq1aso0ttwor" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_14.png" id="15_e5uop"]
+[ext_resource type="Texture2D" uid="uid://g78ch08x2srx" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_15.png" id="16_xce6p"]
+[ext_resource type="Texture2D" uid="uid://ca7ibsk51hnfn" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_16.png" id="17_pxtog"]
+[ext_resource type="Texture2D" uid="uid://8fbhnpclx12n" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_17.png" id="18_7c6w4"]
+[ext_resource type="Texture2D" uid="uid://eb50vdhbfx77" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_18.png" id="19_p4qnf"]
+[ext_resource type="Texture2D" uid="uid://brsrfyjf83b3f" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_19.png" id="20_ksf6d"]
+[ext_resource type="Texture2D" uid="uid://cd6nu76u4e7yo" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_20.png" id="21_7fyvh"]
+[ext_resource type="Texture2D" uid="uid://dcoyndf58nqm5" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_21.png" id="22_gcqtr"]
+[ext_resource type="Texture2D" uid="uid://dwp3dpdhs3p37" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_22.png" id="23_2wibt"]
+[ext_resource type="Texture2D" uid="uid://s8nimc36pi84" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_23.png" id="24_0it8n"]
+[ext_resource type="Texture2D" uid="uid://dy0klaj8r3i5a" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_24.png" id="25_3cs7q"]
+[ext_resource type="Texture2D" uid="uid://y0nv4kbmeurh" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_25.png" id="26_3h135"]
+[ext_resource type="Texture2D" uid="uid://cpasagxhqf1pd" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_26.png" id="27_wiolm"]
+[ext_resource type="Texture2D" uid="uid://dnysnrab8fprs" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_27.png" id="28_leogx"]
+[ext_resource type="Texture2D" uid="uid://cvqw6kr6gvbvu" path="res://assets/animated cutscene/station packed folder/train come in/TRAINCOMEINANIM_28.png" id="29_mst41"]
+[ext_resource type="AudioStream" uid="uid://c1rvxwgwms43u" path="res://assets/audio/JUSTIN/SFXTRAINSKID.ogg" id="30_jypiu"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_jypiu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hfyum")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kwsid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_pakpd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_5wcnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lfju2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8uvdv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ng7ov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_40hnb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_m624j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_w2qy7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ntrro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8ky6i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_e5uop")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_xce6p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_pxtog")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_7c6w4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_p4qnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_ksf6d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7fyvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_gcqtr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_2wibt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_0it8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_3cs7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_3h135")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_wiolm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_leogx")
+}, {
+"duration": 6.0,
+"texture": ExtResource("29_mst41")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=241956691]
+script = ExtResource("1_nu8e0")
+next_scene_path = "res://scenes/trainstation/notshane back to train.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1985600696]
+stream = ExtResource("30_jypiu")
+autoplay = true
+bus = &"Sfx"

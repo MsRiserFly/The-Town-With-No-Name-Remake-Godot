@@ -1,0 +1,158 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bk1ygbgelkv87"]
+
+[ext_resource type="Texture2D" uid="uid://el5m8jsjw3xi" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_01.png" id="1_dljfj"]
+[ext_resource type="Texture2D" uid="uid://bvxiny64n4vel" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_02.png" id="2_8lcwu"]
+[ext_resource type="Texture2D" uid="uid://oq323kejqths" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_03.png" id="3_1owgl"]
+[ext_resource type="Texture2D" uid="uid://dsttqfmtapcqn" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_04.png" id="4_bk1gm"]
+[ext_resource type="Texture2D" uid="uid://c1kd4qd8s4ymk" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_05.png" id="5_rhunn"]
+[ext_resource type="Texture2D" uid="uid://ck3uu1r56ccmt" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_06.png" id="6_r5s0o"]
+[ext_resource type="Texture2D" uid="uid://dqjxrfam34f1q" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_07.png" id="7_mivkt"]
+[ext_resource type="Texture2D" uid="uid://trubkcnkhfcf" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_08.png" id="8_eiww1"]
+[ext_resource type="Texture2D" uid="uid://bhhe1bddtg46f" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_09.png" id="9_6sglo"]
+[ext_resource type="Texture2D" uid="uid://byqk50n7lekdu" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_10.png" id="10_2tj7l"]
+[ext_resource type="Texture2D" uid="uid://duvsmwntir70x" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_11.png" id="11_u2ooc"]
+[ext_resource type="Texture2D" uid="uid://s6nqwieuevkh" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_12.png" id="12_f7qfr"]
+[ext_resource type="Texture2D" uid="uid://ds3lefx6halq5" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_13.png" id="13_trg5a"]
+[ext_resource type="Texture2D" uid="uid://ds3vs3so0k7mk" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_14.png" id="14_044qb"]
+[ext_resource type="Texture2D" uid="uid://lohhtk0bqw6l" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_15.png" id="15_urfv2"]
+[ext_resource type="Texture2D" uid="uid://yso5jxo5dnfn" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_16.png" id="16_ckcbg"]
+[ext_resource type="Texture2D" uid="uid://bk4lbvta1ec33" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_17.png" id="17_xpj1t"]
+[ext_resource type="Texture2D" uid="uid://8n5ck5e8nobs" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_18.png" id="18_d5tlm"]
+[ext_resource type="Texture2D" uid="uid://ctastpu0br3wp" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_19.png" id="19_biyvo"]
+[ext_resource type="Texture2D" uid="uid://bo6nafkqnf6oa" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_20.png" id="20_7u78f"]
+[ext_resource type="Texture2D" uid="uid://3h3kaera43mv" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_21.png" id="21_t5tg1"]
+[ext_resource type="Texture2D" uid="uid://lkdhjksrjokg" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_22.png" id="22_d6dhr"]
+[ext_resource type="Texture2D" uid="uid://cait3du6ag3hb" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_23.png" id="23_rbswf"]
+[ext_resource type="Texture2D" uid="uid://blf04r4evyjmb" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_24.png" id="24_emvwa"]
+[ext_resource type="Texture2D" uid="uid://ccsnpsng2d1t0" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_25.png" id="25_glv3n"]
+[ext_resource type="Texture2D" uid="uid://dyw23qy3jqyim" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_26.png" id="26_pe3mv"]
+[ext_resource type="Texture2D" uid="uid://bw7fioqo8ibhj" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_27.png" id="27_timoo"]
+[ext_resource type="Texture2D" uid="uid://wb4pk7rrn7jv" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_28.png" id="28_n28m2"]
+[ext_resource type="Texture2D" uid="uid://bytium3gra3d4" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_29.png" id="29_uwvxa"]
+[ext_resource type="Texture2D" uid="uid://bxo37qsfhh837" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_30.png" id="30_nyani"]
+[ext_resource type="Texture2D" uid="uid://c6nejwgg745gp" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_31.png" id="31_fwsu7"]
+[ext_resource type="Texture2D" uid="uid://boxnkxivdmmbt" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_32.png" id="32_l8pn8"]
+[ext_resource type="Texture2D" uid="uid://blycu3mi2rpcq" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_33.png" id="33_12eip"]
+[ext_resource type="Texture2D" uid="uid://w2hshfdjluho" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_34.png" id="34_fst67"]
+[ext_resource type="Texture2D" uid="uid://ctpe0cvd4t67v" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_35.png" id="35_eorys"]
+[ext_resource type="Texture2D" uid="uid://ca4m40bd65deq" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_36.png" id="36_yd5jh"]
+[ext_resource type="Texture2D" uid="uid://7vnpxjtwhyx3" path="res://assets/animated cutscene/CHU/PRIESTGOUPANIM/PRIESTGOUPANIM_37.png" id="37_5nkiw"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_dljfj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8lcwu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1owgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_bk1gm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rhunn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_r5s0o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_mivkt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_eiww1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_6sglo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2tj7l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_u2ooc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_f7qfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_trg5a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_044qb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_urfv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ckcbg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_xpj1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_d5tlm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_biyvo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7u78f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_t5tg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_d6dhr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_rbswf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_emvwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_glv3n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_pe3mv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_timoo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_n28m2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_uwvxa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_nyani")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_fwsu7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_l8pn8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_12eip")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_fst67")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_eorys")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_yd5jh")
+}, {
+"duration": 36.0,
+"texture": ExtResource("37_5nkiw")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

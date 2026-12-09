@@ -40,6 +40,8 @@
 [ext_resource type="Texture2D" uid="uid://ksne0wteex8x" path="res://assets/animated cutscene/tutorial/hour glass/HOURGLASSANIM_McJp_36.png" id="38_f8iu6"]
 [ext_resource type="Texture2D" uid="uid://dfefwlpb685x" path="res://assets/animated cutscene/tutorial/the town with no name landscape cover/TTWNNTITLENTSC.png" id="39_1panc"]
 [ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="40_5adxw"]
+[ext_resource type="AudioStream" uid="uid://cgep1cuditl1g" path="res://assets/audio/voice/TUTORIAL/Tutorial 7- take4.ogg" id="41_hf4wr"]
+[ext_resource type="AudioStream" uid="uid://c0bx4at1a26ml" path="res://assets/audio/voice/TUTORIAL/Tutorial 8- take2.ogg" id="43_x0o8b"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_aj33m"]
 animations = [{
@@ -176,4 +178,6 @@ metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 
 [node name="AudioQueue_Array" type="Node" parent="." unique_id=1104199072]
 script = ExtResource("40_5adxw")
+audiolist = Array[AudioStream]([ExtResource("41_hf4wr"), ExtResource("43_x0o8b")])
+audio_bus_array = Array[int]([2, 2])
 metadata/_custom_type_script = "uid://x7hm4rguj4vk"

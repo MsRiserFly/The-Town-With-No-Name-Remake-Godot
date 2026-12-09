@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://3p1o0qf4hinn"]
+
+[ext_resource type="Texture2D" uid="uid://n82w22xaxgqm" path="res://assets/animated cutscene/CHU/WHATNOW/WHATNOW_01.png" id="1_3p3fn"]
+[ext_resource type="Script" uid="uid://d1b835tebbiqt" path="res://scenes/saloon/what now/out_in_street.gd" id="2_vft3c"]
+[ext_resource type="Script" uid="uid://ckucv5ijhh2uj" path="res://scenes/church/church dialogue.gd" id="3_eu0fh"]
+[ext_resource type="AudioStream" uid="uid://caj1phabveyto" path="res://assets/audio/sfx/enter where now/WUSCH.ogg" id="4_eu0fh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(775, 92.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vft3c"]
+size = Vector2(770, 178.75)
+
+[node name="TextureRect" type="TextureRect" unique_id=141148029]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_3p3fn")
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=253243713]
+script = ExtResource("2_vft3c")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=1375609960]
+position = Vector2(742.5, 317.75)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="InteractiveChoiceArea2D2" type="Area2D" parent="." unique_id=27702895]
+script = ExtResource("3_eu0fh")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D2" unique_id=1396291658]
+position = Vector2(741, 471.625)
+shape = SubResource("RectangleShape2D_vft3c")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=949636099]
+stream = ExtResource("4_eu0fh")
+autoplay = true
+bus = &"Sfx"

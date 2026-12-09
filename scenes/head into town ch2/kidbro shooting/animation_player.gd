@@ -1,5 +1,6 @@
 extends AnimationPlayer
-class_name AnimationPlayerInteractive_base
+#unused
+#class_name AnimationPlayerInteractive_base
 #Experimental_Animationplayer_animatedcutscene_syncer
 #bad
 #@export var targeted_sprite : AnimatedSprite2D

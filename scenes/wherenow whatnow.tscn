@@ -58,6 +58,7 @@ shape = SubResource("RectangleShape2D_30roh")
 [node name="Church" type="Area2D" parent="." unique_id=358949815]
 position = Vector2(-85.27776, 7.098769)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://dusne6n77ufh7"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Church" unique_id=1920435049]

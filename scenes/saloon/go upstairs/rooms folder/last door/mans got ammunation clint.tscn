@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://da1bpox27p7fu"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_fnyyt"]
+[ext_resource type="AudioStream" uid="uid://bub43eb6niqh" path="res://assets/audio/SAL/AMMOFX.ogg" id="2_1yn4j"]
+[ext_resource type="Texture2D" uid="uid://b4d8pf4twcrtq" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_1.png" id="2_mcvnn"]
+[ext_resource type="Texture2D" uid="uid://8ntxoiyf2c84" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_2.png" id="3_mlk7s"]
+[ext_resource type="Texture2D" uid="uid://b077glhoi03gm" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_3.png" id="4_fgprk"]
+[ext_resource type="Texture2D" uid="uid://c8qf3fjkpmwc" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_4.png" id="5_yqxov"]
+[ext_resource type="Texture2D" uid="uid://dc56635wo5a3v" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_5.png" id="6_y5wh6"]
+[ext_resource type="Texture2D" uid="uid://crjix1fv65joo" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_6.png" id="7_ww6v2"]
+[ext_resource type="Texture2D" uid="uid://d27y3c2dowiax" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_7.png" id="8_j0xrq"]
+[ext_resource type="Texture2D" uid="uid://kw0yjjik5iiw" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_8.png" id="9_d4c18"]
+[ext_resource type="Texture2D" uid="uid://c2o0wf0045hy0" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_9.png" id="10_jl4fu"]
+[ext_resource type="Texture2D" uid="uid://c8uir3rlxeb54" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_10.png" id="11_55gce"]
+[ext_resource type="Texture2D" uid="uid://oldngj4hasw" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_11.png" id="12_ydq4m"]
+[ext_resource type="Texture2D" uid="uid://bd2scl480o2e3" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_12.png" id="13_s0w10"]
+[ext_resource type="Texture2D" uid="uid://davb23vgofk2x" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_13.png" id="14_dmij8"]
+[ext_resource type="Texture2D" uid="uid://bx34wtm5dsg7w" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_14.png" id="15_gcxce"]
+[ext_resource type="Texture2D" uid="uid://b6rpirftjdy83" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_15.png" id="16_jc6cg"]
+[ext_resource type="Texture2D" uid="uid://cr55abuprumtr" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_16.png" id="17_bmy05"]
+[ext_resource type="Texture2D" uid="uid://c6b07jk61ynbg" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_17.png" id="18_3opam"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_o0y7k"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_mcvnn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_mlk7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_fgprk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_yqxov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_y5wh6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ww6v2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_j0xrq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_d4c18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_jl4fu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_55gce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ydq4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_s0w10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_dmij8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_gcxce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_jc6cg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_bmy05")
+}, {
+"duration": 12.0,
+"texture": ExtResource("18_3opam")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="MansGotAmmunationClint" type="AnimatedSprite2D" unique_id=654232380]
+script = ExtResource("1_fnyyt")
+next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_o0y7k")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2012617514]
+stream = ExtResource("2_1yn4j")
+autoplay = true
+bus = &"Voice"

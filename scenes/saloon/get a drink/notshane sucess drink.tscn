@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://dw7ejxswklthx" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_10.png" id="11_wh3rk"]
 [ext_resource type="Texture2D" uid="uid://dfr6x7ij7fk7h" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane sucess grab the drink/CATCHGLASSANIM_McJp_11.png" id="12_yns4b"]
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="13_4y2m5"]
+[ext_resource type="AudioStream" uid="uid://b4400m4860jr" path="res://assets/audio/JUSTIN/SFXOFFERTADA.ogg" id="14_vy0jp"]
 
 [sub_resource type="Animation" id="Animation_p3i6s"]
 length = 0.001
@@ -31,7 +32,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_5p63h"]
 resource_name = "new_animation"
-length = 3.33334176600799
+length = 5.000008482345194
 step = 0.083333336
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -104,3 +105,8 @@ metadata/_custom_type_script = "uid://b30nr52lxsfu5"
 sprite_frames = SubResource("SpriteFrames_qetgx")
 script = ExtResource("13_4y2m5")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=638946666]
+stream = ExtResource("14_vy0jp")
+autoplay = true
+bus = &"Music"

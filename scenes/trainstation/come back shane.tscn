@@ -1,0 +1,183 @@
+[gd_scene format=3 uid="uid://bjrgcqyic62ua"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_asod3"]
+[ext_resource type="Texture2D" uid="uid://dstvoxkfjnc4f" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_1.png" id="2_uufh2"]
+[ext_resource type="Texture2D" uid="uid://d080dl0351am7" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_2.png" id="3_2ei4m"]
+[ext_resource type="Texture2D" uid="uid://xas0b6uxyypn" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_3.png" id="4_k00lq"]
+[ext_resource type="Texture2D" uid="uid://dl4548m5lsfih" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_4.png" id="5_wa3lj"]
+[ext_resource type="Texture2D" uid="uid://bbu3rvwvbx21v" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_5.png" id="6_dev4s"]
+[ext_resource type="Texture2D" uid="uid://c4miy37jtgrmx" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_6.png" id="7_1gj4q"]
+[ext_resource type="Texture2D" uid="uid://086rf4mwnbx4" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_7.png" id="8_ddhtf"]
+[ext_resource type="Texture2D" uid="uid://dsj27jolmairp" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_8.png" id="9_gc8qt"]
+[ext_resource type="Texture2D" uid="uid://cwn2ddurtf2ba" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_9.png" id="10_vcfc6"]
+[ext_resource type="Texture2D" uid="uid://b1dwaiakifb5d" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_10.png" id="11_f3r3f"]
+[ext_resource type="Texture2D" uid="uid://ccm8c2uoco2bx" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_11.png" id="12_vi8t6"]
+[ext_resource type="Texture2D" uid="uid://bcj246mqffjri" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_12.png" id="13_0clby"]
+[ext_resource type="Texture2D" uid="uid://cor0s6adqf01e" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_13.png" id="14_xt3ak"]
+[ext_resource type="Texture2D" uid="uid://b48w5mql8y8t" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_14.png" id="15_oiaas"]
+[ext_resource type="Texture2D" uid="uid://dskrv6tlhb2v2" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_15.png" id="16_itwfu"]
+[ext_resource type="Texture2D" uid="uid://bksgdvk3wgirw" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_16.png" id="17_h4i7d"]
+[ext_resource type="Texture2D" uid="uid://bq5g6ykjrhsu8" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_17.png" id="18_dk5j7"]
+[ext_resource type="Texture2D" uid="uid://f6bd51knu6yk" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_18.png" id="19_px5ye"]
+[ext_resource type="Texture2D" uid="uid://0uy8xyb5ta2o" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_19.png" id="20_8x03h"]
+[ext_resource type="Texture2D" uid="uid://c7gv1j26vg2s0" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_20.png" id="21_cyoqn"]
+[ext_resource type="Texture2D" uid="uid://dvcblijwn53qa" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_21.png" id="22_pmqto"]
+[ext_resource type="Texture2D" uid="uid://br6j0u803qv0l" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_22.png" id="23_64uce"]
+[ext_resource type="Texture2D" uid="uid://ph78f5tpr17k" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_23.png" id="24_og3i4"]
+[ext_resource type="Texture2D" uid="uid://vd83wjrdyhsy" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_24.png" id="25_4jjsd"]
+[ext_resource type="Texture2D" uid="uid://ck2u2j0x3rtmx" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_25.png" id="26_cs4bn"]
+[ext_resource type="Texture2D" uid="uid://dm885m5onufkn" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_26.png" id="27_ewxg8"]
+[ext_resource type="Texture2D" uid="uid://db4o8vig7ms30" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_27.png" id="28_rf85n"]
+[ext_resource type="Texture2D" uid="uid://cxhgesyejqym7" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_28.png" id="29_mhvvl"]
+[ext_resource type="Texture2D" uid="uid://j0lbljvq2p2h" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_29.png" id="30_j0rq4"]
+[ext_resource type="Texture2D" uid="uid://f8q7dbkpnvcr" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_30.png" id="31_lh0s4"]
+[ext_resource type="Texture2D" uid="uid://cakx3q2lwnfg6" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_31.png" id="32_fsynl"]
+[ext_resource type="Texture2D" uid="uid://crg2jchcw3mqd" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_32.png" id="33_oeqx4"]
+[ext_resource type="Texture2D" uid="uid://xhscpv6n3760" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_33.png" id="34_g0w6y"]
+[ext_resource type="Texture2D" uid="uid://dwqnmfydel7ci" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_34.png" id="35_jtgox"]
+[ext_resource type="Texture2D" uid="uid://dsdreru6pxjgk" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_35.png" id="36_qrutn"]
+[ext_resource type="Texture2D" uid="uid://qku6p337nh66" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_36.png" id="37_n4nfu"]
+[ext_resource type="Texture2D" uid="uid://v02cy0brgf3o" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_37.png" id="38_545rb"]
+[ext_resource type="Texture2D" uid="uid://8ryjj7r8xvbo" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_38.png" id="39_xw1xt"]
+[ext_resource type="Texture2D" uid="uid://wpr14gvcgxej" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_39.png" id="40_kf7gx"]
+[ext_resource type="Texture2D" uid="uid://b5dg63mq8dwe7" path="res://assets/animated cutscene/station packed folder/comeback shane/COMEBACKSHANEANIM_McJp_40.png" id="41_u41o6"]
+[ext_resource type="AudioStream" uid="uid://bja3lddq75e68" path="res://assets/audio/voice/OTHER/Come back Shane.ogg" id="42_2ei4m"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_vupvw"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_uufh2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2ei4m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_k00lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_wa3lj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_dev4s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1gj4q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ddhtf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gc8qt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_vcfc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_f3r3f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_vi8t6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_0clby")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_xt3ak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_oiaas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_itwfu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_h4i7d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_dk5j7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_px5ye")
+}, {
+"duration": 6.0,
+"texture": ExtResource("20_8x03h")
+}, {
+"duration": 6.0,
+"texture": ExtResource("21_cyoqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_pmqto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_64uce")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_og3i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_4jjsd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_cs4bn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ewxg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_rf85n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_mhvvl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_j0rq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_lh0s4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_fsynl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_oeqx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_g0w6y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_jtgox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_qrutn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_n4nfu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_545rb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_xw1xt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_kf7gx")
+}, {
+"duration": 36.0,
+"texture": ExtResource("41_u41o6")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="ComeBackShane" type="AnimatedSprite2D" unique_id=1323033267]
+script = ExtResource("1_asod3")
+next_scene_path = "res://scenes/trainstation/train to space ending.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_vupvw")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=450502002]
+stream = ExtResource("42_2ei4m")
+autoplay = true
+bus = &"Voice"

@@ -189,3 +189,4 @@ polygon = PackedVector2Array(100, 101, 95, 98, 95, 77, 90, 54, 101, 37, 101, 24,
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=928899249]
 stream = ExtResource("27_dkgde")
 autoplay = true
+bus = &"Sfx"

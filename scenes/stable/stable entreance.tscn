@@ -64,6 +64,7 @@
 [ext_resource type="Texture2D" uid="uid://b1u1co8f8r3nn" path="res://assets/animated cutscene/livery stable packed folder/pan inside stable/STABLEHORSEANIM_McJp_32.png" id="62_m0csm"]
 [ext_resource type="Texture2D" uid="uid://chn21payiuod6" path="res://assets/animated cutscene/livery stable packed folder/pan inside stable/STABLEHORSEANIM_McJp_33.png" id="63_e53y4"]
 [ext_resource type="Texture2D" uid="uid://dfyt30bknon45" path="res://assets/animated cutscene/livery stable packed folder/pan inside stable/STABLEHORSEANIM_McJp_34.png" id="64_4q8tt"]
+[ext_resource type="AudioStream" uid="uid://dwp0c0tjty6hp" path="res://assets/audio/JUSTIN/SFXGUITBASSLOOP.ogg" id="65_747fc"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -277,4 +278,6 @@ sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx"), SubResour
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1475492987]
+stream = ExtResource("65_747fc")
 autoplay = true
+bus = &"Music"

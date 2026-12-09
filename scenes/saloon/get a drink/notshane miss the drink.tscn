@@ -34,11 +34,12 @@
 [ext_resource type="Texture2D" uid="uid://cpnibh7j7m7y0" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_31.png" id="32_3lac5"]
 [ext_resource type="Texture2D" uid="uid://ci1io7f6rull5" path="res://assets/animated cutscene/saloon packed folder/give me a drink bartender packed folder/not shane miss the drink/MISSGLASSANIM_McJp_32.png" id="33_1c2f8"]
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="34_86sws"]
+[ext_resource type="AudioStream" uid="uid://cb8ndl6w4nt2x" path="res://assets/audio/JUSTIN/SFXSMASHING.ogg" id="35_p5h8t"]
 
 [sub_resource type="Animation" id="Animation_p5h8t"]
 resource_name = "not shane miss the beer"
-length = 4.166675124176592
-step = 0.083333336
+length = 6.7143003001526
+step = 0.14285715
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -46,7 +47,7 @@ tracks/0/path = NodePath("NotshaneMissTheDrink/AnimatedCutsceneSprite2D_single:f
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 2.5833333),
+"times": PackedFloat32Array(0, 4.4285717),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0, 31]
@@ -171,3 +172,8 @@ metadata/_custom_type_script = "uid://b30nr52lxsfu5"
 sprite_frames = SubResource("SpriteFrames_qetgx")
 script = ExtResource("34_86sws")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1638619600]
+stream = ExtResource("35_p5h8t")
+autoplay = true
+bus = &"Sfx"

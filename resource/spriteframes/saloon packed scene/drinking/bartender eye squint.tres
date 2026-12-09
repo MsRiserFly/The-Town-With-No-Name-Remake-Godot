@@ -41,7 +41,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_cxpk3")
 }, {
-"duration": 1.0,
+"duration": 24.0,
 "texture": ExtResource("10_q5o6e")
 }],
 "loop": 1,

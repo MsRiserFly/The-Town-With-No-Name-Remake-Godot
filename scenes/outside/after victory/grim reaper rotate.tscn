@@ -1,0 +1,339 @@
+[gd_scene format=3 uid="uid://op8t8qjik622"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_mlwtt"]
+[ext_resource type="Texture2D" uid="uid://dtp5y4pvwrl2r" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_1.png" id="2_71ww6"]
+[ext_resource type="Texture2D" uid="uid://df0ftsqr741xj" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_2.png" id="3_akc0g"]
+[ext_resource type="Texture2D" uid="uid://dx2kgm7kxgrwv" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_3.png" id="4_q4r4e"]
+[ext_resource type="Texture2D" uid="uid://bblvdveb478gf" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_4.png" id="5_uxo2t"]
+[ext_resource type="Texture2D" uid="uid://d3fb3o5fspxd7" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_5.png" id="6_htj7v"]
+[ext_resource type="Texture2D" uid="uid://cs7onm15sskim" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_6.png" id="7_kkf8d"]
+[ext_resource type="Texture2D" uid="uid://cwibjag76wnek" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_7.png" id="8_fhkw1"]
+[ext_resource type="Texture2D" uid="uid://dcrakhancvcop" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_8.png" id="9_xedb0"]
+[ext_resource type="Texture2D" uid="uid://ckuqwx4h7gis8" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_9.png" id="10_b6e0m"]
+[ext_resource type="Texture2D" uid="uid://bi525476xm5kk" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_10.png" id="11_m7oby"]
+[ext_resource type="Texture2D" uid="uid://dr7xq75uoku08" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_11.png" id="12_xro0p"]
+[ext_resource type="Texture2D" uid="uid://ykvfdvxvrgo8" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_12.png" id="13_uqda5"]
+[ext_resource type="Texture2D" uid="uid://c2u6h1rw1cqur" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_13.png" id="14_8guqa"]
+[ext_resource type="Texture2D" uid="uid://c82hef5y0oore" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_14.png" id="15_ers1e"]
+[ext_resource type="Texture2D" uid="uid://3nhra1jhoe3i" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_15.png" id="16_hhy1e"]
+[ext_resource type="Texture2D" uid="uid://c0kly6t6i0r5j" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_16.png" id="17_8cnoy"]
+[ext_resource type="Texture2D" uid="uid://dpatea886ir55" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_17.png" id="18_x8oht"]
+[ext_resource type="Texture2D" uid="uid://pdc1ak1utd80" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_18.png" id="19_b0j4p"]
+[ext_resource type="Texture2D" uid="uid://2rkqmnph5fkw" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_19.png" id="20_fg2i0"]
+[ext_resource type="Texture2D" uid="uid://drbfrcej7g0pw" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_20.png" id="21_c4eju"]
+[ext_resource type="Texture2D" uid="uid://d3nsosav2f4ix" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_21.png" id="22_7l4vh"]
+[ext_resource type="Texture2D" uid="uid://c1ndjnien6063" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_22.png" id="23_1qiv6"]
+[ext_resource type="Texture2D" uid="uid://ckehey71ciol7" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_23.png" id="24_13mvl"]
+[ext_resource type="Texture2D" uid="uid://dmflgh801ches" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_24.png" id="25_wgagv"]
+[ext_resource type="Texture2D" uid="uid://de72ne0dsqrq2" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_25.png" id="26_7wbwf"]
+[ext_resource type="Texture2D" uid="uid://cv84ivtu8ptd6" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_26.png" id="27_xg0dr"]
+[ext_resource type="Texture2D" uid="uid://bvy08ocwua65a" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_27.png" id="28_mti3q"]
+[ext_resource type="Texture2D" uid="uid://csbc73u8hvy4" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_28.png" id="29_3w177"]
+[ext_resource type="Texture2D" uid="uid://d27woj2t31ffc" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_29.png" id="30_6q8qm"]
+[ext_resource type="Texture2D" uid="uid://b2os827f8aqiu" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_30.png" id="31_t4qir"]
+[ext_resource type="Texture2D" uid="uid://c4y7yksoe7qeg" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_31.png" id="32_tat7m"]
+[ext_resource type="Texture2D" uid="uid://ceah6nd6rked5" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_32.png" id="33_dgjwd"]
+[ext_resource type="Texture2D" uid="uid://d2ws1cft8dl66" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_33.png" id="34_y0110"]
+[ext_resource type="Texture2D" uid="uid://bal6n1lfcjdxl" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_34.png" id="35_0nrcs"]
+[ext_resource type="Texture2D" uid="uid://daflcu8q7moah" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_35.png" id="36_kx3cb"]
+[ext_resource type="Texture2D" uid="uid://c4xiea216vhl7" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_36.png" id="37_idxpe"]
+[ext_resource type="Texture2D" uid="uid://c023jdp6dw6ck" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_37.png" id="38_66cqr"]
+[ext_resource type="Texture2D" uid="uid://crqs2lekj68h3" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_38.png" id="39_8w42m"]
+[ext_resource type="Texture2D" uid="uid://bcbdbjinpb2ov" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_39.png" id="40_pmnnl"]
+[ext_resource type="Texture2D" uid="uid://q0eawp7sefj" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_40.png" id="41_20srv"]
+[ext_resource type="Texture2D" uid="uid://bvryk8v1ww1cf" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_41.png" id="42_hdkix"]
+[ext_resource type="Texture2D" uid="uid://bt3sggjwgnxed" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_42.png" id="43_g65kv"]
+[ext_resource type="Texture2D" uid="uid://g0xwouyyhbua" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_43.png" id="44_oados"]
+[ext_resource type="Texture2D" uid="uid://c2qagiqkpx1y" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_44.png" id="45_wkucv"]
+[ext_resource type="Texture2D" uid="uid://r3bug55dib1h" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_45.png" id="46_ypo3v"]
+[ext_resource type="Texture2D" uid="uid://drdeshfgoanef" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_46.png" id="47_ly6i4"]
+[ext_resource type="Texture2D" uid="uid://cnooihqsegowx" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_47.png" id="48_t0ew5"]
+[ext_resource type="Texture2D" uid="uid://cs5lxr7aqtrjh" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_48.png" id="49_h4p6s"]
+[ext_resource type="Texture2D" uid="uid://caw8b87x4o2p8" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_49.png" id="50_virhj"]
+[ext_resource type="Texture2D" uid="uid://bwhytqpnse0x7" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_50.png" id="51_ghmwc"]
+[ext_resource type="Texture2D" uid="uid://bkq3y4yjyxmee" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_51.png" id="52_e57a8"]
+[ext_resource type="Texture2D" uid="uid://cve5624t7vj45" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_52.png" id="53_xv0mb"]
+[ext_resource type="Texture2D" uid="uid://5oll6e7rmsul" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_53.png" id="54_pbaas"]
+[ext_resource type="Texture2D" uid="uid://b4vyieh747ij7" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_54.png" id="55_k6cyj"]
+[ext_resource type="Texture2D" uid="uid://cgewxvmopw287" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_55.png" id="56_688cj"]
+[ext_resource type="Texture2D" uid="uid://bkis8aiuc07xb" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_56.png" id="57_ue4fc"]
+[ext_resource type="Texture2D" uid="uid://coxxwa861o4ta" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_57.png" id="58_5qpyl"]
+[ext_resource type="Texture2D" uid="uid://ccgwjc50w5uat" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_58.png" id="59_n6wa5"]
+[ext_resource type="Texture2D" uid="uid://d3t5m64oqdshc" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_59.png" id="60_pl1w3"]
+[ext_resource type="Texture2D" uid="uid://dcf3duhs0afog" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_60.png" id="61_xf7xj"]
+[ext_resource type="Texture2D" uid="uid://db4svxj360met" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_61.png" id="62_qa7ev"]
+[ext_resource type="Texture2D" uid="uid://bw0rckbpfk46u" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_62.png" id="63_0b084"]
+[ext_resource type="Texture2D" uid="uid://cdtkqf737eda3" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_63.png" id="64_sgxw6"]
+[ext_resource type="Texture2D" uid="uid://disuirnyhs7u2" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_64.png" id="65_kwvvj"]
+[ext_resource type="Texture2D" uid="uid://jger2welcsjk" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_65.png" id="66_sm2a2"]
+[ext_resource type="Texture2D" uid="uid://blb33tmrjytta" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_66.png" id="67_fwntn"]
+[ext_resource type="Texture2D" uid="uid://elgd5r6cppe5" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_67.png" id="68_ybmyy"]
+[ext_resource type="Texture2D" uid="uid://tfapf2r40ddc" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_68.png" id="69_45vst"]
+[ext_resource type="Texture2D" uid="uid://bce7phjc6wurk" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_69.png" id="70_jivrp"]
+[ext_resource type="Texture2D" uid="uid://bhajhi3oiw1f4" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_70.png" id="71_qowvr"]
+[ext_resource type="Texture2D" uid="uid://ca1iclcx4jfpy" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_71.png" id="72_uyryl"]
+[ext_resource type="Texture2D" uid="uid://c5cqvj8l5wdj6" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_72.png" id="73_phkm1"]
+[ext_resource type="Texture2D" uid="uid://xk45y6cg8j6t" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_73.png" id="74_u6sof"]
+[ext_resource type="Texture2D" uid="uid://5gu52xthwpay" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_74.png" id="75_2wy5j"]
+[ext_resource type="Texture2D" uid="uid://bm5oa4hm3sgqw" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_75.png" id="76_kytsi"]
+[ext_resource type="Texture2D" uid="uid://be23powpklilu" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_76.png" id="77_ntl20"]
+[ext_resource type="Texture2D" uid="uid://dtodx3kya7smh" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_77.png" id="78_mtppn"]
+[ext_resource type="Texture2D" uid="uid://dsrcfavcdyd4l" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_78.png" id="79_tfdrf"]
+[ext_resource type="Texture2D" uid="uid://luvqc51x4h6f" path="res://assets/animated cutscene/outside/generic grim reaper/GRIMREAPERANIM_McJp_79.png" id="80_fptxy"]
+[ext_resource type="AudioStream" uid="uid://ywpa24g32cyu" path="res://assets/audio/TOWN/DEATH.ogg" id="81_71ww6"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_u7lky"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_71ww6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_akc0g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_q4r4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uxo2t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_htj7v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kkf8d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fhkw1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xedb0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b6e0m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_m7oby")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_xro0p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_uqda5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_8guqa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ers1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_hhy1e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_8cnoy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_x8oht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_b0j4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fg2i0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_c4eju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_7l4vh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_1qiv6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_13mvl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_wgagv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_7wbwf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_xg0dr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_mti3q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_3w177")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_6q8qm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_t4qir")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_tat7m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_dgjwd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_y0110")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_0nrcs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_kx3cb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_idxpe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_66cqr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_8w42m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_pmnnl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_20srv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_hdkix")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_g65kv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_oados")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_wkucv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_ypo3v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_ly6i4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_t0ew5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_h4p6s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_virhj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_ghmwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_e57a8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_xv0mb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_pbaas")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_k6cyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_688cj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_ue4fc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_5qpyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_n6wa5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_pl1w3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_xf7xj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_qa7ev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_0b084")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_sgxw6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_kwvvj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_sm2a2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_fwntn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_ybmyy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_45vst")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_jivrp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_qowvr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_uyryl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_phkm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_u6sof")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_2wy5j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_kytsi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_ntl20")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_mtppn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("79_tfdrf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("80_fptxy")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="GrimReaperRotate" type="AnimatedSprite2D" unique_id=775415893]
+script = ExtResource("1_mlwtt")
+next_scene_path = "res://scenes/outside/after victory/rotation to graveyard after victory.tscn"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_u7lky")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=128168198]
+stream = ExtResource("81_71ww6")
+autoplay = true
+bus = &"Music"

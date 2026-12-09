@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://cod1i8lhmisb4"]
+
+[ext_resource type="Texture2D" uid="uid://ni26bpfh5we3" path="res://assets/animated cutscene/station packed folder/what now/WHATNOW_003_McJp_1.png" id="1_gsgam"]
+[ext_resource type="Script" uid="uid://d1b835tebbiqt" path="res://scenes/saloon/what now/out_in_street.gd" id="2_43xy7"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="2_y70vo"]
+[ext_resource type="Script" uid="uid://nbgq85asvr36" path="res://scenes/trainstation/talk to the old timer.gd" id="3_y70vo"]
+[ext_resource type="AudioStream" uid="uid://caj1phabveyto" path="res://assets/audio/sfx/enter where now/WUSCH.ogg" id="5_dw8ku"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qetgx"]
+size = Vector2(755, 75.5)
+
+[node name="WhatNowStation" type="TextureRect" unique_id=2098033022]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_gsgam")
+
+[node name="head back into town" type="Area2D" parent="." unique_id=196761000]
+position = Vector2(610, 251)
+script = ExtResource("2_43xy7")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="head back into town" unique_id=221363386]
+position = Vector2(137, 0)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="wait for a train" type="Area2D" parent="." unique_id=1624851281]
+script = ExtResource("2_y70vo")
+next_choiced_scene = "uid://clrudsypjob2t"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="wait for a train" unique_id=2145684120]
+position = Vector2(748, 336)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="talk to old timer" type="Area2D" parent="." unique_id=920985272]
+script = ExtResource("3_y70vo")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="talk to old timer" unique_id=2112211136]
+position = Vector2(748, 418)
+shape = SubResource("RectangleShape2D_qetgx")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2082046867]
+stream = ExtResource("5_dw8ku")
+autoplay = true
+bus = &"Sfx"

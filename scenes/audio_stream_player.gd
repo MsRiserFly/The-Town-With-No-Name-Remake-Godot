@@ -4,7 +4,7 @@ extends AudioStreamPlayer
 
 func _ready() -> void:
 	
-	get_tree().create_timer(5).timeout.connect(fade_out_looped_music)
+	get_tree().create_timer(10).timeout.connect(fade_out_looped_music)
 
 func fade_out_looped_music():
 	var tween = create_tween().set_parallel(true).set_trans(Tween.TRANS_CIRC)

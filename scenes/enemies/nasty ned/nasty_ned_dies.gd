@@ -5,13 +5,17 @@ func _ready() -> void:
 	GlobalVariables.Current_kill_progression = 1
 
 func _exit_tree() -> void:
-	var save_setting : SavedGame
+	var saved_game : SavedGame
 	if ResourceLoader.exists(GlobalVariables.saved_game_path):
-		save_setting = ResourceLoader.load(GlobalVariables.saved_game_path)
+		if saved_game is SavedGame:
+			saved_game = ResourceLoader.load(GlobalVariables.saved_game_path)
+		else:
+			saved_game = SavedGame.new()
+			ResourceSaver.save(saved_game,GlobalVariables.saved_game_path)
 	else:
-		save_setting = SavedGame.new()
-		
+		saved_game = SavedGame.new()
+		ResourceSaver.save(saved_game,GlobalVariables.saved_game_path)
 	print("current kill progression saved as ",GlobalVariables.Current_kill_progression)
-	save_setting.current_kill_progression = GlobalVariables.Current_kill_progression
-	ResourceSaver.save(save_setting,GlobalVariables.saved_game_path)
+	saved_game.current_kill_progression = GlobalVariables.Current_kill_progression
+	ResourceSaver.save(saved_game,GlobalVariables.saved_game_path)
 	pass

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_gvubi"]
 [ext_resource type="SpriteFrames" uid="uid://t6a1pyu2oefq" path="res://resource/spriteframes/head into town after choice 1/not shane quickdraw.tres" id="2_6aior"]
-[ext_resource type="AudioStream" uid="uid://b5qpce5yicqby" path="res://assets/audio/OUT/SFXQUICKDRAW.wav" id="3_jxeby"]
+[ext_resource type="AudioStream" uid="uid://bfqhbbu4vxcpw" path="res://assets/audio/OUT/SFXQUICKDRAW.ogg" id="3_jxeby"]
 
 [node name="NotshaneShoots" type="AnimatedSprite2D" unique_id=1144949522]
 script = ExtResource("1_gvubi")

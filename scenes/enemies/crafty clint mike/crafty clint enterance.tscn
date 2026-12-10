@@ -256,6 +256,7 @@ animations = [{
 
 [node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1834392364]
 script = ExtResource("1_47vji")
+next_scene_path = "res://scenes/enemies/crafty clint mike/crafty clint fight.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_4b3gk"), SubResource("SpriteFrames_qetgx"), ExtResource("29_h2sdn"), ExtResource("30_awulp"), SubResource("SpriteFrames_47vji")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 

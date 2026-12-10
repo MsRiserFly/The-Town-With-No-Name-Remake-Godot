@@ -256,6 +256,7 @@ animations = [{
 
 [node name="ZippyZekeEnterance" type="AnimatedSprite2D" unique_id=68626696]
 script = ExtResource("1_k5ut6")
+next_scene_path = "res://scenes/enemies/zippy zeke/zippy zeke duel.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_kwtgb"), SubResource("SpriteFrames_yn2ik"), ExtResource("28_gq8o8"), ExtResource("29_gq8o8"), SubResource("SpriteFrames_wgcw0")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 

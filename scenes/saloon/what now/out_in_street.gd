@@ -6,10 +6,10 @@ func _ready() -> void:
 			next_choiced_scene = 'res://scenes/enemies/nasty ned/first nasty ned.tscn'
 			pass
 		GlobalVariables.Kill_progression.Nasty_Ned:
-			#next_choiced_scene = zippy zeke
+			next_choiced_scene = 'res://scenes/enemies/zippy zeke/zippy zeke enterance.tscn'
 			pass
 		GlobalVariables.Kill_progression.Zippie_Zeke:
-#			nex scene crafty clint
+			next_choiced_scene = 'res://scenes/enemies/crafty clint mike/crafty clint enterance.tscn'
 			pass
 		GlobalVariables.Kill_progression.Crafty_Clint:
 			next_choiced_scene = 'res://scenes/wherenow whatnow.tscn'

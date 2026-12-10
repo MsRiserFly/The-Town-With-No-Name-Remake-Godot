@@ -68,7 +68,7 @@
 [ext_resource type="Texture2D" uid="uid://bjwjq7bdx04vc" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_66.png" id="66_pmn0v"]
 [ext_resource type="Texture2D" uid="uid://ip8gtyr67rgn" path="res://assets/animated cutscene/evil/zippy zeke/zeke duel/ZEKESHOOTSANIM_McJp_67.png" id="67_hgxoy"]
 [ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="68_b41bs"]
-[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="69_ofry0"]
+[ext_resource type="Script" uid="uid://celjeqcivo41t" path="res://scenes/enemies/zippy zeke/zippy zeke fight.gd" id="69_2rmvn"]
 [ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="70_2rmvn"]
 [ext_resource type="AudioStream" uid="uid://bcdl2at1kwn1" path="res://assets/audio/OUT/GUN2.ogg" id="71_2rmvn"]
 
@@ -349,7 +349,7 @@ metadata/_custom_type_script = "uid://c5nni5thhfeew"
 metadata/_edit_lock_ = true
 
 [node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=368917086]
-script = ExtResource("69_ofry0")
+script = ExtResource("69_2rmvn")
 next_choiced_scene = "uid://op8t8qjik622"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 metadata/_edit_lock_ = true

@@ -28,7 +28,7 @@
 [ext_resource type="Texture2D" uid="uid://ceekoy2wx1bpg" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_23.png" id="23_pcn66"]
 [ext_resource type="Texture2D" uid="uid://dayks8pul3qal" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_24.png" id="24_r8f5f"]
 [ext_resource type="Texture2D" uid="uid://yalr6dw07xwp" path="res://assets/animated cutscene/evil/crafty clint mike/mike duel/MIKESHOOTSANIM_McJp_25.png" id="25_7cqwo"]
-[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="29_ug04t"]
+[ext_resource type="Script" uid="uid://blghmx0m3k7f2" path="res://scenes/enemies/crafty clint mike/crafty clint fight.gd" id="29_ug04t"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_s7ih8"]
 animations = [{
@@ -115,7 +115,7 @@ animations = [{
 
 [sub_resource type="Animation" id="Animation_6kw4d"]
 resource_name = "new_animation"
-length = 2.6666750794731082
+length = 2.666675079473108
 step = 0.083333336
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -140,7 +140,6 @@ size = Vector2(34, 85)
 
 [node name="CraftyClintFight" type="AnimatedSprite2D" unique_id=2024213726]
 sprite_frames = SubResource("SpriteFrames_s7ih8")
-frame = 7
 script = ExtResource("1_nxt2u")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
 

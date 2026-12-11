@@ -1,0 +1,130 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cvjhgei0mw5uo"]
+
+[ext_resource type="Texture2D" uid="uid://d1qrbvbnx0orx" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_01.png" id="1_vmogn"]
+[ext_resource type="Texture2D" uid="uid://l6ht1vco13aw" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_02.png" id="2_fjiyn"]
+[ext_resource type="Texture2D" uid="uid://co8jgcdohuor" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_03.png" id="3_t7037"]
+[ext_resource type="Texture2D" uid="uid://0ggqtpswmlcl" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_04.png" id="4_ek6iu"]
+[ext_resource type="Texture2D" uid="uid://c50rgdsld4how" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_05.png" id="5_2gim4"]
+[ext_resource type="Texture2D" uid="uid://brfdwglej6fmr" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_06.png" id="6_r05pg"]
+[ext_resource type="Texture2D" uid="uid://dh34rl5oqo7rr" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_07.png" id="7_oxfhh"]
+[ext_resource type="Texture2D" uid="uid://bqtulv04cvewj" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_08.png" id="8_4pmj5"]
+[ext_resource type="Texture2D" uid="uid://jhpuowhki4uh" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_09.png" id="9_02wj4"]
+[ext_resource type="Texture2D" uid="uid://d1ly8ifcrly08" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_10.png" id="10_f8gkj"]
+[ext_resource type="Texture2D" uid="uid://brgp4l5bjnvhl" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_11.png" id="11_hbqjl"]
+[ext_resource type="Texture2D" uid="uid://c6pcl8ex20oju" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_12.png" id="12_nqy76"]
+[ext_resource type="Texture2D" uid="uid://cih6i3gifwydw" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_13.png" id="13_66ori"]
+[ext_resource type="Texture2D" uid="uid://ce2br44vp4d8o" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_14.png" id="14_873fo"]
+[ext_resource type="Texture2D" uid="uid://b2k3xriubsiu3" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_15.png" id="15_akai3"]
+[ext_resource type="Texture2D" uid="uid://c0odi3dnte525" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_16.png" id="16_548tt"]
+[ext_resource type="Texture2D" uid="uid://brfkrsr71x2tw" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_17.png" id="17_0blvx"]
+[ext_resource type="Texture2D" uid="uid://b3u4kbm0jv2f0" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_18.png" id="18_dtrxk"]
+[ext_resource type="Texture2D" uid="uid://ctqj1tj7dy7id" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_19.png" id="19_nw87h"]
+[ext_resource type="Texture2D" uid="uid://cevxurok0raq1" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_20.png" id="20_54jhc"]
+[ext_resource type="Texture2D" uid="uid://dl2bf7d8lb2xx" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_21.png" id="21_u2mwo"]
+[ext_resource type="Texture2D" uid="uid://77p4cy14di6d" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_22.png" id="22_0w2my"]
+[ext_resource type="Texture2D" uid="uid://rdyfeaclthoe" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_23.png" id="23_x6ukc"]
+[ext_resource type="Texture2D" uid="uid://cglfjcmsvt111" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_24.png" id="24_errhi"]
+[ext_resource type="Texture2D" uid="uid://pbbpjcqbgbb3" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_25.png" id="25_ruqkx"]
+[ext_resource type="Texture2D" uid="uid://bmqi6hqrf8owy" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_26.png" id="26_d5foe"]
+[ext_resource type="Texture2D" uid="uid://c2sj3ho4m2oy2" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_27.png" id="27_w4i56"]
+[ext_resource type="Texture2D" uid="uid://c7wdohdf2vbod" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_28.png" id="28_t1qjg"]
+[ext_resource type="Texture2D" uid="uid://cpn8v5cp7novd" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_29.png" id="29_qjxer"]
+[ext_resource type="Texture2D" uid="uid://5kie6bx5m17p" path="res://assets/animated cutscene/evil/wild card mcvee/MCVARRIVEANIM/MCVARRIVEANIM_30.png" id="30_rov60"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vmogn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_fjiyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_t7037")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ek6iu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2gim4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_r05pg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_oxfhh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4pmj5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_02wj4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_f8gkj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hbqjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_nqy76")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_66ori")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_873fo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_akai3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_548tt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0blvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_dtrxk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_nw87h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_54jhc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_u2mwo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_0w2my")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_x6ukc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_errhi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ruqkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_d5foe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_w4i56")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_t1qjg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_qjxer")
+}, {
+"duration": 44.0,
+"texture": ExtResource("30_rov60")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

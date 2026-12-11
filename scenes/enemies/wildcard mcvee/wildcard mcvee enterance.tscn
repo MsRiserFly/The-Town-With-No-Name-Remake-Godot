@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://p5pkw5fmbdkf"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_mc2qi"]
+[ext_resource type="SpriteFrames" uid="uid://cvjhgei0mw5uo" path="res://resource/spriteframes/enemies/wildcard mcvee/wildcard mcvee arrive.tres" id="2_asds0"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="32_6oh33"]
+[ext_resource type="SpriteFrames" uid="uid://bi66slurpcjkt" path="res://resource/spriteframes/enemies/wildcard mcvee/wildcard mcvee explaining chase the ace.tres" id="32_xffpn"]
+[ext_resource type="AudioStream" uid="uid://cxw42hq8tuya" path="res://assets/audio/voice/SALOON/26B- He'll play card with ya.ogg" id="33_lrefe"]
+[ext_resource type="AudioStream" uid="uid://cinqsx7odd17e" path="res://assets/audio/voice/SALOON/21B- Chase the ace.ogg" id="34_mwtaa"]
+
+[node name="WildcardMcveeEnterance" type="AnimatedSprite2D" unique_id=397426961]
+script = ExtResource("1_mc2qi")
+sprite_array = Array[SpriteFrames]([ExtResource("2_asds0"), ExtResource("32_xffpn")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=1037458701]
+script = ExtResource("32_6oh33")
+audiolist = Array[AudioStream]([ExtResource("33_lrefe"), ExtResource("34_mwtaa")])
+audio_bus_array = Array[int]([2, 2])
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"

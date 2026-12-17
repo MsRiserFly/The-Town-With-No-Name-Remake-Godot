@@ -4,8 +4,4 @@
 
 [resource]
 script = ExtResource("1_u0t0m")
-master_volume = 80.0
-sfx_volume = 80.0
-music_volume = 80.0
-voice_volume = 80.0
 metadata/_custom_type_script = "uid://b8c85ne0s8wsu"

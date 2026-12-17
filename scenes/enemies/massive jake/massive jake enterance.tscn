@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://7ckhsguydkg8"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_bj623"]
+[ext_resource type="Texture2D" uid="uid://rm25ypfy8hvl" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_1.png" id="1_ks1d3"]
+[ext_resource type="Texture2D" uid="uid://cg54n5dm2g0a0" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_2.png" id="2_dsdns"]
+[ext_resource type="Texture2D" uid="uid://d3gjk5mhf7u0u" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_3.png" id="3_8701x"]
+[ext_resource type="Texture2D" uid="uid://c1yu2b7xbemrm" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_4.png" id="4_u4wdt"]
+[ext_resource type="Texture2D" uid="uid://l238kndshj36" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_5.png" id="5_arlt7"]
+[ext_resource type="Texture2D" uid="uid://ykcqquho5fod" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_6.png" id="6_t3rtu"]
+[ext_resource type="SpriteFrames" uid="uid://d4lyag5r2cgr3" path="res://resource/spriteframes/enemies/massive jake/massive jake talk.tres" id="8_xe5uu"]
+[ext_resource type="AudioStream" uid="uid://b0c1vpvfvr4y8" path="res://assets/audio/voice/MASSIVE JAKE/1- Killed Craft Clint.ogg" id="9_dsdns"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ounq2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ks1d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dsdns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8701x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u4wdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_arlt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t3rtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_ks1d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dsdns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8701x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u4wdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_arlt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t3rtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_ks1d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dsdns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8701x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u4wdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_arlt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t3rtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_ks1d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dsdns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8701x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u4wdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_arlt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t3rtu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_ks1d3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_dsdns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8701x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_u4wdt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_arlt7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t3rtu")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="MassiveJakeEnterance" type="AnimatedSprite2D" unique_id=1943635212]
+sprite_frames = SubResource("SpriteFrames_ounq2")
+script = ExtResource("1_bj623")
+sprite_array = Array[SpriteFrames]([ExtResource("8_xe5uu")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1821226041]
+stream = ExtResource("9_dsdns")
+autoplay = true

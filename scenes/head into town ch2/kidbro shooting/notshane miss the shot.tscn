@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_3up5p"]
 [ext_resource type="SpriteFrames" uid="uid://d3nwdp3l84mbn" path="res://resource/spriteframes/head into town after choice 1/notshane misshot.tres" id="2_oyhjf"]
-[ext_resource type="AudioStream" uid="uid://0gxbwi4oitdf" path="res://assets/audio/JUSTIN/MMHHMMFX.wav" id="3_ipm5m"]
+[ext_resource type="AudioStream" uid="uid://dyjvuejx3mbkk" path="res://assets/audio/JUSTIN/MMHHMMFX.ogg" id="3_ipm5m"]
 
 [node name="NotshaneMissTheShot" type="AnimatedSprite2D" unique_id=484358804]
 script = ExtResource("1_3up5p")

@@ -1,0 +1,187 @@
+[gd_scene format=3 uid="uid://c1626uwlq82cy"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_j0lt5"]
+[ext_resource type="SpriteFrames" uid="uid://b8ieam2hxq0tx" path="res://resource/spriteframes/outside/meanwhile/meanwhile.tres" id="2_igy04"]
+[ext_resource type="Texture2D" uid="uid://p0ujyxe2or7c" path="res://assets/animated cutscene/npc/lvc leevanc/LEEVANCPICCY/LEEVANCPICCY_01.png" id="3_igy04"]
+[ext_resource type="Texture2D" uid="uid://b4d8pf4twcrtq" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_1.png" id="4_0nrt1"]
+[ext_resource type="Texture2D" uid="uid://btnkooldae6cf" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_01.png" id="5_8o65u"]
+[ext_resource type="Texture2D" uid="uid://8ntxoiyf2c84" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_2.png" id="5_ahcal"]
+[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="5_lvpmj"]
+[ext_resource type="Texture2D" uid="uid://b077glhoi03gm" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_3.png" id="6_2is1t"]
+[ext_resource type="Texture2D" uid="uid://cchyxiio8wri3" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_02.png" id="6_3aagg"]
+[ext_resource type="AudioStream" uid="uid://dnw6jam704jum" path="res://assets/audio/voice/OTHER/Meanwhile.ogg" id="6_h16f3"]
+[ext_resource type="AudioStream" uid="uid://c1kjj06xbmqub" path="res://assets/audio/OUT/TWANG.ogg" id="7_20jrm"]
+[ext_resource type="Texture2D" uid="uid://cwejgjkbmp1lv" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_03.png" id="7_g4522"]
+[ext_resource type="Texture2D" uid="uid://c8qf3fjkpmwc" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_4.png" id="7_pj67o"]
+[ext_resource type="AudioStream" uid="uid://di16ijs48mnxx" path="res://assets/audio/voice/OTHER/Do you have the right time.ogg" id="8_k5glo"]
+[ext_resource type="Texture2D" uid="uid://v8354ddsuede" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_04.png" id="8_p6lwl"]
+[ext_resource type="Texture2D" uid="uid://dc56635wo5a3v" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_5.png" id="8_umqv2"]
+[ext_resource type="AudioStream" uid="uid://dhe32oxddabls" path="res://assets/audio/JUSTIN/SFXWATCHCHIME.ogg" id="9_2n737"]
+[ext_resource type="Texture2D" uid="uid://d4iksys8chrif" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_05.png" id="9_i6usl"]
+[ext_resource type="Texture2D" uid="uid://crjix1fv65joo" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_6.png" id="9_y7acd"]
+[ext_resource type="Texture2D" uid="uid://d0n0oc2tlt07h" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_06.png" id="10_1l3vy"]
+[ext_resource type="Texture2D" uid="uid://d27y3c2dowiax" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_7.png" id="10_huddd"]
+[ext_resource type="Texture2D" uid="uid://cfxxlx50ddur0" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_07.png" id="11_lbppg"]
+[ext_resource type="Texture2D" uid="uid://kw0yjjik5iiw" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_8.png" id="11_u7whv"]
+[ext_resource type="Texture2D" uid="uid://c2o0wf0045hy0" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_9.png" id="12_a6n1a"]
+[ext_resource type="Texture2D" uid="uid://ddrwp0iv5tyb6" path="res://assets/animated cutscene/npc/lvc leevanc/LVCWATCHANIM/LVCWATCHANIM_08.png" id="12_sykj2"]
+[ext_resource type="Texture2D" uid="uid://bbo6mf3fnjyg5" path="res://assets/animated cutscene/npc/lvc leevanc/LVCSAYSNOANIM/LVCSAYSNOANIM_01.png" id="13_lbppg"]
+[ext_resource type="Texture2D" uid="uid://c8uir3rlxeb54" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_10.png" id="13_olkb4"]
+[ext_resource type="Texture2D" uid="uid://oldngj4hasw" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_11.png" id="14_7ndgm"]
+[ext_resource type="Texture2D" uid="uid://7rdfmfl8uorc" path="res://assets/animated cutscene/npc/lvc leevanc/LVCSAYSNOANIM/LVCSAYSNOANIM_02.png" id="14_sykj2"]
+[ext_resource type="Texture2D" uid="uid://cavct5uknp2vd" path="res://assets/animated cutscene/npc/lvc leevanc/LVCSAYSNOANIM/LVCSAYSNOANIM_03.png" id="15_0tuv7"]
+[ext_resource type="Texture2D" uid="uid://bd2scl480o2e3" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_12.png" id="15_x6x41"]
+[ext_resource type="Texture2D" uid="uid://b4734pauclp5" path="res://assets/animated cutscene/npc/lvc leevanc/LVCSAYSNOANIM/LVCSAYSNOANIM_04.png" id="16_dqmbj"]
+[ext_resource type="Texture2D" uid="uid://davb23vgofk2x" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_13.png" id="16_mena2"]
+[ext_resource type="Texture2D" uid="uid://bx34wtm5dsg7w" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_14.png" id="17_4xxh5"]
+[ext_resource type="Texture2D" uid="uid://dwnuperieksj5" path="res://assets/animated cutscene/npc/lvc leevanc/LVCSAYSNOANIM/LVCSAYSNOANIM_05.png" id="17_5jfnf"]
+[ext_resource type="Texture2D" uid="uid://h0oda7cnthcn" path="res://assets/animated cutscene/npc/lvc leevanc/LVCSAYSNOANIM/LVCSAYSNOANIM_06.png" id="18_3ufya"]
+[ext_resource type="Texture2D" uid="uid://b6rpirftjdy83" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_15.png" id="18_5242g"]
+[ext_resource type="Texture2D" uid="uid://cr55abuprumtr" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_16.png" id="19_mv3kt"]
+[ext_resource type="Texture2D" uid="uid://c6b07jk61ynbg" path="res://assets/animated cutscene/walk to town packed folder/clint look up he is done it/CLINTLOOKUPANIM_McJp_17.png" id="20_y0rb0"]
+[ext_resource type="AudioStream" uid="uid://dst2lfmha1hdp" path="res://assets/audio/voice/OTHER/lvc says no.ogg" id="24_sykj2"]
+[ext_resource type="Script" uid="uid://uxr6vyjluvej" path="res://script/custom_classes/progression node/progression node.gd" id="41_ahcal"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dsdns"]
+animations = [{
+"frames": [{
+"duration": 2.0,
+"texture": ExtResource("3_igy04")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bopn2"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_0nrt1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_ahcal")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_2is1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_pj67o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_umqv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_y7acd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_huddd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_u7whv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_a6n1a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_olkb4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_7ndgm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_x6x41")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_mena2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_4xxh5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_5242g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_mv3kt")
+}, {
+"duration": 28.0,
+"texture": ExtResource("20_y0rb0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 6.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_dksiv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_8o65u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3aagg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_g4522")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_p6lwl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_i6usl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1l3vy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_lbppg")
+}, {
+"duration": 208.0,
+"texture": ExtResource("12_sykj2")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0tuv7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("13_lbppg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_sykj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0tuv7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_dqmbj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5jfnf")
+}, {
+"duration": 24.0,
+"texture": ExtResource("18_3ufya")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=2058213091]
+script = ExtResource("1_j0lt5")
+next_scene_path = "res://scenes/wherenow whatnow.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_igy04"), SubResource("SpriteFrames_dsdns"), SubResource("SpriteFrames_bopn2"), SubResource("SpriteFrames_dksiv"), SubResource("SpriteFrames_0tuv7")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=949321113]
+script = ExtResource("5_lvpmj")
+audiolist = Array[AudioStream]([ExtResource("6_h16f3"), ExtResource("7_20jrm"), ExtResource("8_k5glo"), ExtResource("9_2n737"), ExtResource("24_sykj2")])
+audio_bus_array = Array[int]([0, 0, 2, 1, 2])
+metadata/_custom_type_script = "uid://x7hm4rguj4vk"
+
+[node name="put progression" type="Node" parent="." unique_id=248646832]
+script = ExtResource("41_ahcal")
+Progression = 1

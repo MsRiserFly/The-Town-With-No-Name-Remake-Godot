@@ -71,7 +71,7 @@
 [ext_resource type="Texture2D" uid="uid://pahpngru2edd" path="res://assets/animated cutscene/misc/online interactive/ONLINE_68.png" id="69_seuql"]
 [ext_resource type="Texture2D" uid="uid://fobquwby1lsw" path="res://assets/animated cutscene/misc/online interactive/ONLINE_69.png" id="70_yb305"]
 [ext_resource type="Texture2D" uid="uid://be1scmujdapy1" path="res://assets/animated cutscene/misc/online interactive/ONLINE_70.png" id="71_38qti"]
-[ext_resource type="AudioStream" uid="uid://dsrkdeem0vcv2" path="res://assets/audio/SFXONLINETHEME.wav" id="73_7d0od"]
+[ext_resource type="AudioStream" uid="uid://bqr03dyvt6opy" path="res://assets/audio/SFXONLINETHEME.ogg" id="73_7d0od"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{

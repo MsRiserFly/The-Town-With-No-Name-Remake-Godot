@@ -1,0 +1,146 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bu2apk3n4jo2r"]
+
+[ext_resource type="Texture2D" uid="uid://dfcvqepg0muj3" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_1.png" id="1_uprno"]
+[ext_resource type="Texture2D" uid="uid://fa50ho6wywes" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_10.png" id="2_8ng5f"]
+[ext_resource type="Texture2D" uid="uid://b3ksispx0j6e0" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_11.png" id="3_3dmov"]
+[ext_resource type="Texture2D" uid="uid://bpekifg3rom4d" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_12.png" id="4_dec6w"]
+[ext_resource type="Texture2D" uid="uid://b5aqcj14sm6us" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_13.png" id="5_o1w3s"]
+[ext_resource type="Texture2D" uid="uid://b3u8mism63pgc" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_14.png" id="6_xurme"]
+[ext_resource type="Texture2D" uid="uid://ciel0ucq43vmt" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_15.png" id="7_tp7wf"]
+[ext_resource type="Texture2D" uid="uid://bg6tt517nphpn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_16.png" id="8_owp66"]
+[ext_resource type="Texture2D" uid="uid://bj7ycyl23ydgf" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_17.png" id="9_yuhh3"]
+[ext_resource type="Texture2D" uid="uid://sj6xmhlijqby" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_18.png" id="10_1xdbl"]
+[ext_resource type="Texture2D" uid="uid://b5fal1o2b4wt3" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_19.png" id="11_o188s"]
+[ext_resource type="Texture2D" uid="uid://cpkgwhn4gtk6t" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_2.png" id="12_gov7s"]
+[ext_resource type="Texture2D" uid="uid://d25waikeompg5" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_20.png" id="13_65f4y"]
+[ext_resource type="Texture2D" uid="uid://b0wpnbxjwilwb" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_21.png" id="14_av5bk"]
+[ext_resource type="Texture2D" uid="uid://dcfkx45wgwpq" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_22.png" id="15_3qhup"]
+[ext_resource type="Texture2D" uid="uid://16i84pw47lxc" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_23.png" id="16_y6kqb"]
+[ext_resource type="Texture2D" uid="uid://lqmtsafsul1x" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_24.png" id="17_bj8lh"]
+[ext_resource type="Texture2D" uid="uid://8whniy13yij4" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_25.png" id="18_hhm71"]
+[ext_resource type="Texture2D" uid="uid://b25stfghh3p3d" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_26.png" id="19_jmvon"]
+[ext_resource type="Texture2D" uid="uid://urvj7u63vl0h" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_27.png" id="20_fdpdf"]
+[ext_resource type="Texture2D" uid="uid://ckgpcswjx5qec" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_28.png" id="21_w8plb"]
+[ext_resource type="Texture2D" uid="uid://b6gyf2kpf8dhf" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_29.png" id="22_qfcep"]
+[ext_resource type="Texture2D" uid="uid://b0va0jcxr2tvu" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_3.png" id="23_2271e"]
+[ext_resource type="Texture2D" uid="uid://c5hmlmcrg5a" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_30.png" id="24_r21cv"]
+[ext_resource type="Texture2D" uid="uid://cqa3rciwqbcl" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_31.png" id="25_mmnev"]
+[ext_resource type="Texture2D" uid="uid://cjb0vclhnuea3" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_32.png" id="26_fkgwi"]
+[ext_resource type="Texture2D" uid="uid://d1hew6oqi3k0" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_33.png" id="27_efjp4"]
+[ext_resource type="Texture2D" uid="uid://cly1vhk8tfdck" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_34.png" id="28_hw8g4"]
+[ext_resource type="Texture2D" uid="uid://bl7346mmko2xf" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_4.png" id="29_uh73t"]
+[ext_resource type="Texture2D" uid="uid://b3dtokkx52iqe" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_5.png" id="30_iy6lb"]
+[ext_resource type="Texture2D" uid="uid://bo8hc4tndnwsm" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_6.png" id="31_1xmni"]
+[ext_resource type="Texture2D" uid="uid://ddbbii6av2nkl" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_7.png" id="32_5hla6"]
+[ext_resource type="Texture2D" uid="uid://cwmpypywagu3f" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_8.png" id="33_7pg4o"]
+[ext_resource type="Texture2D" uid="uid://qv43o7cmnrcf" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a king/DEALKHANIM_McJp_9.png" id="34_yybhk"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_uprno")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gov7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_2271e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_uh73t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_iy6lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_1xmni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_5hla6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_7pg4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_yybhk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_8ng5f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_3dmov")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_dec6w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o1w3s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_xurme")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_tp7wf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_owp66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yuhh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_1xdbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_o188s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_65f4y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_av5bk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_3qhup")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_y6kqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_bj8lh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_hhm71")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_jmvon")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fdpdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_w8plb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_qfcep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_r21cv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_mmnev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_fkgwi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_efjp4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_hw8g4")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

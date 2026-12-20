@@ -1,0 +1,146 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://db23mc73vs40w"]
+
+[ext_resource type="Texture2D" uid="uid://b5ky2npj4jeyw" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_1.png" id="1_kn6nw"]
+[ext_resource type="Texture2D" uid="uid://ktdnmq18yrw1" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_10.png" id="2_4n4tc"]
+[ext_resource type="Texture2D" uid="uid://b1l54djlfa7i0" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_11.png" id="3_f8g4n"]
+[ext_resource type="Texture2D" uid="uid://dduhd8ks8t6g6" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_12.png" id="4_yvepa"]
+[ext_resource type="Texture2D" uid="uid://c5rcqor4qx3kr" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_13.png" id="5_85mro"]
+[ext_resource type="Texture2D" uid="uid://cv4uawrrlb725" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_14.png" id="6_6m0dk"]
+[ext_resource type="Texture2D" uid="uid://ddqb345o04sqv" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_15.png" id="7_22xmk"]
+[ext_resource type="Texture2D" uid="uid://bgfj0t52odrt2" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_16.png" id="8_aq64y"]
+[ext_resource type="Texture2D" uid="uid://buoc8hb4dn878" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_17.png" id="9_ktjws"]
+[ext_resource type="Texture2D" uid="uid://tmo7roovi4dg" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_18.png" id="10_y10dd"]
+[ext_resource type="Texture2D" uid="uid://bjr1jy4kyari" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_19.png" id="11_73gq8"]
+[ext_resource type="Texture2D" uid="uid://dhn733urcd278" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_2.png" id="12_7bxej"]
+[ext_resource type="Texture2D" uid="uid://dpjc4ra84ir5k" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_20.png" id="13_3oe0l"]
+[ext_resource type="Texture2D" uid="uid://x4th8hlm3xa0" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_21.png" id="14_embx4"]
+[ext_resource type="Texture2D" uid="uid://dicl67rqk6nqf" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_22.png" id="15_pc6oo"]
+[ext_resource type="Texture2D" uid="uid://dntdub80fmba8" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_23.png" id="16_uis48"]
+[ext_resource type="Texture2D" uid="uid://b2macrlkadpd4" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_24.png" id="17_gelc7"]
+[ext_resource type="Texture2D" uid="uid://vj68derdkeeu" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_25.png" id="18_iuo5n"]
+[ext_resource type="Texture2D" uid="uid://dab20n2b46405" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_26.png" id="19_62gq4"]
+[ext_resource type="Texture2D" uid="uid://cbiiptgppxhhc" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_27.png" id="20_f034c"]
+[ext_resource type="Texture2D" uid="uid://bwo88ofqpxhgn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_28.png" id="21_fuwl4"]
+[ext_resource type="Texture2D" uid="uid://ba3hb2aqg2ywa" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_29.png" id="22_1p1dx"]
+[ext_resource type="Texture2D" uid="uid://d2pj0aojejtf8" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_3.png" id="23_4c44r"]
+[ext_resource type="Texture2D" uid="uid://d07t175ixtxep" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_30.png" id="24_imiia"]
+[ext_resource type="Texture2D" uid="uid://dgvviy5jbgq6a" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_31.png" id="25_sl6mi"]
+[ext_resource type="Texture2D" uid="uid://dwl8ebktq0nr2" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_32.png" id="26_18kct"]
+[ext_resource type="Texture2D" uid="uid://by3vigb6y1b2j" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_33.png" id="27_rqwmg"]
+[ext_resource type="Texture2D" uid="uid://dmxfooxfpjqlq" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_34.png" id="28_urbk1"]
+[ext_resource type="Texture2D" uid="uid://cfr7phlf1l2uh" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_4.png" id="29_3qjg7"]
+[ext_resource type="Texture2D" uid="uid://4ixhwemwlkal" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_5.png" id="30_oqgyl"]
+[ext_resource type="Texture2D" uid="uid://dh0dh42g7fx6k" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_6.png" id="31_glle7"]
+[ext_resource type="Texture2D" uid="uid://cryuufi7klx38" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_7.png" id="32_in4s5"]
+[ext_resource type="Texture2D" uid="uid://5y30b0w64orn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_8.png" id="33_skjsb"]
+[ext_resource type="Texture2D" uid="uid://b312or22p142f" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/player is dealt a 8/DEAL8SANIM_McJp_9.png" id="34_cfjbq"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kn6nw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_7bxej")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_4c44r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_3qjg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_oqgyl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_glle7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_in4s5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_skjsb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_cfjbq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_4n4tc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_f8g4n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_yvepa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_85mro")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_6m0dk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_22xmk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_aq64y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ktjws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_y10dd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_73gq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_3oe0l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_embx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_pc6oo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_uis48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_gelc7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_iuo5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_62gq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_f034c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_fuwl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_1p1dx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_imiia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_sl6mi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_18kct")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_rqwmg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_urbk1")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

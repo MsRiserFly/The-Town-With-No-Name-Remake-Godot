@@ -1,15 +1,19 @@
 extends Resource
+## a custom resource to save game progression
 class_name SavedGame
 
 const SAVE_PATH := "user://saved_game.tres"
 
+## 0 = smelly, 1 = clean, about notshane hygine
 @export var NotShane_hygine : int
-#0 = smelly, 1 = clean
 
+##if you already shot the imortal issac at the upstairs of saloon then == true
 @export var immortal_issac_damaged : bool
 
+## detemines the progression in which whom you killed
 @export var current_kill_progression : int
 
+## determines where was the last scene progression saved
 @export var last_checkpoint : String
 
 #instance method to write to user://
@@ -32,3 +36,4 @@ static func load_or_create() -> SavedGame:
 
 
 #i handwrittened the gemini ai code
+# it sounds relativly easy but if else return are a bit tricky for me

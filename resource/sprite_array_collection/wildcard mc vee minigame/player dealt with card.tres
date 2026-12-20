@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SpriteArray_Resource" format=3 uid="uid://cue78pdvkw6qn"]
+
+[ext_resource type="Script" uid="uid://ckj1xke2rav7p" path="res://script/custom resource/sprite_array custom resource.gd" id="1_6fd52"]
+[ext_resource type="SpriteFrames" uid="uid://dihd1kut7uegy" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a 10.tres" id="2_flua5"]
+[ext_resource type="SpriteFrames" uid="uid://ciklkf6hqvv4m" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a 2.tres" id="3_dtk3d"]
+[ext_resource type="SpriteFrames" uid="uid://bm8lpvckp3etx" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a 3.tres" id="4_78ty5"]
+[ext_resource type="SpriteFrames" uid="uid://bim33l5e5o25l" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a 5.tres" id="5_lnu2h"]
+[ext_resource type="SpriteFrames" uid="uid://db23mc73vs40w" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a 8.tres" id="6_x6nma"]
+[ext_resource type="SpriteFrames" uid="uid://kbvditmj0gcd" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a jack.tres" id="7_6mlcj"]
+[ext_resource type="SpriteFrames" uid="uid://bu2apk3n4jo2r" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a king.tres" id="8_h24rl"]
+[ext_resource type="SpriteFrames" uid="uid://chk2ajbnfkwri" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/player is dealt a queen.tres" id="9_1lntn"]
+
+[resource]
+script = ExtResource("1_6fd52")
+sprite_array = Array[SpriteFrames]([ExtResource("3_dtk3d"), ExtResource("4_78ty5"), ExtResource("5_lnu2h"), ExtResource("6_x6nma"), ExtResource("2_flua5"), ExtResource("7_6mlcj"), ExtResource("8_h24rl"), ExtResource("9_1lntn")])

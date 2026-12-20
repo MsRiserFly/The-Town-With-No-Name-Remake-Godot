@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://wqqub2bqic4f"]
+
+[ext_resource type="Script" uid="uid://3hkv6talap3p" path="res://script/custom_classes/animated cutscene sprite 2d randomly sprite array/animated_cutscene_sprite_2d_randomly_sprite_of_array.gd" id="1_0l5nx"]
+[ext_resource type="Resource" uid="uid://cue78pdvkw6qn" path="res://resource/sprite_array_collection/wildcard mc vee minigame/player dealt with card.tres" id="2_4mtd7"]
+
+[node name="wildcard mcvee player dealt card" type="AnimatedSprite2D" unique_id=455035723]
+position = Vector2(576, 324)
+scale = Vector2(3.6, 3.2400002)
+script = ExtResource("1_0l5nx")
+sprite_array_collection = ExtResource("2_4mtd7")
+metadata/_custom_type_script = "uid://3hkv6talap3p"

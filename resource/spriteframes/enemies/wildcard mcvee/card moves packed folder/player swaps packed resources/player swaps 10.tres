@@ -1,0 +1,274 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cw01ktl1sqmom"]
+
+[ext_resource type="Texture2D" uid="uid://b7352cn7sardn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_1.png" id="1_6hlvx"]
+[ext_resource type="Texture2D" uid="uid://cn1nua68wdnry" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_2.png" id="2_uwn7u"]
+[ext_resource type="Texture2D" uid="uid://b7x0n2fvfd7vu" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_3.png" id="3_egjqi"]
+[ext_resource type="Texture2D" uid="uid://gcgypdsyq86y" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_4.png" id="4_scomk"]
+[ext_resource type="Texture2D" uid="uid://tu5tovjsshsa" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_5.png" id="5_8lkng"]
+[ext_resource type="Texture2D" uid="uid://n7mbs8qlcmr7" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_6.png" id="6_81vlb"]
+[ext_resource type="Texture2D" uid="uid://d28l8wlm6bdn6" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_7.png" id="7_cm5dv"]
+[ext_resource type="Texture2D" uid="uid://d1d5efnjoohqs" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_8.png" id="8_qx1ub"]
+[ext_resource type="Texture2D" uid="uid://d0nfv2orf2e42" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_9.png" id="9_u5px2"]
+[ext_resource type="Texture2D" uid="uid://bwtcsf7s0ajj" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_10.png" id="10_wsgqc"]
+[ext_resource type="Texture2D" uid="uid://3dl2jpd6n8ws" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_11.png" id="11_cwd7y"]
+[ext_resource type="Texture2D" uid="uid://cppvfcqr3uu4i" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_12.png" id="12_t0p6v"]
+[ext_resource type="Texture2D" uid="uid://bi173yxqp0w2o" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_13.png" id="13_a6v63"]
+[ext_resource type="Texture2D" uid="uid://cyr7n5s6bg0sy" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_14.png" id="14_qgjdp"]
+[ext_resource type="Texture2D" uid="uid://b4ayoa8r0314p" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_15.png" id="15_35j4x"]
+[ext_resource type="Texture2D" uid="uid://ctj1ssl4fujx5" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_16.png" id="16_jq7sa"]
+[ext_resource type="Texture2D" uid="uid://depyasq7210w7" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_17.png" id="17_o370y"]
+[ext_resource type="Texture2D" uid="uid://cqm4xb3y62ltr" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_18.png" id="18_m57sb"]
+[ext_resource type="Texture2D" uid="uid://6vr6tftq6cs6" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_19.png" id="19_fvqwa"]
+[ext_resource type="Texture2D" uid="uid://babf5gu4pcc3j" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_20.png" id="20_j41p7"]
+[ext_resource type="Texture2D" uid="uid://o0eemt2vfs3t" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_21.png" id="21_k5koe"]
+[ext_resource type="Texture2D" uid="uid://bnb2qmlx4o4ay" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_22.png" id="22_ow4xj"]
+[ext_resource type="Texture2D" uid="uid://bw7t34uqeqixw" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_23.png" id="23_yq11v"]
+[ext_resource type="Texture2D" uid="uid://bj4wkbsecl84o" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_24.png" id="24_xqqkw"]
+[ext_resource type="Texture2D" uid="uid://ch6igiddgtd8o" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_25.png" id="25_gseos"]
+[ext_resource type="Texture2D" uid="uid://buvvxf2cd84ki" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_26.png" id="26_x378m"]
+[ext_resource type="Texture2D" uid="uid://do8pcxyxrcvay" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_27.png" id="27_np05p"]
+[ext_resource type="Texture2D" uid="uid://d4fgq17jejvgd" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_28.png" id="28_7vepy"]
+[ext_resource type="Texture2D" uid="uid://bvlc7tgev2us5" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_29.png" id="29_273qf"]
+[ext_resource type="Texture2D" uid="uid://cajdaobwbcocv" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_30.png" id="30_jf3p4"]
+[ext_resource type="Texture2D" uid="uid://by17d01iho34s" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_31.png" id="31_nm4c0"]
+[ext_resource type="Texture2D" uid="uid://egkuq6po37da" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_32.png" id="32_n70l7"]
+[ext_resource type="Texture2D" uid="uid://dix4lp1igwdy3" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_33.png" id="33_h8ieu"]
+[ext_resource type="Texture2D" uid="uid://3qhs63026yj0" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_34.png" id="34_l6uqt"]
+[ext_resource type="Texture2D" uid="uid://cgigttipmv3vv" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_35.png" id="35_dkujh"]
+[ext_resource type="Texture2D" uid="uid://tuir1c512rdn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_36.png" id="36_pih7k"]
+[ext_resource type="Texture2D" uid="uid://dnmmj4nooamcu" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_37.png" id="37_qkybo"]
+[ext_resource type="Texture2D" uid="uid://cd4slvtqyth2l" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_38.png" id="38_8ycfg"]
+[ext_resource type="Texture2D" uid="uid://chisp8metkx0v" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_39.png" id="39_7cs5n"]
+[ext_resource type="Texture2D" uid="uid://bgqswh5ymthsh" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_40.png" id="40_ir4lj"]
+[ext_resource type="Texture2D" uid="uid://d4gh3fmbfcbcr" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_41.png" id="41_03r0o"]
+[ext_resource type="Texture2D" uid="uid://chtl424tis5vu" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_42.png" id="42_x45ak"]
+[ext_resource type="Texture2D" uid="uid://d2gikfqtmcgor" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_43.png" id="43_re17c"]
+[ext_resource type="Texture2D" uid="uid://14u4jr20u7jv" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_44.png" id="44_2he3k"]
+[ext_resource type="Texture2D" uid="uid://be5goqqb1mk54" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_45.png" id="45_0oi50"]
+[ext_resource type="Texture2D" uid="uid://drl2pymrrof0s" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_46.png" id="46_tty4o"]
+[ext_resource type="Texture2D" uid="uid://vmjpq2lo02tw" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_47.png" id="47_irkkt"]
+[ext_resource type="Texture2D" uid="uid://bjnuwdq7pl5bb" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_48.png" id="48_wjl8o"]
+[ext_resource type="Texture2D" uid="uid://ctdlb82r66c83" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_49.png" id="49_xngpk"]
+[ext_resource type="Texture2D" uid="uid://c2kjdspttxnau" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_50.png" id="50_xoe2y"]
+[ext_resource type="Texture2D" uid="uid://lu5obxtyuvyd" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_51.png" id="51_4chko"]
+[ext_resource type="Texture2D" uid="uid://tt4l4j88ivpy" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_52.png" id="52_4rq1a"]
+[ext_resource type="Texture2D" uid="uid://b3uc8ysslfx0" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_53.png" id="53_43pkk"]
+[ext_resource type="Texture2D" uid="uid://drfxmd5umo6ov" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_54.png" id="54_ygi3a"]
+[ext_resource type="Texture2D" uid="uid://dqvw0fpaoahfj" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_55.png" id="55_sdqj0"]
+[ext_resource type="Texture2D" uid="uid://b2cq0xhdgqloh" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_56.png" id="56_o2hh3"]
+[ext_resource type="Texture2D" uid="uid://b5uvicqgf0i85" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_57.png" id="57_dkxgj"]
+[ext_resource type="Texture2D" uid="uid://dllh1ux8xlgbr" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_58.png" id="58_j2l4c"]
+[ext_resource type="Texture2D" uid="uid://dy6gjeicd7alv" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_59.png" id="59_h7rkl"]
+[ext_resource type="Texture2D" uid="uid://b0u35iuoag3wg" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_60.png" id="60_o8bqf"]
+[ext_resource type="Texture2D" uid="uid://dga1dddhqjk1q" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_61.png" id="61_h2kna"]
+[ext_resource type="Texture2D" uid="uid://c7l0tewhsp17m" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_62.png" id="62_ppxxp"]
+[ext_resource type="Texture2D" uid="uid://dopos87k8iapc" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_63.png" id="63_ya7lo"]
+[ext_resource type="Texture2D" uid="uid://bu1knp5ro7ks2" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_64.png" id="64_jf1jt"]
+[ext_resource type="Texture2D" uid="uid://cbs8ui07nvg3c" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_65.png" id="65_grcx7"]
+[ext_resource type="Texture2D" uid="uid://c77p0sbx6rejw" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player swaps packed folder/player swaps 10/SWAPTCANIM_McJp_66.png" id="66_mv4kf"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6hlvx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_uwn7u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_egjqi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_scomk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_8lkng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_81vlb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_cm5dv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_qx1ub")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_u5px2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_wsgqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_cwd7y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_t0p6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_a6v63")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qgjdp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_35j4x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_jq7sa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_o370y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_m57sb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_fvqwa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_j41p7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_k5koe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ow4xj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_yq11v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_xqqkw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_gseos")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_x378m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_np05p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_7vepy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_273qf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_jf3p4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_nm4c0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_n70l7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_h8ieu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_l6uqt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_dkujh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_pih7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_qkybo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_8ycfg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_7cs5n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_ir4lj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_03r0o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_x45ak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_re17c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_2he3k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_0oi50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_tty4o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_irkkt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_wjl8o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_xngpk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_xoe2y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_4chko")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_4rq1a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_43pkk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_ygi3a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_sdqj0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_o2hh3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_dkxgj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_j2l4c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_h7rkl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_o8bqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_h2kna")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_ppxxp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_ya7lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_jf1jt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_grcx7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_mv4kf")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

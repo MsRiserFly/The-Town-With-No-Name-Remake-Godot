@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://b45gb16xquwfg"]
+
+[ext_resource type="Texture2D" uid="uid://cbo8nqge4td1g" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 1/CARDSMOVE1_McJp_1.png" id="1_uwpv7"]
+[ext_resource type="Script" uid="uid://d0i0r06wv2oe5" path="res://scenes/saloon/play cards bartender/random left middle right.gd" id="2_58c4m"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_fwqcw"]
+
+[node name="CardSelectionRandomizer" type="TextureRect" unique_id=1651445218]
+texture = ExtResource("1_uwpv7")
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=1691389675]
+script = ExtResource("2_58c4m")
+card_picked_up_array = Array[String](["", "", ""])
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="InteractiveChoiceArea2D2" type="Area2D" parent="." unique_id=1633657913]
+script = ExtResource("3_fwqcw")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="InteractiveChoiceArea2D3" type="Area2D" parent="." unique_id=644879595]
+script = ExtResource("3_fwqcw")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"

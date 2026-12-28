@@ -96,6 +96,7 @@ shape = SubResource("RectangleShape2D_k6lav")
 [node name="Blacksmith" type="Area2D" parent="." unique_id=690845586]
 position = Vector2(56.944466, 7.098769)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://b3g86oyn7qso5"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Blacksmith" unique_id=1951175914]

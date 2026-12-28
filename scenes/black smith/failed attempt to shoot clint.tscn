@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c2jerv7k5o7ly"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_1n7pl"]
+[ext_resource type="SpriteFrames" uid="uid://btvccedrlllq5" path="res://resource/spriteframes/black smith/clint shoots not shane head off.tres" id="2_q1kb5"]
+[ext_resource type="SpriteFrames" uid="uid://xa07k5h4o2jp" path="res://resource/spriteframes/black smith/clint after shooting clint has some limits.tres" id="3_3hcl2"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="4_1n7pl"]
+[ext_resource type="AudioStream" uid="uid://bcdl2at1kwn1" path="res://assets/audio/OUT/GUN2.ogg" id="5_3dk8g"]
+[ext_resource type="AudioStream" uid="uid://25lgd8ilrwsf" path="res://assets/audio/voice/BLACKSMITH/8C- Limitations.ogg" id="6_60ecg"]
+
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=2063310642]
+script = ExtResource("1_1n7pl")
+next_scene_path = "res://scenes/notshane/notshane gameover screen.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_q1kb5"), ExtResource("3_3hcl2")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=992142947]
+script = ExtResource("4_1n7pl")
+audiolist = Array[AudioStream]([ExtResource("5_3dk8g"), ExtResource("6_60ecg")])
+audio_bus_array = Array[int]([0, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

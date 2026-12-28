@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://betn2684ckux8"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_ahlyh"]
+[ext_resource type="SpriteFrames" uid="uid://bih2boy3tekb3" path="res://resource/spriteframes/black smith/not shane talks to clint.tres" id="2_4888y"]
+[ext_resource type="AudioStream" uid="uid://c5c2m5n5p4j2r" path="res://assets/audio/voice/BLACKSMITH/1S- I'm new in town.ogg" id="3_0we62"]
+[ext_resource type="SpriteFrames" uid="uid://by1j3pnjwkodc" path="res://resource/spriteframes/black smith/clint talks to not shane.tres" id="3_6tngp"]
+[ext_resource type="AudioStream" uid="uid://knkfl644pj60" path="res://assets/audio/voice/BLACKSMITH/10C- No.ogg" id="4_0we62"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="5_kiplr"]
+
+[node name="blacksmith talk 1" type="AnimatedSprite2D" unique_id=1911437819 node_paths=PackedStringArray("audio_queue")]
+script = ExtResource("1_ahlyh")
+next_scene_path = "uid://bu5q0papc33ip"
+sprite_array = Array[SpriteFrames]([ExtResource("2_4888y"), ExtResource("3_6tngp")])
+sprite_loop_array = Array[bool]([true, false])
+audio_queue = NodePath("AudioQueue_Array_gpt")
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=1992766519]
+script = ExtResource("5_kiplr")
+audiolist = Array[AudioStream]([ExtResource("3_0we62"), ExtResource("4_0we62")])
+audio_bus_array = Array[int]([2, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

@@ -1,0 +1,162 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://dhliu0tx11x77"]
+
+[ext_resource type="Texture2D" uid="uid://deemj660ifbia" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_1.png" id="1_3o3nm"]
+[ext_resource type="Texture2D" uid="uid://sipgl1kkk67i" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_2.png" id="2_36ruf"]
+[ext_resource type="Texture2D" uid="uid://bcht5bw6woeuk" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_3.png" id="3_b8fkk"]
+[ext_resource type="Texture2D" uid="uid://dkqgopfly886i" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_4.png" id="4_ardpf"]
+[ext_resource type="Texture2D" uid="uid://rij2nc7g25oy" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_5.png" id="5_e7pki"]
+[ext_resource type="Texture2D" uid="uid://c3wwov1820hj8" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_6.png" id="6_t6yq3"]
+[ext_resource type="Texture2D" uid="uid://b2yfl5w31grwx" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_7.png" id="7_8bem6"]
+[ext_resource type="Texture2D" uid="uid://udemkkcdderh" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_8.png" id="8_4gq38"]
+[ext_resource type="Texture2D" uid="uid://sw72h16p1os2" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_9.png" id="9_yypvn"]
+[ext_resource type="Texture2D" uid="uid://0u5j3cf12yk4" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_10.png" id="10_mlv1p"]
+[ext_resource type="Texture2D" uid="uid://cncg13fjx7x3s" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_11.png" id="11_sxapy"]
+[ext_resource type="Texture2D" uid="uid://bufhntsbg7mdl" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_12.png" id="12_k4cgg"]
+[ext_resource type="Texture2D" uid="uid://cjegybwhx643x" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_13.png" id="13_7nc1q"]
+[ext_resource type="Texture2D" uid="uid://s2g5gwigc0bg" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_14.png" id="14_vvncx"]
+[ext_resource type="Texture2D" uid="uid://cn5vtvrk6g0dc" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_15.png" id="15_u5na7"]
+[ext_resource type="Texture2D" uid="uid://dd87mf2mgppu1" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_16.png" id="16_34fox"]
+[ext_resource type="Texture2D" uid="uid://3djbbckcgh05" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_17.png" id="17_6lwt8"]
+[ext_resource type="Texture2D" uid="uid://b57o4jp4jqc7u" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_18.png" id="18_1t3h8"]
+[ext_resource type="Texture2D" uid="uid://dwi3i8kt08w2f" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_19.png" id="19_ju6ef"]
+[ext_resource type="Texture2D" uid="uid://c7tdepenj264g" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_20.png" id="20_xcpox"]
+[ext_resource type="Texture2D" uid="uid://3j1pbmeambjy" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_21.png" id="21_nd1ok"]
+[ext_resource type="Texture2D" uid="uid://dnpyexo5cptuo" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_22.png" id="22_4j0ad"]
+[ext_resource type="Texture2D" uid="uid://dvn4tkjs138oh" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_23.png" id="23_3xsdf"]
+[ext_resource type="Texture2D" uid="uid://by48b5bagj5up" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_24.png" id="24_7c1ou"]
+[ext_resource type="Texture2D" uid="uid://xsjkxtkio4oc" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_25.png" id="25_k2nw5"]
+[ext_resource type="Texture2D" uid="uid://cvk7exlbyddx" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_26.png" id="26_bdrab"]
+[ext_resource type="Texture2D" uid="uid://dih0x24nxnqdu" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_27.png" id="27_lbqob"]
+[ext_resource type="Texture2D" uid="uid://bksmojh3t1128" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_28.png" id="28_fm28m"]
+[ext_resource type="Texture2D" uid="uid://degpufgldqkpi" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_29.png" id="29_itwnf"]
+[ext_resource type="Texture2D" uid="uid://de7fdg88ktnwt" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_30.png" id="30_81qei"]
+[ext_resource type="Texture2D" uid="uid://daoo433flblli" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_31.png" id="31_7b5j7"]
+[ext_resource type="Texture2D" uid="uid://tg4shaxb51ri" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_32.png" id="32_7vne6"]
+[ext_resource type="Texture2D" uid="uid://cqgukvse8sq62" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_33.png" id="33_o268f"]
+[ext_resource type="Texture2D" uid="uid://cl7qbgn7rfwl8" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_34.png" id="34_bpfy4"]
+[ext_resource type="Texture2D" uid="uid://bxuvg1vwrfrpv" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_35.png" id="35_cqcyc"]
+[ext_resource type="Texture2D" uid="uid://bdg550dufxja8" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_36.png" id="36_3ytre"]
+[ext_resource type="Texture2D" uid="uid://c36me4yqjku2e" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_37.png" id="37_obhpb"]
+[ext_resource type="Texture2D" uid="uid://cmvg7pjs7jxpm" path="res://assets/animated cutscene/smith blacksmith packed folder/into smith pan view/INSMITHANIM_McJp_38.png" id="38_gd802"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3o3nm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_36ruf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_b8fkk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ardpf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_e7pki")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_t6yq3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8bem6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_4gq38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_yypvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_mlv1p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_sxapy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_k4cgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7nc1q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_vvncx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_u5na7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_34fox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6lwt8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1t3h8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ju6ef")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_xcpox")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_nd1ok")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_4j0ad")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_3xsdf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_7c1ou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_k2nw5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_bdrab")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_lbqob")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_fm28m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_itwnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_81qei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_7b5j7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_7vne6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_o268f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_bpfy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_cqcyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_3ytre")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_obhpb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_gd802")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

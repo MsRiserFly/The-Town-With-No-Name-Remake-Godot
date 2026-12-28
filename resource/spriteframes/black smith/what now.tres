@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cg3vh8yk611yv"]
+
+[ext_resource type="Texture2D" uid="uid://svvrxqlss0m4" path="res://assets/animated cutscene/smith blacksmith packed folder/what now/WHATNOW_McJp_1.png" id="1_012b3"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_012b3")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

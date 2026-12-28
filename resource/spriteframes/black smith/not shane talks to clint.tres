@@ -1,0 +1,42 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bih2boy3tekb3"]
+
+[ext_resource type="Texture2D" uid="uid://b4mis4hw14q6" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_1.png" id="1_0qmf2"]
+[ext_resource type="Texture2D" uid="uid://bmntbwml8ljpn" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_2.png" id="2_tnohu"]
+[ext_resource type="Texture2D" uid="uid://15kj7wtpbdce" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_3.png" id="3_kkg8k"]
+[ext_resource type="Texture2D" uid="uid://cyfma2rm1k110" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_4.png" id="4_oteqj"]
+[ext_resource type="Texture2D" uid="uid://ewu7cvp3i0cx" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_5.png" id="5_llc6v"]
+[ext_resource type="Texture2D" uid="uid://dr1dj0qlhx4ma" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_6.png" id="6_0dkkn"]
+[ext_resource type="Texture2D" uid="uid://cds8aw0um5v4l" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_7.png" id="7_f6fei"]
+[ext_resource type="Texture2D" uid="uid://dtcr71wtn4e50" path="res://assets/animated cutscene/smith blacksmith packed folder/not shane talks to clint/FERGTALKANIM_McJp_8.png" id="8_j8vlg"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_0qmf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_tnohu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_kkg8k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_oteqj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_llc6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0dkkn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_f6fei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_j8vlg")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

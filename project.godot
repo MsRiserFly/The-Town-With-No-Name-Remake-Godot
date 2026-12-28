@@ -32,6 +32,21 @@ window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/ios/allow_high_refresh_rate=false
 
+[editor]
+
+import/use_multiple_threads=false
+
+[importer_defaults]
+
+texture={
+&"compress/hdr_compression": 0,
+&"compress/mode": 2,
+&"compress/normal_map": 2,
+&"detect_3d/compress_to": 0,
+&"process/fix_alpha_border": false,
+&"roughness/mode": 1
+}
+
 [input]
 
 ui_accept={
@@ -115,9 +130,12 @@ ui_accept={
 [rendering]
 
 textures/canvas_textures/default_texture_filter=0
+textures/streaming/enabled=true
+textures/streaming/memory_budget_enabled=true
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
 textures/default_filters/use_nearest_mipmap_filter=true
+textures/default_filters/anisotropic_filtering_level=0
 textures/decals/filter=0
 textures/light_projectors/filter=0

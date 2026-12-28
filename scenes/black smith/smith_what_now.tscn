@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://bu5q0papc33ip"]
+
+[ext_resource type="Texture2D" uid="uid://svvrxqlss0m4" path="res://assets/animated cutscene/smith blacksmith packed folder/what now/WHATNOW_McJp_1.png" id="1_7wpy0"]
+[ext_resource type="Script" uid="uid://d1b835tebbiqt" path="res://scenes/saloon/what now/out_in_street.gd" id="2_3pc0h"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="3_1w00j"]
+[ext_resource type="Script" uid="uid://b8jojt3i38qwo" path="res://script/custom_classes/interactive choice talk progression/talk progression custom class.gd" id="3_05qht"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1w00j"]
+size = Vector2(588, 89)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_05qht"]
+size = Vector2(744, 141.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_y4epk"]
+size = Vector2(716, 160.25)
+
+[node name="smith what now" type="TextureRect" unique_id=1439035621]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_7wpy0")
+
+[node name="out_in_street" type="Area2D" parent="." unique_id=748933726]
+script = ExtResource("2_3pc0h")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="out_in_street" unique_id=1358143476]
+position = Vector2(698, 176.5)
+shape = SubResource("RectangleShape2D_1w00j")
+
+[node name="talk to clint" type="Area2D" parent="." unique_id=452802595]
+script = ExtResource("3_05qht")
+first_kill_scene = "uid://betn2684ckux8"
+nasty_ned_scene = "uid://ca5hb88a16p2w"
+zippie_zeke_scene = "uid://x6yolwqfias8"
+crafty_clint_scene = "uid://cakkcvbc8ebcv"
+wildcard_mcvee_scene = "uid://bpwoe16ij7wxc"
+massive_jake_scene = "uid://ba01xyhhsru47"
+bad_bart_scene = "uid://dtfhdjj4npww8"
+metadata/_custom_type_script = "uid://b8jojt3i38qwo"
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="talk to clint" unique_id=1191036127]
+position = Vector2(769, 304.25)
+shape = SubResource("RectangleShape2D_05qht")
+
+[node name="shoot the clint" type="Area2D" parent="." unique_id=1942070279]
+script = ExtResource("3_1w00j")
+next_choiced_scene = "uid://c2jerv7k5o7ly"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="shoot the clint" unique_id=1104578669]
+position = Vector2(763, 463.125)
+shape = SubResource("RectangleShape2D_y4epk")

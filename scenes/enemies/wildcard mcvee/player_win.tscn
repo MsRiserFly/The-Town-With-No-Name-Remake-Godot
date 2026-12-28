@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://dla2er6weqa5f"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_3bkrd"]
+[ext_resource type="SpriteFrames" uid="uid://c10rr3povxe3y" path="res://resource/spriteframes/enemies/wildcard mcvee/mcvee talk insult 1.tres" id="2_137sb"]
+[ext_resource type="AudioStream" uid="uid://ccrwndbmws41h" path="res://assets/audio/voice/WILCARD MCVEE/2- Nobody beats me, nobody cheats me.ogg" id="3_3bkrd"]
+[ext_resource type="Texture2D" uid="uid://baodmihtghkxy" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee talk/MCVTALKSANIM_McJp_2.png" id="3_137sb"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="5_bf0d4"]
+
+[node name="player win" type="AnimatedSprite2D" unique_id=649382654]
+script = ExtResource("1_3bkrd")
+sprite_array = Array[SpriteFrames]([ExtResource("2_137sb")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1769676248]
+offset_right = 1152.0
+offset_bottom = 648.0
+texture = ExtResource("3_137sb")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1287454625]
+stream = ExtResource("3_3bkrd")
+autoplay = true
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=1536397359]
+script = ExtResource("5_bf0d4")
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=2130139103]
+polygon = PackedVector2Array(392, 587, 397, 429, 492, 384, 468, 325, 482, 233, 555, 211, 620, 234, 640, 345, 611, 391, 701, 415, 728, 496, 753, 591)

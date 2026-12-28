@@ -1,0 +1,2 @@
+ok so apperently, the card moves (card shuffles) are not assoiciated with card selecetion, which means card shuffle 1 is not equal to card left one get up
+so by this logic the card moves 1 can happen on 2 or 3 times in a row and the results are vary, which means the winning is not guranteed anyway, which is, why? why i don't get it, so i gotta use a randomizer?, ??? im too troubled to think about it i just wrap it up somehow

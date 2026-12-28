@@ -1,0 +1,106 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bk6ijohjxhiyu"]
+
+[ext_resource type="Texture2D" uid="uid://btygnk0o1okib" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_1.png" id="1_35nm7"]
+[ext_resource type="Texture2D" uid="uid://csmy5q50sk2jl" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_2.png" id="2_x5jgg"]
+[ext_resource type="Texture2D" uid="uid://ggnuv0v28krf" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_3.png" id="3_2lkyq"]
+[ext_resource type="Texture2D" uid="uid://bajpoowdcvker" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_4.png" id="4_0icu0"]
+[ext_resource type="Texture2D" uid="uid://bshidrb7dvrg0" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_5.png" id="5_l4qvo"]
+[ext_resource type="Texture2D" uid="uid://b7is2q2bvc6xw" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_6.png" id="6_3hu2u"]
+[ext_resource type="Texture2D" uid="uid://vsceu6mgohxt" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_7.png" id="7_bpkx5"]
+[ext_resource type="Texture2D" uid="uid://cucgg4mp81qsg" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_8.png" id="8_vjjyc"]
+[ext_resource type="Texture2D" uid="uid://dpti48pdmjwqo" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_9.png" id="9_xl6xs"]
+[ext_resource type="Texture2D" uid="uid://cx3tt7xqsaecs" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_10.png" id="10_sc3eh"]
+[ext_resource type="Texture2D" uid="uid://24vb8u2gvt5p" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_11.png" id="11_qi2a7"]
+[ext_resource type="Texture2D" uid="uid://c8o50x1lenm41" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_12.png" id="12_d55lo"]
+[ext_resource type="Texture2D" uid="uid://dh6japs5o0xg4" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_13.png" id="13_drn2f"]
+[ext_resource type="Texture2D" uid="uid://4s4un72r2ve" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_14.png" id="14_k8ol0"]
+[ext_resource type="Texture2D" uid="uid://bssbgy8cvamy5" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_15.png" id="15_m63ja"]
+[ext_resource type="Texture2D" uid="uid://cdhtdb7m6ew8x" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_16.png" id="16_vlqvb"]
+[ext_resource type="Texture2D" uid="uid://c3oa3ts3vc6f4" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_17.png" id="17_b8ldu"]
+[ext_resource type="Texture2D" uid="uid://dqho7sxb4fpps" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_18.png" id="18_r0oac"]
+[ext_resource type="Texture2D" uid="uid://bv110ocy1t6yx" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_19.png" id="19_aiyv2"]
+[ext_resource type="Texture2D" uid="uid://bhiqnbda4dgre" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_20.png" id="20_unfq3"]
+[ext_resource type="Texture2D" uid="uid://cm2aswdv23ll" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_21.png" id="21_a4kbl"]
+[ext_resource type="Texture2D" uid="uid://c1gikl7qaeijs" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_22.png" id="22_hqeuw"]
+[ext_resource type="Texture2D" uid="uid://dddou1p7c8f0" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_23.png" id="23_etcl4"]
+[ext_resource type="Texture2D" uid="uid://fte210i8yilt" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/queen is lifted from right/CARDSRGTQ_McJp_24.png" id="24_2xm3c"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_35nm7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_x5jgg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_2lkyq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_0icu0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_l4qvo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3hu2u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_bpkx5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_vjjyc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_xl6xs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_sc3eh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_qi2a7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_d55lo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_drn2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_k8ol0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_m63ja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vlqvb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_b8ldu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_r0oac")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_aiyv2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_unfq3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_a4kbl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_hqeuw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_etcl4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_2xm3c")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

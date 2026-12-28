@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dmp8e7rkon7sx"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_lstr7"]
+[ext_resource type="SpriteFrames" uid="uid://c10rr3povxe3y" path="res://resource/spriteframes/enemies/wildcard mcvee/mcvee talk insult 1.tres" id="2_0yp21"]
+[ext_resource type="AudioStream" uid="uid://drchjlldyak53" path="res://assets/audio/voice/WILCARD MCVEE/3- Stop letting me win.ogg" id="3_lstr7"]
+
+[node name="player lose 2" type="AnimatedSprite2D" unique_id=649382654]
+script = ExtResource("1_lstr7")
+sprite_array = Array[SpriteFrames]([ExtResource("2_0yp21")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1287454625]
+stream = ExtResource("3_lstr7")
+autoplay = true

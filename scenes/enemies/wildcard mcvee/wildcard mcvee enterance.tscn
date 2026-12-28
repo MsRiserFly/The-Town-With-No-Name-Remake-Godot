@@ -9,6 +9,7 @@
 
 [node name="WildcardMcveeEnterance" type="AnimatedSprite2D" unique_id=397426961]
 script = ExtResource("1_mc2qi")
+next_scene_path = "res://scenes/enemies/wildcard mcvee/wildcard mcvee cards play start with 3.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_asds0"), ExtResource("32_xffpn")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 

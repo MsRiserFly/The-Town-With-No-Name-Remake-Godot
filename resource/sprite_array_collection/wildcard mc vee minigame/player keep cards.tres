@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="SpriteArray_Resource" format=3 uid="uid://baw6gxatbfasg"]
+
+[ext_resource type="Script" uid="uid://ckj1xke2rav7p" path="res://script/custom resource/sprite_array custom resource.gd" id="1_gydbl"]
+[ext_resource type="SpriteFrames" uid="uid://bnirpruc0m8qn" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 2.tres" id="2_4jhyx"]
+[ext_resource type="SpriteFrames" uid="uid://cbixwxwj0bycr" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 3.tres" id="3_4uupi"]
+[ext_resource type="SpriteFrames" uid="uid://bvfengssju6di" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 5.tres" id="4_upunf"]
+[ext_resource type="SpriteFrames" uid="uid://dd1urdickhlxa" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 8.tres" id="5_o108h"]
+[ext_resource type="SpriteFrames" uid="uid://c8moj6ml3w3ip" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 10.tres" id="6_qnmoi"]
+[ext_resource type="SpriteFrames" uid="uid://dqnh0wsk6elo" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps jack.tres" id="7_gwgqt"]
+[ext_resource type="SpriteFrames" uid="uid://db0ibbqaqgxqj" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps king.tres" id="8_vwbua"]
+[ext_resource type="SpriteFrames" uid="uid://beenakhg3vbog" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps queen.tres" id="9_t0blb"]
+
+[resource]
+script = ExtResource("1_gydbl")
+sprite_array = Array[SpriteFrames]([ExtResource("2_4jhyx"), ExtResource("3_4uupi"), ExtResource("4_upunf"), ExtResource("5_o108h"), ExtResource("6_qnmoi"), ExtResource("7_gwgqt"), ExtResource("8_vwbua"), ExtResource("9_t0blb")])

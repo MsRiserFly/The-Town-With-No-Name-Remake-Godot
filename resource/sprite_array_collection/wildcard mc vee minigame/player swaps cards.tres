@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SpriteArray_Resource" format=3 uid="uid://mxbyg8kt0h4e"]
+
+[ext_resource type="Script" uid="uid://ckj1xke2rav7p" path="res://script/custom resource/sprite_array custom resource.gd" id="1_cc4fg"]
+[ext_resource type="SpriteFrames" uid="uid://e5d8e7j5styr" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps 2.tres" id="2_jbkfd"]
+[ext_resource type="SpriteFrames" uid="uid://fdlkhwr1qdk7" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps 3.tres" id="3_l2a77"]
+[ext_resource type="SpriteFrames" uid="uid://byiqdjpsoshfi" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps 5.tres" id="4_dg7su"]
+[ext_resource type="SpriteFrames" uid="uid://c65l0mbfo8j25" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps 8.tres" id="5_swlpt"]
+[ext_resource type="SpriteFrames" uid="uid://cw01ktl1sqmom" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps 10.tres" id="6_6sd48"]
+[ext_resource type="SpriteFrames" uid="uid://cia4y3v05tuwi" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps queen.tres" id="7_2qxbc"]
+
+[resource]
+script = ExtResource("1_cc4fg")
+sprite_array = Array[SpriteFrames]([ExtResource("2_jbkfd"), ExtResource("3_l2a77"), ExtResource("4_dg7su"), ExtResource("5_swlpt"), ExtResource("6_6sd48"), ExtResource("7_2qxbc")])

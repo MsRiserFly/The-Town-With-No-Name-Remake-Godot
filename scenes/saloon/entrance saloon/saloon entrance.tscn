@@ -54,6 +54,7 @@
 [ext_resource type="Texture2D" uid="uid://djes81b72k1nr" path="res://assets/animated cutscene/saloon packed folder/saloon intro/saloon inside pan anim/SALOONBARPANANIM_McJp_20.png" id="52_25rwu"]
 [ext_resource type="Texture2D" uid="uid://ddsuet43eh6yr" path="res://assets/animated cutscene/saloon packed folder/saloon intro/saloon inside pan anim/SALOONBARPANANIM_McJp_21.png" id="53_ac0s2"]
 [ext_resource type="Texture2D" uid="uid://bhttwcb8j7r6m" path="res://assets/animated cutscene/saloon packed folder/saloon intro/saloon inside pan anim/SALOONBARPANANIM_McJp_22.png" id="54_oqvqt"]
+[ext_resource type="AudioStream" uid="uid://cjjtsfjuegvkg" path="res://assets/audio/music/saloon/SALIANO1.ogg" id="55_8dhyg"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_mfuo2"]
 animations = [{
@@ -235,3 +236,8 @@ script = ExtResource("1_vwfdg")
 next_scene_path = "res://scenes/saloon/what now/what now saloon.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_mfuo2"), SubResource("SpriteFrames_vwfdg")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1590209043]
+stream = ExtResource("55_8dhyg")
+autoplay = true
+bus = &"Music"

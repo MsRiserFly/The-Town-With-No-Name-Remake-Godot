@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cwxx4h5xl5tag"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_yq14j"]
+[ext_resource type="AudioStream" uid="uid://dsopfsgrpgysk" path="res://assets/audio/voice/WILCARD MCVEE/1- Born stupid.ogg" id="2_h11kw"]
+[ext_resource type="SpriteFrames" uid="uid://c10rr3povxe3y" path="res://resource/spriteframes/enemies/wildcard mcvee/mcvee talk insult 1.tres" id="2_jj5yn"]
+
+[node name="player lose 1" type="AnimatedSprite2D" unique_id=649382654]
+script = ExtResource("1_yq14j")
+sprite_array = Array[SpriteFrames]([ExtResource("2_jj5yn")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1287454625]
+stream = ExtResource("2_h11kw")
+autoplay = true

@@ -1,0 +1,1 @@
+extends AnimatedCutsceneSprite2D_sprite_array

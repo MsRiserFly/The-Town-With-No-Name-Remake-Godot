@@ -1,0 +1,214 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://drsmh1owl448u"]
+
+[ext_resource type="Texture2D" uid="uid://chml7frkosfsk" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_1.png" id="1_6epn6"]
+[ext_resource type="Texture2D" uid="uid://bvo7svok6lnox" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_2.png" id="2_iqvp1"]
+[ext_resource type="Texture2D" uid="uid://bah8684h8ju4g" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_3.png" id="3_w2j24"]
+[ext_resource type="Texture2D" uid="uid://dy02gybdchjv2" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_4.png" id="4_etd85"]
+[ext_resource type="Texture2D" uid="uid://ddqinro18sek1" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_5.png" id="5_dadsv"]
+[ext_resource type="Texture2D" uid="uid://x12vy8d826o3" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_6.png" id="6_1a72u"]
+[ext_resource type="Texture2D" uid="uid://bu6fv27spi3p" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_7.png" id="7_msf1b"]
+[ext_resource type="Texture2D" uid="uid://d1rkullw0uxne" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_8.png" id="8_fm5k5"]
+[ext_resource type="Texture2D" uid="uid://r7wiunbo5eem" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_9.png" id="9_gj035"]
+[ext_resource type="Texture2D" uid="uid://ceqsxum6uij0i" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_10.png" id="10_laicp"]
+[ext_resource type="Texture2D" uid="uid://cc1yo1evk6qcv" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_11.png" id="11_7nt0f"]
+[ext_resource type="Texture2D" uid="uid://8dk5cl52ph1a" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_12.png" id="12_raxo7"]
+[ext_resource type="Texture2D" uid="uid://b4yphqljwde0n" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_13.png" id="13_x6avg"]
+[ext_resource type="Texture2D" uid="uid://ci2jvexmj4urx" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_14.png" id="14_ietvn"]
+[ext_resource type="Texture2D" uid="uid://cmp5sifbnhtoj" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_15.png" id="15_xvtto"]
+[ext_resource type="Texture2D" uid="uid://bmpfp0id3ihye" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_16.png" id="16_c7euq"]
+[ext_resource type="Texture2D" uid="uid://c648f1fvklu1r" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_17.png" id="17_wmig3"]
+[ext_resource type="Texture2D" uid="uid://c2v2am2unkshb" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_18.png" id="18_upa21"]
+[ext_resource type="Texture2D" uid="uid://ckjfxvqgapx7m" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_19.png" id="19_s06hw"]
+[ext_resource type="Texture2D" uid="uid://ckrtujwir25dv" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_20.png" id="20_a8q00"]
+[ext_resource type="Texture2D" uid="uid://bsnnk7y6bmw86" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_21.png" id="21_xdy00"]
+[ext_resource type="Texture2D" uid="uid://dco7jtvsfvqbi" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_22.png" id="22_m2wkx"]
+[ext_resource type="Texture2D" uid="uid://7a4eecha4aay" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_23.png" id="23_u48nh"]
+[ext_resource type="Texture2D" uid="uid://dsnpqqed8x15l" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_24.png" id="24_w31lq"]
+[ext_resource type="Texture2D" uid="uid://bnklhvcxtcpyq" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_25.png" id="25_c82xh"]
+[ext_resource type="Texture2D" uid="uid://chkqlgot0x46c" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_26.png" id="26_vl8v3"]
+[ext_resource type="Texture2D" uid="uid://c81sm11omvv62" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_27.png" id="27_fq2sk"]
+[ext_resource type="Texture2D" uid="uid://bjeh1xrnrltd0" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_28.png" id="28_hmuqy"]
+[ext_resource type="Texture2D" uid="uid://dgrfdmuvk75p3" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_29.png" id="29_udpg0"]
+[ext_resource type="Texture2D" uid="uid://calv4wpguq0x" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_30.png" id="30_m2ci3"]
+[ext_resource type="Texture2D" uid="uid://c5sdu6s7iro3k" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_31.png" id="31_7m1g5"]
+[ext_resource type="Texture2D" uid="uid://lxk5t7rrt6jm" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_32.png" id="32_5w88p"]
+[ext_resource type="Texture2D" uid="uid://djtg8oau7d6n2" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_33.png" id="33_huie3"]
+[ext_resource type="Texture2D" uid="uid://b8sg7l58nkuiu" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_34.png" id="34_4006d"]
+[ext_resource type="Texture2D" uid="uid://dj3vior8de5ad" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_35.png" id="35_ll11x"]
+[ext_resource type="Texture2D" uid="uid://3o4k4apju1rm" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_36.png" id="36_bhsy4"]
+[ext_resource type="Texture2D" uid="uid://b5au67vrx30kc" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_37.png" id="37_2pvlv"]
+[ext_resource type="Texture2D" uid="uid://vaywxrbn7q6b" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_38.png" id="38_2l4u3"]
+[ext_resource type="Texture2D" uid="uid://pt8arw3qw0mv" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_39.png" id="39_7pver"]
+[ext_resource type="Texture2D" uid="uid://6otvdeuuvtic" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_40.png" id="40_gyc01"]
+[ext_resource type="Texture2D" uid="uid://hsghfxml2c4a" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_41.png" id="41_hva83"]
+[ext_resource type="Texture2D" uid="uid://b4yfgkq643e5e" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_42.png" id="42_t0soq"]
+[ext_resource type="Texture2D" uid="uid://1ac216cct560" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_43.png" id="43_7485p"]
+[ext_resource type="Texture2D" uid="uid://cxdr8snexwdr5" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_44.png" id="44_qeq3y"]
+[ext_resource type="Texture2D" uid="uid://ckuwf6yrbhaaf" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_45.png" id="45_ebos3"]
+[ext_resource type="Texture2D" uid="uid://djbcnpdjnad2k" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_46.png" id="46_qgi3q"]
+[ext_resource type="Texture2D" uid="uid://lxwqd0ot28kf" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_47.png" id="47_k0ety"]
+[ext_resource type="Texture2D" uid="uid://c47fwmiyxsqka" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_48.png" id="48_crv1w"]
+[ext_resource type="Texture2D" uid="uid://y4fptfryx0et" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_49.png" id="49_dxiua"]
+[ext_resource type="Texture2D" uid="uid://bgbhpders7pw0" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_50.png" id="50_cnjkc"]
+[ext_resource type="Texture2D" uid="uid://43grwvou4sj1" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/card shuffle 3/CARDSMOVE3_McJp_51.png" id="51_rxtv8"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_6epn6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_iqvp1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_w2j24")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_etd85")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_dadsv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_1a72u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_msf1b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_fm5k5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_gj035")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_laicp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7nt0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_raxo7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_x6avg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ietvn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_xvtto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_c7euq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_wmig3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_upa21")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_s06hw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_a8q00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_xdy00")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_m2wkx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_u48nh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_w31lq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_c82xh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_vl8v3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_fq2sk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_hmuqy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_udpg0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_m2ci3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_7m1g5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_5w88p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_huie3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_4006d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_ll11x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_bhsy4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_2pvlv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_2l4u3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_7pver")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_gyc01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_hva83")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_t0soq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_7485p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_qeq3y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_ebos3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("46_qgi3q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("47_k0ety")
+}, {
+"duration": 1.0,
+"texture": ExtResource("48_crv1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("49_dxiua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_cnjkc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_rxtv8")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

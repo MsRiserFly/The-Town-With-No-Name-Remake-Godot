@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://ca5hb88a16p2w"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_h4e5y"]
+[ext_resource type="SpriteFrames" uid="uid://bih2boy3tekb3" path="res://resource/spriteframes/black smith/not shane talks to clint.tres" id="2_7ayrr"]
+[ext_resource type="SpriteFrames" uid="uid://by1j3pnjwkodc" path="res://resource/spriteframes/black smith/clint talks to not shane.tres" id="3_i251p"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="4_i2nmw"]
+[ext_resource type="AudioStream" uid="uid://cuoo12165fwvj" path="res://assets/audio/voice/BLACKSMITH/2S- Plenty of gun fighting.ogg" id="5_h4e5y"]
+[ext_resource type="AudioStream" uid="uid://4qomtypvhc30" path="res://assets/audio/voice/BLACKSMITH/9C- Yeah.ogg" id="6_7ayrr"]
+
+[node name="blacksmith talk 2" type="AnimatedSprite2D" unique_id=1911437819 node_paths=PackedStringArray("audio_queue")]
+script = ExtResource("1_h4e5y")
+next_scene_path = "res://scenes/black smith/smith_what_now.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_7ayrr"), ExtResource("3_i251p")])
+sprite_loop_array = Array[bool]([true, false])
+audio_queue = NodePath("AudioQueue_Array_gpt")
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=1992766519]
+script = ExtResource("4_i2nmw")
+audiolist = Array[AudioStream]([ExtResource("5_h4e5y"), ExtResource("6_7ayrr")])
+audio_bus_array = Array[int]([2, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

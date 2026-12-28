@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cuxoub3232gdq"]
+
+[ext_resource type="Texture2D" uid="uid://dabhmxdp3c6in" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_1.png" id="1_82bhh"]
+[ext_resource type="Texture2D" uid="uid://chtr6t52lkgie" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_2.png" id="2_lg2t3"]
+[ext_resource type="Texture2D" uid="uid://dveasene0abwi" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_3.png" id="3_6f5ym"]
+[ext_resource type="Texture2D" uid="uid://dnm37kw60vjxp" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_4.png" id="4_ksfqn"]
+[ext_resource type="Texture2D" uid="uid://b08tilah6nk7m" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_5.png" id="5_0rtei"]
+[ext_resource type="Texture2D" uid="uid://bs4mdw78rt0x2" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_6.png" id="6_trnn7"]
+[ext_resource type="Texture2D" uid="uid://dyes7shqwmba7" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_7.png" id="7_l0bw0"]
+[ext_resource type="Texture2D" uid="uid://d26nct3rra63t" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_8.png" id="8_t8p78"]
+[ext_resource type="Texture2D" uid="uid://cp0gwil1xj5wl" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_9.png" id="9_hletv"]
+[ext_resource type="Texture2D" uid="uid://cxp0uvum0vlo" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_10.png" id="10_ico36"]
+[ext_resource type="Texture2D" uid="uid://dhmlgh27k2dr0" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_11.png" id="11_bewb0"]
+[ext_resource type="Texture2D" uid="uid://csreji11f5mak" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_12.png" id="12_b0aht"]
+[ext_resource type="Texture2D" uid="uid://cstxsc2ajrw82" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_13.png" id="13_6k17c"]
+[ext_resource type="Texture2D" uid="uid://cpwkcl5njcpfv" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_14.png" id="14_i3moa"]
+[ext_resource type="Texture2D" uid="uid://chhp3ua8oijdb" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_15.png" id="15_0wmfk"]
+[ext_resource type="Texture2D" uid="uid://dfqbodn5ckqno" path="res://assets/animated cutscene/saloon packed folder/playing cards folder/bartender talk to not shane while playing cards/CARDTENDRTALKANIM_McJp_16.png" id="16_klv2x"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_82bhh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_lg2t3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6f5ym")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ksfqn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0rtei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_trnn7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_l0bw0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_t8p78")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_hletv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ico36")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_bewb0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_b0aht")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_6k17c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_i3moa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_0wmfk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_klv2x")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

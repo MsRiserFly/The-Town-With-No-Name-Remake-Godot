@@ -1,0 +1,150 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cbixwxwj0bycr"]
+
+[ext_resource type="Texture2D" uid="uid://bd2dt6uhl6xwp" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_1.png" id="1_u4iyn"]
+[ext_resource type="Texture2D" uid="uid://bjnp7o1bakntb" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_2.png" id="2_avva3"]
+[ext_resource type="Texture2D" uid="uid://c666vk1noeo2n" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_3.png" id="3_01sng"]
+[ext_resource type="Texture2D" uid="uid://cysdr2vo60pft" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_4.png" id="4_4j71s"]
+[ext_resource type="Texture2D" uid="uid://5yqmshqq3awb" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_5.png" id="5_nequ6"]
+[ext_resource type="Texture2D" uid="uid://u5fi3rjqdyqb" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_6.png" id="6_x2rq4"]
+[ext_resource type="Texture2D" uid="uid://cm25uav4x2xqr" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_7.png" id="7_26tvh"]
+[ext_resource type="Texture2D" uid="uid://c30xp14676rm4" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_8.png" id="8_q0uqo"]
+[ext_resource type="Texture2D" uid="uid://bhakno2h0yi47" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_9.png" id="9_fh1e5"]
+[ext_resource type="Texture2D" uid="uid://sf0fcdia2e7s" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_10.png" id="10_uoo8b"]
+[ext_resource type="Texture2D" uid="uid://c0t4ru8vnpbru" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_11.png" id="11_w2kmf"]
+[ext_resource type="Texture2D" uid="uid://b6cyhegpyp8xo" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_12.png" id="12_4i70u"]
+[ext_resource type="Texture2D" uid="uid://cc8dx38urafy" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_13.png" id="13_qtlrx"]
+[ext_resource type="Texture2D" uid="uid://c1mfgv8atsv40" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_14.png" id="14_v36t8"]
+[ext_resource type="Texture2D" uid="uid://cptuxchw75ws5" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_15.png" id="15_ouwcd"]
+[ext_resource type="Texture2D" uid="uid://tjeuar6h02uc" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_16.png" id="16_ev3df"]
+[ext_resource type="Texture2D" uid="uid://c58kbqc7ndjlw" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_17.png" id="17_6n0l8"]
+[ext_resource type="Texture2D" uid="uid://ee8lall2blcn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_18.png" id="18_uirl1"]
+[ext_resource type="Texture2D" uid="uid://btsruxny4a71u" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_19.png" id="19_rp7h1"]
+[ext_resource type="Texture2D" uid="uid://dak53rj8rejh3" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_20.png" id="20_mwy4e"]
+[ext_resource type="Texture2D" uid="uid://c5tc3pn2bgc7b" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_21.png" id="21_ngck2"]
+[ext_resource type="Texture2D" uid="uid://bg1h34ksoo5ad" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_22.png" id="22_s15go"]
+[ext_resource type="Texture2D" uid="uid://btwfkyfcaywe2" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_23.png" id="23_hxv2v"]
+[ext_resource type="Texture2D" uid="uid://gkfivhodrq1h" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_24.png" id="24_2rfka"]
+[ext_resource type="Texture2D" uid="uid://c4ryj63rpsie1" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_25.png" id="25_a28fk"]
+[ext_resource type="Texture2D" uid="uid://bwnfed2kvj5md" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_26.png" id="26_m1ra3"]
+[ext_resource type="Texture2D" uid="uid://brti8sdykp5yn" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_27.png" id="27_podqp"]
+[ext_resource type="Texture2D" uid="uid://q38dmg4kwbk7" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_28.png" id="28_kjv8n"]
+[ext_resource type="Texture2D" uid="uid://cgom17fmauhh5" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_29.png" id="29_dakja"]
+[ext_resource type="Texture2D" uid="uid://dj6o4iuerma7v" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_30.png" id="30_eulcy"]
+[ext_resource type="Texture2D" uid="uid://eps01ugn265h" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_31.png" id="31_pucj2"]
+[ext_resource type="Texture2D" uid="uid://doj2i6b0ea2rw" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_32.png" id="32_o7ngo"]
+[ext_resource type="Texture2D" uid="uid://df3jkfofygmot" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_33.png" id="33_kvfo2"]
+[ext_resource type="Texture2D" uid="uid://2vnxo1wg3rrd" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_34.png" id="34_ac5o5"]
+[ext_resource type="Texture2D" uid="uid://cte2uhytughyp" path="res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player keeps packed folder/player keeps 3/KEEP3CANIM_McJp_35.png" id="35_48rkd"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_u4iyn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_avva3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_01sng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_4j71s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nequ6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x2rq4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_26tvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_q0uqo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_fh1e5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_uoo8b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_w2kmf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_4i70u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_qtlrx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_v36t8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ouwcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_ev3df")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6n0l8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_uirl1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_rp7h1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_mwy4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ngck2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_s15go")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_hxv2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_2rfka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_a28fk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_m1ra3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_podqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_kjv8n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_dakja")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_eulcy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_pucj2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_o7ngo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_kvfo2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_ac5o5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_48rkd")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

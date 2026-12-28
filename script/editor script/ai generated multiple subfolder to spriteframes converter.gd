@@ -2,10 +2,10 @@
 extends EditorScript
 
 ## Parent folder containing all the sprite folders.
-const INPUT_FOLDER_PATH := "res://assets/animated cutscene/evil/wild card mcvee/card moves packed folder/player dealt packed folder/"
+const INPUT_FOLDER_PATH := "res://assets/animated cutscene/saloon packed folder/playing cards folder"
 
 ## Where the generated SpriteFrames resources will be saved.
-const OUTPUT_FOLDER_PATH := "res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player dealt packed resources/"
+const OUTPUT_FOLDER_PATH := "res://resource/spriteframes/saloon packed scene/lady minigame playing cards/"
 
 const ANIMATION_FPS := 12.0
 

@@ -1,0 +1,185 @@
+[gd_scene format=3 uid="uid://63h6qcjionxv"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_t4ta7"]
+[ext_resource type="Texture2D" uid="uid://bf36vk6las1np" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_1.png" id="2_ufh4t"]
+[ext_resource type="Texture2D" uid="uid://ce7l6d3cdm7yl" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_2.png" id="3_rtaq2"]
+[ext_resource type="Texture2D" uid="uid://bhwdl0cisd7pr" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_3.png" id="4_ia8mb"]
+[ext_resource type="Texture2D" uid="uid://ojjuy3213sha" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_4.png" id="5_na2gr"]
+[ext_resource type="Texture2D" uid="uid://cwcfog8cv6rgh" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_5.png" id="6_n1yfq"]
+[ext_resource type="Texture2D" uid="uid://dmnfmchb0h7vq" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_6.png" id="7_kkp2s"]
+[ext_resource type="Texture2D" uid="uid://571il86iuiv7" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_7.png" id="8_3t6dq"]
+[ext_resource type="Texture2D" uid="uid://2ajcr5bh876y" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_8.png" id="9_ffriu"]
+[ext_resource type="Texture2D" uid="uid://bhx4mhkag57j4" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_9.png" id="10_ilwsv"]
+[ext_resource type="Texture2D" uid="uid://cwj75j4p3r7d" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_10.png" id="11_7byrr"]
+[ext_resource type="Texture2D" uid="uid://57oobn5874fg" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_11.png" id="12_6f760"]
+[ext_resource type="Texture2D" uid="uid://cgsle2sjnnvsg" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_12.png" id="13_hp5a6"]
+[ext_resource type="Texture2D" uid="uid://3irfdx7g7734" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_13.png" id="14_titvt"]
+[ext_resource type="Texture2D" uid="uid://hl6bttp7jxhe" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_14.png" id="15_n347r"]
+[ext_resource type="Texture2D" uid="uid://cm0i6aefh3ths" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_15.png" id="16_x7obh"]
+[ext_resource type="Texture2D" uid="uid://bui0ih0avx0eq" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_16.png" id="17_t0efr"]
+[ext_resource type="Texture2D" uid="uid://byw0u2i4hgysx" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_17.png" id="18_2p85t"]
+[ext_resource type="Texture2D" uid="uid://bemro0sal57dy" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_18.png" id="19_q8bni"]
+[ext_resource type="Texture2D" uid="uid://cjybs5get817k" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_19.png" id="20_lmkx2"]
+[ext_resource type="Texture2D" uid="uid://bf70n1bti1wcc" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_20.png" id="21_2mme5"]
+[ext_resource type="Texture2D" uid="uid://6ci1emimw0jj" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_21.png" id="22_o4f4p"]
+[ext_resource type="Texture2D" uid="uid://qyhyrues4ukr" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_22.png" id="23_1sf0f"]
+[ext_resource type="Texture2D" uid="uid://clto6tko4jtgb" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_23.png" id="24_aptdo"]
+[ext_resource type="Texture2D" uid="uid://bj031vf1rxno2" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_24.png" id="25_wd1xv"]
+[ext_resource type="Texture2D" uid="uid://c7smycdrcns53" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_25.png" id="26_e6i26"]
+[ext_resource type="Texture2D" uid="uid://bdd7oftee6f6r" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_26.png" id="27_ynkgx"]
+[ext_resource type="Texture2D" uid="uid://c5vsuai3ajfdv" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_27.png" id="28_5mpws"]
+[ext_resource type="Texture2D" uid="uid://ovm14cnst4kg" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_28.png" id="29_3iemc"]
+[ext_resource type="Texture2D" uid="uid://8y7tfl6plne0" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_29.png" id="30_xfmuo"]
+[ext_resource type="Texture2D" uid="uid://cn5m4dypghx3b" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_30.png" id="31_mushl"]
+[ext_resource type="Texture2D" uid="uid://bim22pqcxet1w" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_31.png" id="32_yh45m"]
+[ext_resource type="Texture2D" uid="uid://des2yta7wlflb" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_32.png" id="33_ohutb"]
+[ext_resource type="Texture2D" uid="uid://by7mdg808dw7t" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_33.png" id="34_j7215"]
+[ext_resource type="Texture2D" uid="uid://cve6e5sgfekb1" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_34.png" id="35_7adl7"]
+[ext_resource type="Texture2D" uid="uid://c24lemedeuc7d" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_35.png" id="36_71f1j"]
+[ext_resource type="Texture2D" uid="uid://dmhfqw8al7ahr" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_36.png" id="37_41i10"]
+[ext_resource type="Texture2D" uid="uid://3i0dwj864dch" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_37.png" id="38_1nyvw"]
+[ext_resource type="Texture2D" uid="uid://bqope40ey6y4b" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_38.png" id="39_bpa0u"]
+[ext_resource type="Texture2D" uid="uid://27tjwyqnf4co" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_39.png" id="40_hxu2m"]
+[ext_resource type="Texture2D" uid="uid://h8wwqo4kxjqu" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_40.png" id="41_403db"]
+[ext_resource type="Texture2D" uid="uid://6eh4aomv05qa" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_41.png" id="42_di250"]
+[ext_resource type="AudioStream" uid="uid://pj12w5u8a08" path="res://assets/audio/voice/WILCARD MCVEE/4- Waistcoat ruined.ogg" id="43_6s1al"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bf0d4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ufh4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_rtaq2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ia8mb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_na2gr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_n1yfq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kkp2s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_3t6dq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_ffriu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ilwsv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_7byrr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_6f760")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_hp5a6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_titvt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_n347r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_x7obh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_t0efr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_2p85t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_q8bni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_lmkx2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_2mme5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_o4f4p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_1sf0f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_aptdo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_wd1xv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_e6i26")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_ynkgx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_5mpws")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_3iemc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_xfmuo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_mushl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_yh45m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_ohutb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_j7215")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_7adl7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_71f1j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_41i10")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_1nyvw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_bpa0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_hxu2m")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_403db")
+}, {
+"duration": 64.0,
+"texture": ExtResource("42_di250")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="mcvee dies" type="AnimatedSprite2D" unique_id=558440844]
+script = ExtResource("1_t4ta7")
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_bf0d4")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=861254357]
+stream = ExtResource("43_6s1al")
+autoplay = true

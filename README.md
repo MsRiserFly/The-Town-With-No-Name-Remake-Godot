@@ -1,36 +1,24 @@
 # The Town With No Name Remake Godot
-An Attempt to remake the town with no name in godot with minimal complex modular script and mostly hardcoded scripts
+An Attempt to Remake the town with no name in Godot 4
 
-<img width="1280" height="640" alt="repository-open-graph-godot x ttwnn" src="https://github.com/user-attachments/assets/8cfb1e8c-46b4-4284-926e-7e263bab5a42" />
-
-# No AI
-all codes are human written, no ai written code was used.  
-ai used only for 1 shader script  
-
-# additional feautures:
-- no gore option (censoring blood and deaths in the game) [not included yet]  
-because for it to be included it requires setting menu, cuz the art itself is ready
+<img width="1280" height="640" alt="repository-open-graph-godot x ttwnn" src="https://github.com/user-attachments/assets/8cfb1e8c-46b4-4284-926e-7e263bab5a42" />  
 
 # progression:
-- playable till portagonist aka notshane kills nasty ned (the second enemy)  
-- saloon [almost]
-- store [none]
-- jailhouse [none]
-- church [none]
-- other places [none]
+- playable till portagonist aka notshane kills crafty clint (the third enemy)  
+- almost 60% of the game has been made now
 
-# missing features (adding it later)
-- audio system not implemented yet
-- no main menu
-- no settings menu
-- no save and load function yet
+# additional feautures:
+- no gore option (censoring blood and deaths in the game)
+- save and load system
+- adjusting volume of audios with separation of music, sfx, voice
 
 # ai parts
-- fade to black transition written by gemeni (idk about shaders)
+### Minimal AI/SI Usage
+most of the codes are human written, ai usage is minimal as much as possible, they are listed.
+- fade to black transition written by gemeni
 - animated cutscene sprite was implemented with help of ai
-
-# open source
-you can use, share, edit, do whatever you want with the code
+- audioqueue was enhanced with help of ai
+- save and load function was also assisted with ai
 
 # thanks to
 - halfofbilly for converting all assets to modern data format, archiving them together and labeling them  
@@ -38,6 +26,20 @@ https://halfofbilly.com/ttwnn/
 
 - rheit for building the tool to convert all Images to modern format GIFs  
 https://github.com/rheit/iff2gif
+
+## Contributing
+
+Contributions are welcome!
+
+You can help the project by:
+- Improving existing systems.
+- adding more progression
+- Improving documentation.  
+
+Feel free to open an issue or submit a pull request.
+
+# open source
+you can use, share, edit, do whatever you want with the code
 
 # licensing
 I do not own assets of this game neither the images used or audios, all assets used in this project belong to delta 4 interactive, on-line production and their respective owners.

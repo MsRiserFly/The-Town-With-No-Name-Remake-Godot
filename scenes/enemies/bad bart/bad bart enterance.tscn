@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://rb6ysd8f5qu6"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_hvs8n"]
+[ext_resource type="Texture2D" uid="uid://cpwyem4y74qk2" path="res://assets/animated cutscene/evil/bad bart/bad bart talk/BAZTALKANIM_McJp_1.png" id="2_glkc6"]
+[ext_resource type="Texture2D" uid="uid://buse0h675ab8u" path="res://assets/animated cutscene/evil/bad bart/bad bart talk/BAZTALKANIM_McJp_2.png" id="3_qairx"]
+[ext_resource type="Texture2D" uid="uid://bijcc0a10hlqo" path="res://assets/animated cutscene/evil/bad bart/bad bart talk/BAZTALKANIM_McJp_3.png" id="4_gbabm"]
+[ext_resource type="Texture2D" uid="uid://dgquku0808cim" path="res://assets/animated cutscene/evil/bad bart/bad bart talk/BAZTALKANIM_McJp_4.png" id="5_kx8kf"]
+[ext_resource type="Texture2D" uid="uid://dia2yy1u8orvy" path="res://assets/animated cutscene/evil/bad bart/bad bart talk/BAZTALKANIM_McJp_5.png" id="6_25q0q"]
+[ext_resource type="AudioStream" uid="uid://d1afywt3b2s6g" path="res://assets/audio/voice/BAD BART/1- Massive Jake, you killed him.ogg" id="7_j8k28"]
+[ext_resource type="SpriteFrames" uid="uid://b3m1kfwukqlo8" path="res://resource/spriteframes/outside/sherif explain to notshane.tres" id="7_qairx"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="9_gbabm"]
+[ext_resource type="AudioStream" uid="uid://c8dn5x5hhe3ba" path="res://assets/audio/voice/OTHER/Take ten paces.ogg" id="10_kx8kf"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x6qio"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_glkc6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qairx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_gbabm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_kx8kf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_25q0q")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="BadBartEnterance" type="AnimatedSprite2D" unique_id=239382192]
+script = ExtResource("1_hvs8n")
+next_scene_path = "uid://mtlf1bvor3qd"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_x6qio"), ExtResource("7_qairx")])
+sprite_loop_array = Array[bool]([true])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=92254270]
+stream = ExtResource("7_j8k28")
+autoplay = true
+bus = &"Voice"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=890758062]
+script = ExtResource("9_gbabm")
+audiolist = Array[AudioStream]([ExtResource("7_j8k28"), ExtResource("10_kx8kf")])
+audio_bus_array = Array[int]([2, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

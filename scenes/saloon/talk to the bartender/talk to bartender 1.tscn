@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dthn6ao050o2h"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_jhpi3"]
+[ext_resource type="SpriteFrames" uid="uid://bxck5dacbyght" path="res://resource/spriteframes/saloon packed scene/bartender talk/bartender talk normal.tres" id="2_3ugi3"]
+[ext_resource type="SpriteFrames" uid="uid://bmiqv334qmltt" path="res://resource/spriteframes/saloon packed scene/bartender talk/notshane talk to bartender.tres" id="3_ldyyf"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="4_h0p3f"]
+[ext_resource type="AudioStream" uid="uid://drthr70luj4l7" path="res://assets/audio/voice/SALOON/2S- Sure is a quiet town.ogg" id="5_khtyl"]
+[ext_resource type="AudioStream" uid="uid://cj167ddtju5gl" path="res://assets/audio/voice/SALOON/3B- Great many people.ogg" id="6_5m17a"]
+[ext_resource type="AudioStream" uid="uid://bvcps6lii7guc" path="res://assets/audio/voice/SALOON/4S- Don't like strangers.ogg" id="7_addyh"]
+[ext_resource type="AudioStream" uid="uid://3nh8whxv8efn" path="res://assets/audio/voice/SALOON/5B- Till the hour of closing.ogg" id="8_3yowd"]
+
+[node name="TalkToBartender" type="AnimatedSprite2D" unique_id=267588137]
+script = ExtResource("1_jhpi3")
+sprite_array = Array[SpriteFrames]([ExtResource("3_ldyyf"), ExtResource("2_3ugi3"), ExtResource("3_ldyyf"), ExtResource("2_3ugi3")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=5944408]
+script = ExtResource("4_h0p3f")
+audiolist = Array[AudioStream]([ExtResource("5_khtyl"), ExtResource("6_5m17a"), ExtResource("7_addyh"), ExtResource("8_3yowd")])
+audio_bus_array = Array[int]([2, 2, 2, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

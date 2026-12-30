@@ -1,12 +1,22 @@
 [gd_scene format=3 uid="uid://dchk6ytg4a01d"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_obxmu"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_os8si"]
 [ext_resource type="SpriteFrames" uid="uid://bo8dvt1te6a8g" path="res://resource/spriteframes/head into town after choice 1/kidbro deaths/vulture/vulture bang.tres" id="2_r1i5w"]
 [ext_resource type="SpriteFrames" uid="uid://dvnwkjxsfhsei" path="res://resource/spriteframes/head into town after choice 1/kidbro deaths/vulture/vulture dives.tres" id="3_j85wd"]
 [ext_resource type="SpriteFrames" uid="uid://bue5yf2olgkn4" path="res://resource/spriteframes/head into town after choice 1/kidbro deaths/vulture/vultures goes to kidbro.tres" id="4_g4wg8"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="5_cpq6e"]
+[ext_resource type="AudioStream" uid="uid://br5p0sheu62l" path="res://assets/audio/OUT/SQUAWK.ogg" id="6_vsq18"]
+[ext_resource type="AudioStream" uid="uid://bjvsd7dmtdjf" path="res://assets/audio/OUT/PLANE.ogg" id="7_vegog"]
+[ext_resource type="AudioStream" uid="uid://bwxex8jkka2y5" path="res://assets/audio/OUT/MISSEDME.ogg" id="8_g7ay2"]
 
-[node name="VultureShots" type="AnimatedSprite2D" unique_id=1448392738]
-script = ExtResource("1_obxmu")
+[node name="VultureShots" type="AnimatedSprite2D" unique_id=1981291217]
+script = ExtResource("1_os8si")
 next_scene_path = "res://scenes/head into town ch2/after kidbro shooting/after kidbro shooting.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_r1i5w"), ExtResource("3_j85wd"), ExtResource("4_g4wg8")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=1769316182]
+script = ExtResource("5_cpq6e")
+audiolist = Array[AudioStream]([ExtResource("6_vsq18"), ExtResource("7_vegog"), ExtResource("8_g7ay2")])
+audio_bus_array = Array[int]([0, 0, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

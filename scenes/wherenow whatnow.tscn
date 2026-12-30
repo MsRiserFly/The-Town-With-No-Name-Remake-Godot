@@ -106,6 +106,7 @@ shape = SubResource("RectangleShape2D_lusfn")
 [node name="Station" type="Area2D" parent="." unique_id=1527738766]
 position = Vector2(56.944466, 33.33334)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://c168appr5kvl0"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Station" unique_id=768494126]

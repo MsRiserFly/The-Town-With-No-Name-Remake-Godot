@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bme0bbj0iywvq"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_0bjid"]
+[ext_resource type="SpriteFrames" uid="uid://c7rt7byxbsksu" path="res://resource/spriteframes/store/store guy no ugh.tres" id="2_d3qn6"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="3_d40pg"]
+[ext_resource type="AudioStream" uid="uid://cpss5lvcfiw52" path="res://assets/audio/voice/SHOP/5- Nooooo.ogg" id="4_8qxhf"]
+
+[node name="Nooo" type="AnimatedSprite2D" unique_id=1718203572]
+script = ExtResource("1_0bjid")
+sprite_array = Array[SpriteFrames]([ExtResource("2_d3qn6")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=625276647]
+script = ExtResource("3_d40pg")
+audiolist = Array[AudioStream]([ExtResource("4_8qxhf")])
+audio_bus_array = Array[int]([2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

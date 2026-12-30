@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dpvd3b2bieprk"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_0dv60"]
+[ext_resource type="SpriteFrames" uid="uid://cbixwxwj0bycr" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 3.tres" id="2_dmnn1"]
+
+[node name="keep 3" type="AnimatedSprite2D" unique_id=828733594]
+script = ExtResource("1_0dv60")
+next_scene_path = "res://scenes/enemies/wildcard mcvee/player_lose_1.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_dmnn1")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

@@ -276,5 +276,6 @@ animations = [{
 
 [node name="swaps 3" type="AnimatedSprite2D" unique_id=828733594]
 script = ExtResource("1_redvb")
+next_scene_path = "res://scenes/enemies/wildcard mcvee/player_lose_1.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_asds0")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"

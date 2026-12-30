@@ -48,6 +48,7 @@
 [ext_resource type="Texture2D" uid="uid://bl4npi12h861w" path="res://assets/animated cutscene/jailhouse/go directly to jail/GOTOJAILFREEANIM_McJp_23.png" id="46_axv0y"]
 [ext_resource type="Texture2D" uid="uid://ccsj2scfea86n" path="res://assets/animated cutscene/jailhouse/go directly to jail/GOTOJAILFREEANIM_McJp_24.png" id="47_crrcw"]
 [ext_resource type="Texture2D" uid="uid://rrhh471r3ib" path="res://assets/animated cutscene/jailhouse/go directly to jail/GOTOJAILFREEANIM_McJp_25.png" id="48_80nmw"]
+[ext_resource type="AudioStream" uid="uid://c4jc5x61aaqhp" path="res://assets/audio/JUSTIN/SFXTOMSLOOP.ogg" id="49_ht6kq"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_wrvch"]
 animations = [{
@@ -211,3 +212,8 @@ script = ExtResource("1_1072j")
 next_scene_path = "res://scenes/jailhouse/what now jailhouse.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_wrvch"), SubResource("SpriteFrames_qetgx")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1791833990]
+stream = ExtResource("49_ht6kq")
+autoplay = true
+bus = &"Music"

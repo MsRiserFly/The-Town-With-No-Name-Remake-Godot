@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bedlpl5sjq1gk"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_m8x5r"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_ke6jm"]
 [ext_resource type="Texture2D" uid="uid://q2ynrb5vxees" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_1.png" id="2_vd6yo"]
 [ext_resource type="Texture2D" uid="uid://ifbyge5ovpg5" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_2.png" id="3_k0g3w"]
 [ext_resource type="Texture2D" uid="uid://cm17ehrdiigrf" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_3.png" id="4_jln26"]
@@ -31,6 +31,10 @@
 [ext_resource type="Texture2D" uid="uid://fxsf5dvp6uo2" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_28.png" id="29_4a5cw"]
 [ext_resource type="Texture2D" uid="uid://bdsim2q2velnc" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_29.png" id="30_aimir"]
 [ext_resource type="Texture2D" uid="uid://dkta6sm8dl0d7" path="res://assets/animated cutscene/saloon packed folder/rooms packed folder/room 3 last door/smelly anim woman in third room faints/SMELLYANIM_McJp_30.png" id="31_flgcg"]
+[ext_resource type="Script" uid="uid://brdceg25eed26" path="res://scenes/saloon/go upstairs/rooms folder/last door/audio_stream_player_variation_deodor.gd" id="32_vd6yo"]
+[ext_resource type="AudioStream" uid="uid://cfjjiojnh16l4" path="res://assets/audio/voice/SALOON/18S- Deodorant just failed 1.ogg" id="33_ke6jm"]
+[ext_resource type="AudioStream" uid="uid://b6qkqb5g657ns" path="res://assets/audio/voice/SALOON/19S- Deodorant just failed 2.ogg" id="34_6dip8"]
+[ext_resource type="AudioStream" uid="uid://pjcf3468dnpa" path="res://assets/audio/voice/SALOON/20S- Deodorant just failed 3.ogg" id="35_psy8d"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -130,8 +134,14 @@ animations = [{
 "speed": 12.0
 }]
 
-[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=368737674]
-script = ExtResource("1_m8x5r")
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=505455280]
+script = ExtResource("1_ke6jm")
 next_scene_path = "res://scenes/saloon/go upstairs/what now upstairs/what now up stairs.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_qetgx")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2028401407]
+autoplay = true
+bus = &"Voice"
+script = ExtResource("32_vd6yo")
+audio_array_variation = Array[AudioStream]([ExtResource("33_ke6jm"), ExtResource("34_6dip8"), ExtResource("35_psy8d")])

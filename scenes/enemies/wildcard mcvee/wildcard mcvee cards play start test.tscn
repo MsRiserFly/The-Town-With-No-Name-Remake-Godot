@@ -7,29 +7,33 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cj35y"]
 size = Vector2(48.333336, 38.88887)
 
-[node name="wildcard mcvee player dealt card" type="AnimatedSprite2D" unique_id=85241397]
+[node name="wildcard mcvee player dealt card" type="AnimatedSprite2D" unique_id=85241397 node_paths=PackedStringArray("collision1", "collision2")]
 position = Vector2(576, 324)
 scale = Vector2(3.6, 3.2400002)
 sprite_frames = ExtResource("1_skig8")
 autoplay = "default"
 script = ExtResource("2_1uhja")
+collision1 = NodePath("swap tick")
+collision2 = NodePath("keep 3")
 metadata/_custom_type_script = "uid://c5nni5thhfeew"
 
 [node name="swap tick" type="Area2D" parent="." unique_id=1379688008]
 visible = false
 position = Vector2(-128.8889, 74.07406)
 script = ExtResource("3_6u517")
+next_choiced_scene = "uid://d12kxvgx2yifi"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="swap tick" unique_id=1945954727]
 scale = Vector2(1, 0.9999999)
 shape = SubResource("RectangleShape2D_cj35y")
 
-[node name="keep X" type="Area2D" parent="." unique_id=921555505]
+[node name="keep 3" type="Area2D" parent="." unique_id=921555505]
 visible = false
 position = Vector2(-78.333336, 74.074066)
 script = ExtResource("3_6u517")
+next_choiced_scene = "uid://dpvd3b2bieprk"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="keep X" unique_id=638047507]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="keep 3" unique_id=638047507]
 shape = SubResource("RectangleShape2D_cj35y")

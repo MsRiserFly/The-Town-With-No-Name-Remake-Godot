@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cxy0ppvooeeyd"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_5x7tf"]
+[ext_resource type="SpriteFrames" uid="uid://dd1urdickhlxa" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player keeps packed resources/player keeps 8.tres" id="2_nwm16"]
+
+[node name="Keep8" type="AnimatedSprite2D" unique_id=1344547319]
+script = ExtResource("1_5x7tf")
+next_scene_path = "uid://dla2er6weqa5f"
+sprite_array = Array[SpriteFrames]([ExtResource("2_nwm16")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"

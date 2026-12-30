@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bs12pivxc3mkg"]
+
+[ext_resource type="Script" uid="uid://meih08plxxw7" path="res://scenes/saloon/play cards bartender/card start bartender explain/start_card_phase.gd" id="1_2oc71"]
+[ext_resource type="SpriteFrames" uid="uid://c5udce7p0cpxc" path="res://resource/spriteframes/saloon packed scene/lady minigame playing cards/card prepared to be shuffled.tres" id="2_2oc71"]
+[ext_resource type="AudioStream" uid="uid://dyj1g3bbeaoyk" path="res://assets/audio/voice/SALOON/22B- Here's the queen.ogg" id="4_mjhov"]
+
+[node name="StartCardPhase" type="AnimatedSprite2D" unique_id=1325153492]
+script = ExtResource("1_2oc71")
+card_shuffle_array = Array[String](["uid://bgmhin3bg7ja1", "uid://dnht7mvef6a0y", "uid://cbx1evexhqogp"])
+sprite_array = Array[SpriteFrames]([ExtResource("2_2oc71")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1412524856]
+stream = ExtResource("4_mjhov")
+bus = &"Voice"

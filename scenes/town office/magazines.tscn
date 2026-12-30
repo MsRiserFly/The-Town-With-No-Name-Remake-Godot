@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://h754ni25hrvl"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_1r8bu"]
+[ext_resource type="SpriteFrames" uid="uid://c6pe61st7w480" path="res://resource/spriteframes/town office/newspaper 1 evil ebdrunken brawl.tres" id="2_5a4rd"]
+[ext_resource type="SpriteFrames" uid="uid://brwunesu1h1a8" path="res://resource/spriteframes/town office/newspaper 2 evil eb lead gang.tres" id="3_1r8bu"]
+[ext_resource type="SpriteFrames" uid="uid://cy0ruhjmw5poa" path="res://resource/spriteframes/town office/newspaper 3 challenges billy bob.tres" id="4_dbxsu"]
+[ext_resource type="SpriteFrames" uid="uid://c2lvw6rxrf5h3" path="res://resource/spriteframes/town office/newspaper 4 billy bob coming to town.tres" id="5_pveft"]
+[ext_resource type="SpriteFrames" uid="uid://1fsmsebl3x7f" path="res://resource/spriteframes/town office/newspaper mr diablo.tres" id="6_o0l40"]
+[ext_resource type="AudioStream" uid="uid://ctyg3aojngars" path="res://assets/audio/voice/OFFICE/1- Searched the office.ogg" id="7_1r8bu"]
+
+[node name="Magazines" type="AnimatedSprite2D" unique_id=1213586785]
+script = ExtResource("1_1r8bu")
+next_scene_path = "res://scenes/town office/whatnow town office.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_5a4rd"), ExtResource("3_1r8bu"), ExtResource("4_dbxsu"), ExtResource("5_pveft"), ExtResource("6_o0l40")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=632707310]
+stream = ExtResource("7_1r8bu")
+autoplay = true
+bus = &"Voice"

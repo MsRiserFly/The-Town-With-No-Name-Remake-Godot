@@ -16,8 +16,8 @@ func _ready() -> void:
 			pass
 		
 		GlobalVariables.Kill_progression.Wildcard_McVEE:
-			next_choiced_scene = 'res://scenes/church/priest talk church 5.tscn'
+			next_choiced_scene = 'res://scenes/enemies/massive jake/massive jake enterance.tscn'
 		GlobalVariables.Kill_progression.Massive_Jake:
-			next_choiced_scene = 'res://scenes/church/priest talk church 6.tscn'
+			next_choiced_scene = 'res://scenes/enemies/bad bart/bad bart enterance.tscn'
 		GlobalVariables.Kill_progression.Bad_bart:
-			next_choiced_scene = 'res://scenes/church/priest talk church 7.tscn'
+			next_choiced_scene = 'res://scenes/enemies/evil eb/evil eb enterance.tscn'

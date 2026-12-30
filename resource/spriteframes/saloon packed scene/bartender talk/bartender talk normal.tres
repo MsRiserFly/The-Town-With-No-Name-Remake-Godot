@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://bxck5dacbyght"]
+
+[ext_resource type="Texture2D" uid="uid://hh87p7utmha1" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_1.png" id="1_2kwjk"]
+[ext_resource type="Texture2D" uid="uid://dli6elnmekxsh" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_2.png" id="2_q7hya"]
+[ext_resource type="Texture2D" uid="uid://bkytil0w0dqj8" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_3.png" id="3_r5dxx"]
+[ext_resource type="Texture2D" uid="uid://biddb2vdcy0fq" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_4.png" id="4_vl4ky"]
+[ext_resource type="Texture2D" uid="uid://vr3nanyeos84" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_5.png" id="5_rtt7b"]
+[ext_resource type="Texture2D" uid="uid://la2sju4usdb" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_6.png" id="6_wxynv"]
+[ext_resource type="Texture2D" uid="uid://kqurudpqedei" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_7.png" id="7_5ux1u"]
+[ext_resource type="Texture2D" uid="uid://bllarx7uand8a" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_8.png" id="8_regji"]
+[ext_resource type="Texture2D" uid="uid://chc3cotie5x2f" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_9.png" id="9_o5pg8"]
+[ext_resource type="Texture2D" uid="uid://bjeas33bewpf0" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_10.png" id="10_swpak"]
+[ext_resource type="Texture2D" uid="uid://dn8h2vd5ej7kd" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_11.png" id="11_go0uo"]
+[ext_resource type="Texture2D" uid="uid://b6r2e1p3jqh8e" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_12.png" id="12_qecul"]
+[ext_resource type="Texture2D" uid="uid://ce0jn54uh08nq" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_13.png" id="13_g0fpj"]
+[ext_resource type="Texture2D" uid="uid://d4ij2n12hajd" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_14.png" id="14_qjm45"]
+[ext_resource type="Texture2D" uid="uid://c87771kelmbkf" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_15.png" id="15_1tr30"]
+[ext_resource type="Texture2D" uid="uid://tba7gldtu5do" path="res://assets/animated cutscene/saloon packed folder/bartender not shane talk/bartender talk to not shane normal/BARTENDERTALKANIM_McJp_16.png" id="16_vv4id"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_2kwjk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_q7hya")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_r5dxx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_vl4ky")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rtt7b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_wxynv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_5ux1u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_regji")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_o5pg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_swpak")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_go0uo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_qecul")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_g0fpj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_qjm45")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_1tr30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_vv4id")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

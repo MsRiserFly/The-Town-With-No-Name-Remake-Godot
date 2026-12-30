@@ -6,9 +6,11 @@
 
 [node name="player lose 1" type="AnimatedSprite2D" unique_id=649382654]
 script = ExtResource("1_yq14j")
+next_scene_path = "res://scenes/enemies/wildcard mcvee/wildcard phase 2 dealt 8.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_jj5yn")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1287454625]
 stream = ExtResource("2_h11kw")
 autoplay = true
+bus = &"Voice"

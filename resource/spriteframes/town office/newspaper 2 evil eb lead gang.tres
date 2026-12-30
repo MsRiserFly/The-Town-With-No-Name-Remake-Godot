@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://brwunesu1h1a8"]
+
+[ext_resource type="Texture2D" uid="uid://bqsxmw1ntlt1m" path="res://assets/animated cutscene/town office/newspaper 2 evil eb lead gang/GAZETTE2_1.png" id="1_p3ew1"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_p3ew1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_p3ew1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_p3ew1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_p3ew1")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

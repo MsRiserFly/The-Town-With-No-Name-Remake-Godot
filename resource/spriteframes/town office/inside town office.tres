@@ -1,0 +1,138 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://4pa315rgah3j"]
+
+[ext_resource type="Texture2D" uid="uid://cd36ll1ldwwro" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_1.png" id="1_u763d"]
+[ext_resource type="Texture2D" uid="uid://ca8e4u7rgsnj1" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_2.png" id="2_3glw2"]
+[ext_resource type="Texture2D" uid="uid://ccjakf80nuirp" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_3.png" id="3_ih838"]
+[ext_resource type="Texture2D" uid="uid://gkobd5u7hn8e" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_4.png" id="4_mwey2"]
+[ext_resource type="Texture2D" uid="uid://cvucxw8c7gxp0" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_5.png" id="5_7drb5"]
+[ext_resource type="Texture2D" uid="uid://dp84qtovpcoip" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_6.png" id="6_0dpev"]
+[ext_resource type="Texture2D" uid="uid://tml4ryub0ina" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_7.png" id="7_kr6mr"]
+[ext_resource type="Texture2D" uid="uid://mtc6v7r3k50o" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_8.png" id="8_8cw3p"]
+[ext_resource type="Texture2D" uid="uid://bxc0vf8h6sc7l" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_9.png" id="9_4g8p5"]
+[ext_resource type="Texture2D" uid="uid://bf3kbdc7ld8g4" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_10.png" id="10_fpv1w"]
+[ext_resource type="Texture2D" uid="uid://d4cogrq1ngh52" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_11.png" id="11_tpa1k"]
+[ext_resource type="Texture2D" uid="uid://cbxvr62sf31kv" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_12.png" id="12_08by6"]
+[ext_resource type="Texture2D" uid="uid://b0cier8g0g2m" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_13.png" id="13_ja7ng"]
+[ext_resource type="Texture2D" uid="uid://bje17p1pwh8ul" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_14.png" id="14_pr26x"]
+[ext_resource type="Texture2D" uid="uid://dw70xp3dfpgqy" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_15.png" id="15_jg848"]
+[ext_resource type="Texture2D" uid="uid://cjt7jg2nbmn1s" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_16.png" id="16_obmmw"]
+[ext_resource type="Texture2D" uid="uid://cvke7m1bgs7cj" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_17.png" id="17_aysf8"]
+[ext_resource type="Texture2D" uid="uid://v5ibfgw144l0" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_18.png" id="18_mosbn"]
+[ext_resource type="Texture2D" uid="uid://biqluvsb80wq4" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_19.png" id="19_hr02c"]
+[ext_resource type="Texture2D" uid="uid://7esmoif4m86b" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_20.png" id="20_b8i1o"]
+[ext_resource type="Texture2D" uid="uid://y10kb6ll30hu" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_21.png" id="21_ri062"]
+[ext_resource type="Texture2D" uid="uid://b3kjxshoqost5" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_22.png" id="22_lyohr"]
+[ext_resource type="Texture2D" uid="uid://dlx5vuy0k131s" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_23.png" id="23_hh5aq"]
+[ext_resource type="Texture2D" uid="uid://ck21u88156a0t" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_24.png" id="24_hs2dp"]
+[ext_resource type="Texture2D" uid="uid://dljlfnatq4jje" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_25.png" id="25_h78me"]
+[ext_resource type="Texture2D" uid="uid://dnlb6v22b1fnj" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_26.png" id="26_eywaa"]
+[ext_resource type="Texture2D" uid="uid://cw05hjthqpmca" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_27.png" id="27_v0gxy"]
+[ext_resource type="Texture2D" uid="uid://duhbqicxqj3vp" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_28.png" id="28_4whsf"]
+[ext_resource type="Texture2D" uid="uid://cgelyq3v76hrx" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_29.png" id="29_dqj1t"]
+[ext_resource type="Texture2D" uid="uid://duckwueb62ry4" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_30.png" id="30_8i3j5"]
+[ext_resource type="Texture2D" uid="uid://bvt5btfhxl15h" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_31.png" id="31_uc03c"]
+[ext_resource type="Texture2D" uid="uid://jcu66el5dvfd" path="res://assets/animated cutscene/town office/inside town office/INTHEOFFICEANIM_McJp_32.png" id="32_q1s7e"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_u763d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_3glw2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ih838")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_mwey2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7drb5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0dpev")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_kr6mr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8cw3p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4g8p5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fpv1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_tpa1k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_08by6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_ja7ng")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_pr26x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_jg848")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_obmmw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_aysf8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_mosbn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_hr02c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_b8i1o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_ri062")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_lyohr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_hh5aq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_hs2dp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_h78me")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_eywaa")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_v0gxy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_4whsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_dqj1t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_8i3j5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_uc03c")
+}, {
+"duration": 12.0,
+"texture": ExtResource("32_q1s7e")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

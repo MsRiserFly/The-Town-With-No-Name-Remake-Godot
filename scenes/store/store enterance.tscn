@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://m485e2ci0scu"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_7f6i2"]
+[ext_resource type="SpriteFrames" uid="uid://b45rfq1vogrdr" path="res://resource/spriteframes/store/entrance store 1.tres" id="2_ano1u"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="2_mnvlt"]
+[ext_resource type="SpriteFrames" uid="uid://c677qjat0tjln" path="res://resource/spriteframes/store/store entrance 2.tres" id="3_7r5gh"]
+[ext_resource type="AudioStream" uid="uid://byho5vi7jffyy" path="res://assets/audio/voice/SHOP/1- Step right up.ogg" id="5_7r5gh"]
+
+[node name="StoreEnterance" type="AnimatedSprite2D" unique_id=1331661169]
+script = ExtResource("1_7f6i2")
+sprite_array = Array[SpriteFrames]([ExtResource("2_ano1u"), ExtResource("3_7r5gh")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=856456501]
+script = ExtResource("2_mnvlt")
+audiolist = Array[AudioStream]([null, ExtResource("5_7r5gh")])
+audio_bus_array = Array[int]([0, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

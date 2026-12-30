@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dbqms1uglfkpl"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_dn5om"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_8jbph"]
 [ext_resource type="Texture2D" uid="uid://btev4tjhtjv23" path="res://assets/animated cutscene/saloon packed folder/jumping downstairs/FALLINGANIM_McJp_1.png" id="2_8jbph"]
 [ext_resource type="Texture2D" uid="uid://dwrcvei48rpak" path="res://assets/animated cutscene/saloon packed folder/jumping downstairs/FALLINGANIM_McJp_2.png" id="3_ljr27"]
 [ext_resource type="Texture2D" uid="uid://dcjdpp2285pm5" path="res://assets/animated cutscene/saloon packed folder/jumping downstairs/FALLINGANIM_McJp_3.png" id="4_nhk7i"]
@@ -26,6 +26,7 @@
 [ext_resource type="Texture2D" uid="uid://c8gal32djt0ra" path="res://assets/animated cutscene/saloon packed folder/jumping downstairs/FALLINGANIM_McJp_23.png" id="24_s5vo4"]
 [ext_resource type="Texture2D" uid="uid://4uyoefkjvvag" path="res://assets/animated cutscene/saloon packed folder/jumping downstairs/FALLINGANIM_McJp_24.png" id="25_3r2wh"]
 [ext_resource type="Texture2D" uid="uid://oxeru4cqbs0d" path="res://assets/animated cutscene/saloon packed folder/jumping downstairs/FALLINGANIM_McJp_25.png" id="26_ihk10"]
+[ext_resource type="AudioStream" uid="uid://bslqrh0f6voo1" path="res://assets/audio/JUSTIN/SFXDOWNSTAIR1.ogg" id="27_ljr27"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7xanj"]
 animations = [{
@@ -107,11 +108,16 @@ animations = [{
 }],
 "loop": 0,
 "name": &"default",
-"speed": 12.0
+"speed": 8.0
 }]
 
-[node name="JumpDownstairs" type="AnimatedSprite2D" unique_id=906916335]
-script = ExtResource("1_dn5om")
+[node name="JumpDownstairs" type="AnimatedSprite2D" unique_id=1063116388]
+script = ExtResource("1_8jbph")
 next_scene_path = "res://scenes/saloon/what now/what now saloon.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_7xanj")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=803185856]
+stream = ExtResource("27_ljr27")
+autoplay = true
+bus = &"Sfx"

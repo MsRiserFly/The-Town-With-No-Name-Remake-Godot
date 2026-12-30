@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://ck816hnfuye0h"]
+
+[ext_resource type="Script" uid="uid://pdwu1jgy4tfu" path="res://script/custom_classes/animated cutscene 2d sprite array based on previous randomed array/animated cutscene 2d sprite array based on previous randomed array.gd" id="1_qqexi"]
+[ext_resource type="Resource" uid="uid://baw6gxatbfasg" path="res://resource/sprite_array_collection/wildcard mc vee minigame/player keep cards.tres" id="2_cr72t"]
+
+[node name="wildcard_player_keep_card" type="AnimatedSprite2D" unique_id=1510798069]
+script = ExtResource("1_qqexi")
+sprite_array_collection = ExtResource("2_cr72t")
+metadata/_custom_type_script = "uid://pdwu1jgy4tfu"

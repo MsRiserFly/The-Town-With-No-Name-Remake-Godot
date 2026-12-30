@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://x70q8v1gdvyi"
+path="res://.godot/imported/Ive had enough.ogg-c61d29a40380583d0e54ddb00fb3dadf.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/audio/voice/SALOON/Ive had enough.ogg"
+dest_files=["res://.godot/imported/Ive had enough.ogg-c61d29a40380583d0e54ddb00fb3dadf.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

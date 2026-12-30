@@ -1,18 +1,15 @@
 [gd_scene format=3 uid="uid://bgmhin3bg7ja1"]
 
 [ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_nm5u0"]
-[ext_resource type="SpriteFrames" uid="uid://c5udce7p0cpxc" path="res://resource/spriteframes/saloon packed scene/lady minigame playing cards/card prepared to be shuffled.tres" id="2_03q6w"]
 [ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="2_nbra2"]
 [ext_resource type="SpriteFrames" uid="uid://ccahh8627ren0" path="res://resource/spriteframes/saloon packed scene/lady minigame playing cards/card shuffle 1.tres" id="3_03q6w"]
-[ext_resource type="AudioStream" uid="uid://dyj1g3bbeaoyk" path="res://assets/audio/voice/SALOON/22B- Here's the queen.ogg" id="3_nbra2"]
 
 [node name="card shuffle 1" type="AnimatedSprite2D" unique_id=389608661]
 script = ExtResource("1_nm5u0")
-sprite_array = Array[SpriteFrames]([ExtResource("2_03q6w"), ExtResource("3_03q6w")])
+next_scene_path = "uid://b45gb16xquwfg"
+sprite_array = Array[SpriteFrames]([ExtResource("3_03q6w")])
 metadata/_custom_type_script = "uid://c65w2p23n8gdc"
 
 [node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=623909927]
 script = ExtResource("2_nbra2")
-audiolist = Array[AudioStream]([ExtResource("3_nbra2")])
-audio_bus_array = Array[int]([2])
 metadata/_custom_type_script = "uid://bxpbvjox2wptc"

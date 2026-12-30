@@ -121,6 +121,7 @@ animations = [{
 
 [node name="EnteranceTrainstation" type="AnimatedSprite2D" unique_id=831254707]
 script = ExtResource("1_lj7ba")
+next_scene_path = "res://scenes/trainstation/what now station.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_rlitw")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 

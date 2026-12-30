@@ -1,0 +1,50 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://nasvjp1vw0va"]
+
+[ext_resource type="Texture2D" uid="uid://kxbdyympk5ee" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_01.png" id="1_g2r4t"]
+[ext_resource type="Texture2D" uid="uid://d4h1x1o00jbxl" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_02.png" id="2_mokih"]
+[ext_resource type="Texture2D" uid="uid://c5yfm0c8s107t" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_03.png" id="3_bcwvh"]
+[ext_resource type="Texture2D" uid="uid://b83q2on4k5jfo" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_04.png" id="4_v7bfr"]
+[ext_resource type="Texture2D" uid="uid://cd5gqyrqqkr35" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_05.png" id="5_xg6le"]
+[ext_resource type="Texture2D" uid="uid://dsup6b2u1evd4" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_06.png" id="6_uixsf"]
+[ext_resource type="Texture2D" uid="uid://pdqfb3q673on" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_07.png" id="7_wdrid"]
+[ext_resource type="Texture2D" uid="uid://dt0likkxcmuu1" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_08.png" id="8_u3tdq"]
+[ext_resource type="Texture2D" uid="uid://b6qbk17k4afom" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_09.png" id="9_pmvk3"]
+[ext_resource type="Texture2D" uid="uid://bwa25q0xckjff" path="res://assets/animated cutscene/evil/evil eb/FMTALK2EBANIM/FMTALK2EBANIM_10.png" id="10_4ry6r"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_g2r4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_mokih")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_bcwvh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_v7bfr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xg6le")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_uixsf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_wdrid")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_u3tdq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_pmvk3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_4ry6r")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

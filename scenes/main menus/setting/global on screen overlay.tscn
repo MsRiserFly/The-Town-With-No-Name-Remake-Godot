@@ -5,7 +5,6 @@
 [node name="CanvasLayer" type="CanvasLayer" unique_id=34432972]
 process_mode = 3
 layer = 5
-visible = false
 script = ExtResource("1_o3t3i")
 
 [node name="Control" type="Control" parent="." unique_id=1219738404]
@@ -31,5 +30,10 @@ text = "Setting"
 layout_mode = 2
 text = "main menu"
 
+[node name="save" type="Button" parent="Control/HBoxContainer" unique_id=269409817]
+layout_mode = 2
+text = "save"
+
 [connection signal="pressed" from="Control/HBoxContainer/setting" to="." method="_on_setting_pressed"]
 [connection signal="pressed" from="Control/HBoxContainer/main menu" to="." method="_on_main_menu_pressed"]
+[connection signal="pressed" from="Control/HBoxContainer/save" to="." method="_on_save_current_scene_pressed"]

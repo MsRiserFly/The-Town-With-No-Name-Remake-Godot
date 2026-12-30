@@ -1,6 +1,6 @@
 extends CanvasLayer
 
-var saved_setting:SaveSetting = SaveSetting.new()
+var saved_setting:SaveSetting
 var saved_setting_path := "user://saved_setting.tres"
 
 @onready var master_h_slider: HSlider = %'master HSlider'
@@ -12,8 +12,9 @@ var saved_setting_path := "user://saved_setting.tres"
 @onready var version_option_button: OptionButton = $'Control/MarginContainer/AspectRatioContainer/PanelContainer/VBoxContainer/VSplitContainer/MarginContainer2/VBoxContainer/HBoxContainer2/Version OptionButton'
 
 func _on_button_pressed() -> void:
-	await call_deferred('save_setting')
-	await call_deferred('set_audio_values')
+	save_setting()
+	#await call_deferred('set_audio_values')
+	set_audio_values()
 	call_deferred('queue_free')
 	
 
@@ -51,7 +52,8 @@ func load_saved_setting_func():
 	if ResourceLoader.exists(saved_setting_path):
 		saved_setting = ResourceLoader.load(saved_setting_path)
 	else:
-		saved_setting = ResourceLoader.load('res://resource/misc/default save/default_saved_settings.tres')
+		#saved_setting = ResourceLoader.load('res://resource/misc/default save/default_saved_settings.tres')
+		saved_setting = SaveSetting.new()
 	
 	master_h_slider.value =  saved_setting.master_volume 
 
@@ -67,3 +69,13 @@ func load_saved_setting_func():
 
 func _exit_tree() -> void:
 	get_tree().paused = false
+
+
+func _on_reset_to_default_pressed() -> void:
+	saved_setting = SaveSetting.new()
+	ResourceSaver.save(saved_setting,saved_setting_path)
+	var duplicated_node : Node = duplicate()
+	get_parent().add_child(duplicated_node)
+	call_deferred('queue_free')
+	get_tree().paused = true
+	

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cpm3iirrwiuw"]
+
+[ext_resource type="Script" uid="uid://1dg52mtq3qie" path="res://script/custom_classes/audio stream player multi version/audio_stream_player multi version.gd" id="1_2p58a"]
+[ext_resource type="AudioStream" uid="uid://d4mnqfc52lr4w" path="res://assets/audio/music/chapter 0 intro/TTWNNTHEME og.ogg" id="2_25ueg"]
+[ext_resource type="AudioStream" uid="uid://bs0ew2okf31w" path="res://assets/audio/TOWN/TTWNPK.ogg" id="3_05mp8"]
+
+[node name="IntroSong" type="AudioStreamPlayer" unique_id=650055192]
+autoplay = true
+bus = &"Music"
+script = ExtResource("1_2p58a")
+audio_amiga_version = ExtResource("2_25ueg")
+audio_dos_version = ExtResource("3_05mp8")
+metadata/_custom_type_script = "uid://1dg52mtq3qie"

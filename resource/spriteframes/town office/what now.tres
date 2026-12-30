@@ -1,0 +1,14 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://br8m72cv2u378"]
+
+[ext_resource type="Texture2D" uid="uid://c20bckxor63un" path="res://assets/animated cutscene/town office/what now/WHATNOW_007_McJp.png" id="1_sumyp"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_sumyp")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]

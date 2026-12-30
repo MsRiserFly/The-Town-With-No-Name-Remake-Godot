@@ -184,4 +184,9 @@ size_flags_horizontal = 3
 text = "Dos Version Includes NSFW Moaning, upon interacting with the lady upstairs, 18+ Alert"
 autowrap_mode = 3
 
+[node name="reset to default" type="Button" parent="Control/MarginContainer/AspectRatioContainer/PanelContainer/VBoxContainer/VSplitContainer/MarginContainer2/VBoxContainer" unique_id=1187909409]
+layout_mode = 2
+text = "Reset to default"
+
 [connection signal="pressed" from="Control/MarginContainer/AspectRatioContainer/PanelContainer/VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/AspectRatioContainer/PanelContainer/VBoxContainer/VSplitContainer/MarginContainer2/VBoxContainer/reset to default" to="." method="_on_reset_to_default_pressed"]

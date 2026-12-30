@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://byxrsy7mj34mv"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_47vji"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_wm27x"]
 [ext_resource type="SpriteFrames" uid="uid://b8ieam2hxq0tx" path="res://resource/spriteframes/outside/meanwhile/meanwhile.tres" id="2_4b3gk"]
 [ext_resource type="Texture2D" uid="uid://c6k0v61dvsvjf" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_1.png" id="3_k3cu0"]
 [ext_resource type="Texture2D" uid="uid://xv5mu1e5hw0v" path="res://assets/animated cutscene/evil/crafty clint mike/mike outside/MIKEOUTSIDEANIM_McJp_2.png" id="4_8sk0k"]
@@ -31,7 +31,6 @@
 [ext_resource type="SpriteFrames" uid="uid://dphcjswdvse1x" path="res://resource/spriteframes/outside/back in town/back in town.tres" id="29_h2sdn"]
 [ext_resource type="SpriteFrames" uid="uid://b035s0a1mo5p1" path="res://resource/spriteframes/outside/vulture sens telegraph.tres" id="30_awulp"]
 [ext_resource type="Texture2D" uid="uid://cgmtmu01kiaco" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_1.png" id="31_kbaek"]
-[ext_resource type="Script" uid="uid://x7hm4rguj4vk" path="res://script/list of audios/list_of_audios.gd" id="31_xymgs"]
 [ext_resource type="Texture2D" uid="uid://dq1n0vkgnm6hn" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_2.png" id="32_4v4ry"]
 [ext_resource type="Texture2D" uid="uid://bgnlmqgwiogi7" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_3.png" id="33_nj1ox"]
 [ext_resource type="Texture2D" uid="uid://6ufoq36qabe2" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_4.png" id="34_wm27x"]
@@ -63,6 +62,12 @@
 [ext_resource type="Texture2D" uid="uid://bg8y2srrj17g" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_30.png" id="60_664c2"]
 [ext_resource type="Texture2D" uid="uid://dj60selv0avws" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_31.png" id="61_jxq6k"]
 [ext_resource type="Texture2D" uid="uid://c4uqm7om0vg7r" path="res://assets/animated cutscene/evil/crafty clint mike/mike telegraph/MIKETELEANIM_McJp_32.png" id="62_fvbla"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="63_p01jv"]
+[ext_resource type="AudioStream" uid="uid://dnw6jam704jum" path="res://assets/audio/voice/OTHER/Meanwhile.ogg" id="64_vadbp"]
+[ext_resource type="AudioStream" uid="uid://dehhahde3mvte" path="res://assets/audio/TOWN/MORSEPK.ogg" id="65_377ir"]
+[ext_resource type="AudioStream" uid="uid://blydty62gc3hg" path="res://assets/audio/JUSTIN/CREEPY.ogg" id="65_vadbp"]
+[ext_resource type="AudioStream" uid="uid://bu106px62tnmb" path="res://assets/audio/voice/OTHER/Telegram.ogg" id="66_vjmse"]
+[ext_resource type="AudioStream" uid="uid://p050lf2jfqba" path="res://assets/audio/voice/OTHER/Back in town.ogg" id="67_p01jv"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_qetgx"]
 animations = [{
@@ -254,12 +259,14 @@ animations = [{
 "speed": 12.0
 }]
 
-[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1834392364]
-script = ExtResource("1_47vji")
+[node name="AnimatedCutsceneSprite2D_sprite_array" type="AnimatedSprite2D" unique_id=1556082246]
+script = ExtResource("1_wm27x")
 next_scene_path = "res://scenes/enemies/crafty clint mike/crafty clint fight.tscn"
 sprite_array = Array[SpriteFrames]([ExtResource("2_4b3gk"), SubResource("SpriteFrames_qetgx"), ExtResource("29_h2sdn"), ExtResource("30_awulp"), SubResource("SpriteFrames_47vji")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
 
-[node name="AudioQueue_Array" type="Node" parent="." unique_id=1878281380]
-script = ExtResource("31_xymgs")
-metadata/_custom_type_script = "uid://x7hm4rguj4vk"
+[node name="AudioQueue_Array" type="Node" parent="." unique_id=1726520584]
+script = ExtResource("63_p01jv")
+audiolist = Array[AudioStream]([ExtResource("64_vadbp"), ExtResource("65_vadbp"), ExtResource("67_p01jv"), ExtResource("65_377ir"), ExtResource("66_vjmse")])
+audio_bus_array = Array[int]([2, 0, 2, 0, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

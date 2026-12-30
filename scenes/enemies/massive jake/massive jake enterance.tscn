@@ -1,14 +1,16 @@
 [gd_scene format=3 uid="uid://7ckhsguydkg8"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_bj623"]
 [ext_resource type="Texture2D" uid="uid://rm25ypfy8hvl" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_1.png" id="1_ks1d3"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_u4wdt"]
 [ext_resource type="Texture2D" uid="uid://cg54n5dm2g0a0" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_2.png" id="2_dsdns"]
 [ext_resource type="Texture2D" uid="uid://d3gjk5mhf7u0u" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_3.png" id="3_8701x"]
 [ext_resource type="Texture2D" uid="uid://c1yu2b7xbemrm" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_4.png" id="4_u4wdt"]
 [ext_resource type="Texture2D" uid="uid://l238kndshj36" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_5.png" id="5_arlt7"]
 [ext_resource type="Texture2D" uid="uid://ykcqquho5fod" path="res://assets/animated cutscene/evil/massive jake chaz/chaz talk/CHAZTALKANIM_McJp_6.png" id="6_t3rtu"]
-[ext_resource type="SpriteFrames" uid="uid://d4lyag5r2cgr3" path="res://resource/spriteframes/enemies/massive jake/massive jake talk.tres" id="8_xe5uu"]
+[ext_resource type="SpriteFrames" uid="uid://b3m1kfwukqlo8" path="res://resource/spriteframes/outside/sherif explain to notshane.tres" id="9_arlt7"]
 [ext_resource type="AudioStream" uid="uid://b0c1vpvfvr4y8" path="res://assets/audio/voice/MASSIVE JAKE/1- Killed Craft Clint.ogg" id="9_dsdns"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="10_u4wdt"]
+[ext_resource type="AudioStream" uid="uid://c8dn5x5hhe3ba" path="res://assets/audio/voice/OTHER/Take ten paces.ogg" id="11_arlt7"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_ounq2"]
 animations = [{
@@ -105,15 +107,18 @@ animations = [{
 }],
 "loop": 0,
 "name": &"default",
-"speed": 5.0
+"speed": 12.0
 }]
 
-[node name="MassiveJakeEnterance" type="AnimatedSprite2D" unique_id=1943635212]
-sprite_frames = SubResource("SpriteFrames_ounq2")
-script = ExtResource("1_bj623")
-sprite_array = Array[SpriteFrames]([ExtResource("8_xe5uu")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+[node name="MassiveJakeEnterance" type="AnimatedSprite2D" unique_id=393735598]
+script = ExtResource("1_u4wdt")
+next_scene_path = "uid://nqt7rt8p3j5c"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ounq2"), ExtResource("9_arlt7")])
+sprite_loop_array = Array[bool]([true])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1821226041]
-stream = ExtResource("9_dsdns")
-autoplay = true
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=561295443]
+script = ExtResource("10_u4wdt")
+audiolist = Array[AudioStream]([ExtResource("9_dsdns"), ExtResource("11_arlt7")])
+audio_bus_array = Array[int]([2, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

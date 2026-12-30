@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://cy0ruhjmw5poa"]
+
+[ext_resource type="Texture2D" uid="uid://cgexh3wjl0jaj" path="res://assets/animated cutscene/town office/newspaper 3 challenges billy bob/GAZETTE3.png" id="1_62eto"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_62eto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_62eto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_62eto")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_62eto")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

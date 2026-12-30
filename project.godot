@@ -36,17 +36,6 @@ window/ios/allow_high_refresh_rate=false
 
 import/use_multiple_threads=false
 
-[importer_defaults]
-
-texture={
-&"compress/hdr_compression": 0,
-&"compress/mode": 2,
-&"compress/normal_map": 2,
-&"detect_3d/compress_to": 0,
-&"process/fix_alpha_border": false,
-&"roughness/mode": 1
-}
-
 [input]
 
 ui_accept={

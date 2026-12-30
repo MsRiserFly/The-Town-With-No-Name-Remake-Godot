@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://c6pe61st7w480"]
+
+[ext_resource type="Texture2D" uid="uid://b1bhoq0fn05t" path="res://assets/animated cutscene/town office/newspaper 1 evil ebdrunken brawl/GAZETTE1_McJp_1.png" id="1_vwvyp"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_vwvyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_vwvyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_vwvyp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_vwvyp")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://di4c878h060cm"]
+
+[ext_resource type="Script" uid="uid://ctx226wmrcg1v" path="res://scenes/enemies/bad bart/bad_bart_dies.gd" id="1_cpwno"]
+[ext_resource type="Texture2D" uid="uid://cpl1e8ssygdnp" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_1.png" id="2_cpwno"]
+[ext_resource type="Texture2D" uid="uid://cehd57nrd3kmx" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_2.png" id="3_0hv2f"]
+[ext_resource type="Texture2D" uid="uid://dqksjhhw3bjgg" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_3.png" id="4_ekk4u"]
+[ext_resource type="Texture2D" uid="uid://dqx24bruxr83" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_4.png" id="5_gdatg"]
+[ext_resource type="Texture2D" uid="uid://blhcrwi07g60q" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_5.png" id="6_amqrj"]
+[ext_resource type="Texture2D" uid="uid://30ul6wyv7wro" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_6.png" id="7_86xm1"]
+[ext_resource type="Texture2D" uid="uid://c1ropcu1ddjff" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_7.png" id="8_dtiei"]
+[ext_resource type="Texture2D" uid="uid://cvmcsus0uhb0v" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_8.png" id="9_cjihb"]
+[ext_resource type="Texture2D" uid="uid://cro7q2ejdpdfy" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_9.png" id="10_gkt2i"]
+[ext_resource type="Texture2D" uid="uid://cu0upkeqhs7s2" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_10.png" id="11_slj7k"]
+[ext_resource type="Texture2D" uid="uid://dfwomw4mfeo25" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_11.png" id="12_lcaka"]
+[ext_resource type="Texture2D" uid="uid://d3d45w5cjaxqs" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_12.png" id="13_qgo18"]
+[ext_resource type="Texture2D" uid="uid://brjldw2h6vser" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_13.png" id="14_hc5w8"]
+[ext_resource type="Texture2D" uid="uid://dgbhmy6lhvcjh" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_14.png" id="15_x2i6c"]
+[ext_resource type="Texture2D" uid="uid://biqk614m77qpt" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_15.png" id="16_o2on1"]
+[ext_resource type="Texture2D" uid="uid://cb1oewixttfh0" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_16.png" id="17_247x3"]
+[ext_resource type="Texture2D" uid="uid://ddx87c88qe1x8" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_17.png" id="18_ufikm"]
+[ext_resource type="Texture2D" uid="uid://ocykn0eemrm1" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_18.png" id="19_6l5o0"]
+[ext_resource type="Texture2D" uid="uid://b3bb63307yd7d" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_19.png" id="20_e1m66"]
+[ext_resource type="Texture2D" uid="uid://ba32a8y2s0418" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_20.png" id="21_rlimb"]
+[ext_resource type="Texture2D" uid="uid://dpj8tl30ugfpv" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_21.png" id="22_ijvvl"]
+[ext_resource type="Texture2D" uid="uid://cey0hkbvkdft2" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_22.png" id="23_tgxnf"]
+[ext_resource type="Texture2D" uid="uid://bmpo0a3xxtlto" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_23.png" id="24_fxfgd"]
+[ext_resource type="Texture2D" uid="uid://m13klog0cy86" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_24.png" id="25_ugkdu"]
+[ext_resource type="Texture2D" uid="uid://dnhepyto2l1td" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_25.png" id="26_va21o"]
+[ext_resource type="Texture2D" uid="uid://dhuflg8tfiant" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_26.png" id="27_v6h0a"]
+[ext_resource type="Texture2D" uid="uid://dy7801kjiha7e" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_27.png" id="28_b1tf2"]
+[ext_resource type="Texture2D" uid="uid://dr31gxxnwvw5l" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_28.png" id="29_wbaua"]
+[ext_resource type="Texture2D" uid="uid://dypkm3u5gj8gl" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_29.png" id="30_o4b3c"]
+[ext_resource type="Texture2D" uid="uid://dlqt03kckp421" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_30.png" id="31_n5y4e"]
+[ext_resource type="Texture2D" uid="uid://cjh3wbu48a1jo" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_31.png" id="32_hgbpm"]
+[ext_resource type="Texture2D" uid="uid://dpj7s5h6yr653" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_32.png" id="33_0pi48"]
+[ext_resource type="Texture2D" uid="uid://d2fpaajss4yoe" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_33.png" id="34_a4oiu"]
+[ext_resource type="Texture2D" uid="uid://bp23bvsji45j4" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_34.png" id="35_f4pwc"]
+[ext_resource type="Texture2D" uid="uid://dhn4xesfml20b" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_35.png" id="36_gykjq"]
+[ext_resource type="Texture2D" uid="uid://cxs48ngarykk0" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_36.png" id="37_yfynu"]
+[ext_resource type="Texture2D" uid="uid://b8cffayk0f21d" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_37.png" id="38_sy5x2"]
+[ext_resource type="Texture2D" uid="uid://gdn4dlsx0byi" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_38.png" id="39_aoy6s"]
+[ext_resource type="Texture2D" uid="uid://bp6tanpj742yb" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_39.png" id="40_nlbff"]
+[ext_resource type="Texture2D" uid="uid://hod6ejg3tjq6" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_40.png" id="41_8vkmn"]
+[ext_resource type="Texture2D" uid="uid://bo3dxujlqebg4" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_41.png" id="42_tt3cn"]
+[ext_resource type="Texture2D" uid="uid://bmgfnhv01nvys" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_42.png" id="43_2hwqc"]
+[ext_resource type="Texture2D" uid="uid://o670aymh4lpc" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_43.png" id="44_hbcbm"]
+[ext_resource type="Texture2D" uid="uid://dksv8xkmfl0dn" path="res://assets/animated cutscene/evil/bad bart/bad bart death/BAZDIEANIM_McJp_44.png" id="45_1un5x"]
+[ext_resource type="AudioStream" uid="uid://lwfbjlsd4utj" path="res://assets/audio/voice/BAD BART/2- Oh please no not this at all.ogg" id="46_m27qc"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_f8s7h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_cpwno")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_0hv2f")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ekk4u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_gdatg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_amqrj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_86xm1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_dtiei")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_cjihb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_gkt2i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_slj7k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_lcaka")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_qgo18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_hc5w8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_x2i6c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_o2on1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_247x3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_ufikm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_6l5o0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_e1m66")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_rlimb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_ijvvl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_tgxnf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_fxfgd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_ugkdu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_va21o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_v6h0a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_b1tf2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_wbaua")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_o4b3c")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_n5y4e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_hgbpm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_0pi48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_a4oiu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_f4pwc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_gykjq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_yfynu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_sy5x2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_aoy6s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_nlbff")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_8vkmn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_tt3cn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_2hwqc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_hbcbm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1un5x")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="BadBartDies" type="AnimatedSprite2D" unique_id=1635618850]
+script = ExtResource("1_cpwno")
+next_scene_path = "uid://d2eutiaigki4w"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_f8s7h")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1218748075]
+stream = ExtResource("46_m27qc")
+autoplay = true
+bus = &"Voice"

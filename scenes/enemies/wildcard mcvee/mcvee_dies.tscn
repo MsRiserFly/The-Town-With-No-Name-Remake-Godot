@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://63h6qcjionxv"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_t4ta7"]
+[ext_resource type="Script" uid="uid://b4lo4gyw7pwej" path="res://scenes/enemies/wildcard mcvee/mcvee_dies.gd" id="1_t4ta7"]
 [ext_resource type="Texture2D" uid="uid://bf36vk6las1np" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_1.png" id="2_ufh4t"]
 [ext_resource type="Texture2D" uid="uid://ce7l6d3cdm7yl" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_2.png" id="3_rtaq2"]
 [ext_resource type="Texture2D" uid="uid://bhwdl0cisd7pr" path="res://assets/animated cutscene/evil/wild card mcvee/mcvee dies/MCVDEPARTANIM_McJp_3.png" id="4_ia8mb"]
@@ -177,6 +177,7 @@ animations = [{
 
 [node name="mcvee dies" type="AnimatedSprite2D" unique_id=558440844]
 script = ExtResource("1_t4ta7")
+next_scene_path = "res://scenes/outside/lvc/do you have the right time old man.tscn"
 sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_bf0d4")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 

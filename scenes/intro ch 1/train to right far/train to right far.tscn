@@ -4,7 +4,8 @@
 [ext_resource type="SpriteFrames" uid="uid://dl54v5hl7flqo" path="res://resource/spriteframes/intro ch1/train to right far.tres" id="2_mg7pe"]
 [ext_resource type="SpriteFrames" uid="uid://cec4kna2uloae" path="res://resource/spriteframes/intro ch1/train_inside_pov.tres" id="3_dch8b"]
 [ext_resource type="SpriteFrames" uid="uid://nd2t2ubftvuw" path="res://resource/spriteframes/intro ch1/train_rotation_view.tres" id="4_13kvq"]
-[ext_resource type="Script" uid="uid://3mto13ebtdlb" path="res://scenes/intro ch 1/train to right far/audio_stream_player begin game.gd" id="5_mg7pe"]
+[ext_resource type="PackedScene" uid="uid://cpm3iirrwiuw" path="res://scenes/intro ch 1/intro song.tscn" id="5_mg7pe"]
+[ext_resource type="Script" uid="uid://cx8x4jnckimib" path="res://scenes/intro ch 1/intro_song.gd" id="6_dch8b"]
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" unique_id=576153690]
 autoplay = "default"
@@ -12,6 +13,5 @@ script = ExtResource("1_qpu4c")
 sprite_array = Array[SpriteFrames]([ExtResource("2_mg7pe"), ExtResource("3_dch8b"), ExtResource("4_13kvq")])
 metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=512394094]
-bus = &"Music"
-script = ExtResource("5_mg7pe")
+[node name="IntroSong" parent="." unique_id=650055192 instance=ExtResource("5_mg7pe")]
+script = ExtResource("6_dch8b")

@@ -8,11 +8,7 @@ var saved_setting_path := "user://saved_setting.tres"
 func _ready() -> void:
 	var saved_setting : SaveSetting
 	if ResourceLoader.exists(saved_setting_path, "SaveSetting"):
-		if saved_setting is SaveSetting:
-			saved_setting = ResourceLoader.load(saved_setting_path, "SaveSetting")
-		else:
-			saved_setting = SaveSetting.new()
-			ResourceSaver.save(saved_setting,saved_setting_path)
+		saved_setting = ResourceLoader.load(saved_setting_path, "SaveSetting")
 	else:
 		saved_setting = SaveSetting.new()
 		ResourceSaver.save(saved_setting,saved_setting_path)

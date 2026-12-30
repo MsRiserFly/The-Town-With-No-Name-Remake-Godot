@@ -1,12 +1,11 @@
 [gd_scene format=3 uid="uid://c4ay16rd3li2k"]
 
-[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_yv1dh"]
+[ext_resource type="Script" uid="uid://bs2pjbquulkcq" path="res://scenes/saloon/play cards bartender/card picked left middle right/card_picked_left.gd" id="1_ph8ic"]
 [ext_resource type="SpriteFrames" uid="uid://dcy7hlawirjku" path="res://resource/spriteframes/saloon packed scene/lady minigame playing cards/queen is lifted from left.tres" id="2_ph8ic"]
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_eujwh"]
-
 [node name="CardPickedLeft" type="AnimatedSprite2D" unique_id=924837010]
-sprite_frames = SubResource("SpriteFrames_eujwh")
-script = ExtResource("1_yv1dh")
+script = ExtResource("1_ph8ic")
+next_selected_scene = "uid://dewymliltj73x"
+next_scene_path = "uid://hv826lm3svtv"
 sprite_array = Array[SpriteFrames]([ExtResource("2_ph8ic")])
 metadata/_custom_type_script = "uid://c65w2p23n8gdc"

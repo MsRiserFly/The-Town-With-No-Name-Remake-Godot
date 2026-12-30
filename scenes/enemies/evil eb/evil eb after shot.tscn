@@ -1,0 +1,327 @@
+[gd_scene format=3 uid="uid://b65nintp000l4"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_2a5m2"]
+[ext_resource type="Texture2D" uid="uid://cna78i61ty7it" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_1.png" id="2_wfc6u"]
+[ext_resource type="Texture2D" uid="uid://bc7h65t8qjxxq" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_2.png" id="3_n6tns"]
+[ext_resource type="Texture2D" uid="uid://b36godddvvlxp" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_3.png" id="4_huxou"]
+[ext_resource type="Texture2D" uid="uid://c1vmclgk6cp3j" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_4.png" id="5_6cfx4"]
+[ext_resource type="Texture2D" uid="uid://bh2io7txv1506" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_5.png" id="6_oejrv"]
+[ext_resource type="Texture2D" uid="uid://dkqpuwru6vnbd" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_6.png" id="7_titfk"]
+[ext_resource type="Texture2D" uid="uid://dvppm3yt0f285" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_7.png" id="8_ubwml"]
+[ext_resource type="Texture2D" uid="uid://jn0wjnjore5l" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_8.png" id="9_rsde5"]
+[ext_resource type="Texture2D" uid="uid://c06jaqf5fejkf" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_9.png" id="10_ipijx"]
+[ext_resource type="Texture2D" uid="uid://cuekhnbwk2q7e" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_10.png" id="11_y1uvs"]
+[ext_resource type="Texture2D" uid="uid://ccbkq7ped0tc7" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_11.png" id="12_g8tgv"]
+[ext_resource type="Texture2D" uid="uid://b44sw27khg4c7" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_12.png" id="13_cgvpp"]
+[ext_resource type="Texture2D" uid="uid://dbql21n87i8yg" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_13.png" id="14_ukf16"]
+[ext_resource type="Texture2D" uid="uid://c2w1dfedbnk3d" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_14.png" id="15_d50m4"]
+[ext_resource type="Texture2D" uid="uid://ywto4e70w1jp" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_15.png" id="16_48bmt"]
+[ext_resource type="Texture2D" uid="uid://cqmtfwkmo0h2r" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_16.png" id="17_5qrha"]
+[ext_resource type="Texture2D" uid="uid://bcl50bcqkdi4g" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_17.png" id="18_iq8ui"]
+[ext_resource type="Texture2D" uid="uid://b4iav1yri5s8c" path="res://assets/animated cutscene/evil/evil eb/evil hat off/EBHATOFFANIM_McJp_18.png" id="19_o015c"]
+[ext_resource type="Texture2D" uid="uid://s5c0pamp3hia" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_1.png" id="20_3nbrd"]
+[ext_resource type="Texture2D" uid="uid://wux0kq68i27r" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_2.png" id="21_fu0xb"]
+[ext_resource type="Texture2D" uid="uid://ddj7qcj08s8kb" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_3.png" id="22_7s2va"]
+[ext_resource type="Texture2D" uid="uid://b2klbqsgxb0to" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_4.png" id="23_f0xqp"]
+[ext_resource type="Texture2D" uid="uid://b6ece2i103me7" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_5.png" id="24_jtey1"]
+[ext_resource type="Texture2D" uid="uid://dj563elm04urf" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_6.png" id="25_yoe82"]
+[ext_resource type="Texture2D" uid="uid://bog4w14qdij2r" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_7.png" id="26_auffh"]
+[ext_resource type="Texture2D" uid="uid://dqbe60c1k43ko" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_8.png" id="27_v8ekf"]
+[ext_resource type="Texture2D" uid="uid://ueoqcy4qdhpp" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_9.png" id="28_rp24j"]
+[ext_resource type="Texture2D" uid="uid://bcouu3lrqr7o7" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_10.png" id="29_rucqb"]
+[ext_resource type="Texture2D" uid="uid://dj23iva3xspqw" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_11.png" id="30_pggcu"]
+[ext_resource type="Texture2D" uid="uid://baybxex2yfo23" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_12.png" id="31_fiie8"]
+[ext_resource type="Texture2D" uid="uid://oplnt8wnh80y" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_13.png" id="32_2i6j4"]
+[ext_resource type="Texture2D" uid="uid://g48g7r2daqst" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_14.png" id="33_gulfv"]
+[ext_resource type="Texture2D" uid="uid://dbxydtx31njan" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_15.png" id="34_xl5qc"]
+[ext_resource type="Texture2D" uid="uid://bclqma1grlrj3" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_16.png" id="35_3bf3b"]
+[ext_resource type="Texture2D" uid="uid://cb8y6rx0nnod5" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_17.png" id="36_mchmm"]
+[ext_resource type="Texture2D" uid="uid://jjjunnaxtath" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_18.png" id="37_bnd22"]
+[ext_resource type="Texture2D" uid="uid://b6dl3p0gnm06m" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_19.png" id="38_hoilw"]
+[ext_resource type="Texture2D" uid="uid://bcd6qvvv1bnt4" path="res://assets/animated cutscene/evil/evil eb/evil turn back/EBTURNBACKANIM_McJp_20.png" id="39_geksy"]
+[ext_resource type="SpriteFrames" uid="uid://nasvjp1vw0va" path="res://resource/spriteframes/enemies/evil eb/fm talk to eb.tres" id="40_bcf0m"]
+[ext_resource type="SpriteFrames" uid="uid://dxrce5msw7dmn" path="res://resource/spriteframes/enemies/evil eb/eb talk no hat.tres" id="41_s7epk"]
+[ext_resource type="Texture2D" uid="uid://bopquygjb5kb3" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_1.png" id="49_anx8e"]
+[ext_resource type="Texture2D" uid="uid://3j1gt5mg57em" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_2.png" id="50_yqobq"]
+[ext_resource type="Texture2D" uid="uid://eaduvnvp6yoy" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_3.png" id="51_l1xwj"]
+[ext_resource type="Texture2D" uid="uid://bjykur1beu5nh" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_4.png" id="52_85utg"]
+[ext_resource type="Texture2D" uid="uid://caqg6qgxpit2q" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_5.png" id="53_bvg7s"]
+[ext_resource type="Texture2D" uid="uid://rjacdyoelflp" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_6.png" id="54_pgxnk"]
+[ext_resource type="Texture2D" uid="uid://bni7nk503mc77" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_7.png" id="55_4sosi"]
+[ext_resource type="Texture2D" uid="uid://du36whx8icw6x" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_8.png" id="56_h3yml"]
+[ext_resource type="Texture2D" uid="uid://dn3orqj22a8yq" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_9.png" id="57_g16ds"]
+[ext_resource type="Texture2D" uid="uid://bsxooqgvv8rpr" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_10.png" id="58_d66nd"]
+[ext_resource type="Texture2D" uid="uid://dbruonqga5mtb" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_11.png" id="59_pd01e"]
+[ext_resource type="Texture2D" uid="uid://bk40kkml00rc6" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_12.png" id="60_8v4ba"]
+[ext_resource type="Texture2D" uid="uid://dw2bgvqvh6kdu" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_13.png" id="61_ks8v6"]
+[ext_resource type="Texture2D" uid="uid://c7nlfhkesndwj" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_14.png" id="62_18c0k"]
+[ext_resource type="Texture2D" uid="uid://b2gk6660qm8kr" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_15.png" id="63_p158a"]
+[ext_resource type="Texture2D" uid="uid://ce1p2kyeoccwa" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_16.png" id="64_l7ewu"]
+[ext_resource type="Texture2D" uid="uid://c4q7l75ldr23r" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_17.png" id="65_imy2v"]
+[ext_resource type="Texture2D" uid="uid://cckooprirjuon" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_18.png" id="66_qofdi"]
+[ext_resource type="Texture2D" uid="uid://dsoghmxhvr3aa" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_19.png" id="67_xvnso"]
+[ext_resource type="Texture2D" uid="uid://ctto1ughuu10y" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_20.png" id="68_1bqyt"]
+[ext_resource type="Texture2D" uid="uid://cra6ovdnpccb0" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_21.png" id="69_bcpli"]
+[ext_resource type="Texture2D" uid="uid://by7hc4rrqi8c0" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_22.png" id="70_0i1y0"]
+[ext_resource type="Texture2D" uid="uid://ukeg8tktlqmr" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_23.png" id="71_gmhem"]
+[ext_resource type="Texture2D" uid="uid://dnuow3ndtf2ux" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_24.png" id="72_2nutq"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="72_wfc6u"]
+[ext_resource type="Texture2D" uid="uid://b4khr72opqjrh" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_25.png" id="73_f70lb"]
+[ext_resource type="AudioStream" uid="uid://cdk2kwv77ente" path="res://assets/audio/voice/EVIL EB/2E- Finish me off.ogg" id="73_n6tns"]
+[ext_resource type="Texture2D" uid="uid://bvq1uu84eise6" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_26.png" id="74_0gic6"]
+[ext_resource type="AudioStream" uid="uid://ef1i5e1xfagc" path="res://assets/audio/voice/EVIL EB/3S- Billy Bob.ogg" id="74_huxou"]
+[ext_resource type="AudioStream" uid="uid://dm8yo28q2gt5l" path="res://assets/audio/voice/EVIL EB/4E- Not Billy Bob.ogg" id="75_6cfx4"]
+[ext_resource type="Texture2D" uid="uid://bvxcb10kosbd7" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_27.png" id="75_prqgk"]
+[ext_resource type="AudioStream" uid="uid://3stvrh8uaulr" path="res://assets/audio/voice/EVIL EB/5S- Just a drifter.ogg" id="76_oejrv"]
+[ext_resource type="Texture2D" uid="uid://cnave6qvviaic" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_28.png" id="76_phlfs"]
+[ext_resource type="Texture2D" uid="uid://mig68clf0dia" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_29.png" id="77_7mdqg"]
+[ext_resource type="AudioStream" uid="uid://bs40lr137j823" path="res://assets/audio/voice/EVIL EB/6E- Dodge gulch.ogg" id="77_titfk"]
+[ext_resource type="Texture2D" uid="uid://dmp3fbgdgnhji" path="res://assets/animated cutscene/evil/evil eb/evil eb friendship ending/ENDATLASTANIM_McJp_30.png" id="78_7d0bw"]
+[ext_resource type="AudioStream" uid="uid://d2dwgfl587dxr" path="res://assets/audio/voice/EVIL EB/7S- Isn't Dodge Gulch.ogg" id="78_ubwml"]
+[ext_resource type="AudioStream" uid="uid://cyoa3d7fjyavp" path="res://assets/audio/voice/EVIL EB/8E- Next stop.ogg" id="79_ubwml"]
+[ext_resource type="AudioStream" uid="uid://ch5hyirvhw1nk" path="res://assets/audio/voice/EVIL EB/9S- These things happen.ogg" id="80_rsde5"]
+[ext_resource type="AudioStream" uid="uid://tkaxtp8qpuik" path="res://assets/audio/voice/EVIL EB/10E- Life's rich tapestry.ogg" id="81_ipijx"]
+[ext_resource type="AudioStream" uid="uid://7df5rh1jvq0s" path="res://assets/audio/voice/EVIL EB/11S- Go and get a whisky.ogg" id="82_y1uvs"]
+[ext_resource type="AudioStream" uid="uid://b6j10gkytktjh" path="res://assets/audio/voice/EVIL EB/12E- Why not.ogg" id="83_g8tgv"]
+[ext_resource type="AudioStream" uid="uid://bdxoua035ss70" path="res://assets/audio/voice/EVIL EB/13S- I'm buying.ogg" id="84_cgvpp"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ds76m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_wfc6u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_n6tns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_huxou")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_6cfx4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_oejrv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_titfk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ubwml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rsde5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_ipijx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_y1uvs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_g8tgv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_cgvpp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_ukf16")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_d50m4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_48bmt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_5qrha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_iq8ui")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_o015c")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qda3g"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("20_3nbrd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_fu0xb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_7s2va")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_f0xqp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_jtey1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_yoe82")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_auffh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_v8ekf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_rp24j")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_rucqb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_pggcu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_fiie8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_2i6j4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_gulfv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_xl5qc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_3bf3b")
+}, {
+"duration": 1.0,
+"texture": ExtResource("36_mchmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_bnd22")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_hoilw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_geksy")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_cbyqm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("49_anx8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("50_yqobq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("51_l1xwj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("52_85utg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("53_bvg7s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("54_pgxnk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("55_4sosi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("56_h3yml")
+}, {
+"duration": 1.0,
+"texture": ExtResource("57_g16ds")
+}, {
+"duration": 1.0,
+"texture": ExtResource("58_d66nd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("59_pd01e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("60_8v4ba")
+}, {
+"duration": 1.0,
+"texture": ExtResource("61_ks8v6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("62_18c0k")
+}, {
+"duration": 1.0,
+"texture": ExtResource("63_p158a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("64_l7ewu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("65_imy2v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("66_qofdi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("67_xvnso")
+}, {
+"duration": 1.0,
+"texture": ExtResource("68_1bqyt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("69_bcpli")
+}, {
+"duration": 1.0,
+"texture": ExtResource("70_0i1y0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("71_gmhem")
+}, {
+"duration": 1.0,
+"texture": ExtResource("72_2nutq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("73_f70lb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("74_0gic6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("75_prqgk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("76_phlfs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("77_7mdqg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("78_7d0bw")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="EvilEbAfterShot" type="AnimatedSprite2D" unique_id=1106662810]
+script = ExtResource("1_2a5m2")
+next_scene_path = "uid://i5m5se1jjbqy"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ds76m"), SubResource("SpriteFrames_qda3g"), ExtResource("40_bcf0m"), ExtResource("41_s7epk"), ExtResource("40_bcf0m"), ExtResource("41_s7epk"), ExtResource("40_bcf0m"), ExtResource("41_s7epk"), ExtResource("40_bcf0m"), ExtResource("41_s7epk"), ExtResource("40_bcf0m"), ExtResource("41_s7epk"), SubResource("SpriteFrames_cbyqm")])
+sprite_loop_array = Array[bool]([false, false, true, true, true, true, true, true, true, true, true, true])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=1146353972]
+script = ExtResource("72_wfc6u")
+audiolist = Array[AudioStream]([null, ExtResource("73_n6tns"), ExtResource("74_huxou"), ExtResource("75_6cfx4"), ExtResource("76_oejrv"), ExtResource("77_titfk"), ExtResource("78_ubwml"), ExtResource("79_ubwml"), ExtResource("80_rsde5"), ExtResource("81_ipijx"), ExtResource("82_y1uvs"), ExtResource("83_g8tgv"), ExtResource("84_cgvpp")])
+audio_bus_array = Array[int]([2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

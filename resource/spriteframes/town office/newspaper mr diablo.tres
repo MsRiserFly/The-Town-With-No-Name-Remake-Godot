@@ -1,0 +1,23 @@
+[gd_resource type="SpriteFrames" format=3 uid="uid://1fsmsebl3x7f"]
+
+[ext_resource type="Texture2D" uid="uid://xsojjob41fnw" path="res://assets/animated cutscene/town office/newspaper mr diablo/MRDIABLOAD_McJp.png" id="1_yd6vl"]
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_yd6vl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_yd6vl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_yd6vl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_yd6vl")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 1.0
+}]

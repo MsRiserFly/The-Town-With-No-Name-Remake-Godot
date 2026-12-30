@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cbla3gkglw3ly"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_sh1g1"]
+[ext_resource type="SpriteFrames" uid="uid://c65l0mbfo8j25" path="res://resource/spriteframes/enemies/wildcard mcvee/card moves packed folder/player swaps packed resources/player swaps 8.tres" id="2_7hkou"]
+
+[node name="Swap8" type="AnimatedSprite2D" unique_id=21098675]
+script = ExtResource("1_sh1g1")
+next_scene_path = "uid://dla2er6weqa5f"
+sprite_array = Array[SpriteFrames]([ExtResource("2_7hkou")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"

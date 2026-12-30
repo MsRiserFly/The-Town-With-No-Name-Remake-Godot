@@ -1,0 +1,115 @@
+[gd_scene format=3 uid="uid://btfy2vl8r5nfm"]
+
+[ext_resource type="Script" uid="uid://dd6tpc202as4d" path="res://scenes/enemies/massive jake/massive_jake_dies.gd" id="1_usb4q"]
+[ext_resource type="AudioStream" uid="uid://dywf2wqbmqrm2" path="res://assets/audio/voice/MASSIVE JAKE/2- That wasn't supposed to happen.ogg" id="2_7othc"]
+[ext_resource type="Texture2D" uid="uid://mch3t5eifu6b" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_1.png" id="2_usb4q"]
+[ext_resource type="Texture2D" uid="uid://cqf3ldq65slsr" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_2.png" id="3_ftmvk"]
+[ext_resource type="Texture2D" uid="uid://bfwfpx4c4ha48" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_3.png" id="4_14mjx"]
+[ext_resource type="Texture2D" uid="uid://jmm6k16kotpy" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_4.png" id="5_2q3kf"]
+[ext_resource type="Texture2D" uid="uid://byv87ug8kbqui" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_5.png" id="6_0gxra"]
+[ext_resource type="Texture2D" uid="uid://y8xa1oxlxm24" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_6.png" id="7_8pl50"]
+[ext_resource type="Texture2D" uid="uid://dtt76410mvj6l" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_7.png" id="8_ee0wg"]
+[ext_resource type="Texture2D" uid="uid://c5862gcv0um7y" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_8.png" id="9_j8jvf"]
+[ext_resource type="Texture2D" uid="uid://bj8fyidvu2o72" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_9.png" id="10_5fiqh"]
+[ext_resource type="Texture2D" uid="uid://bk43qmi57fsfa" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_10.png" id="11_c8a0d"]
+[ext_resource type="Texture2D" uid="uid://b2m1lh2iagv4o" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_11.png" id="12_yfem4"]
+[ext_resource type="Texture2D" uid="uid://bahre2k1dx5vc" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_12.png" id="13_w47jf"]
+[ext_resource type="Texture2D" uid="uid://bq4jnca4svao" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_13.png" id="14_pkpvl"]
+[ext_resource type="Texture2D" uid="uid://dumr1e4img6ov" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_14.png" id="15_7eig3"]
+[ext_resource type="Texture2D" uid="uid://cnj6v0f4ehti" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_15.png" id="16_h2puw"]
+[ext_resource type="Texture2D" uid="uid://di3tn823giaae" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_16.png" id="17_h2eyb"]
+[ext_resource type="Texture2D" uid="uid://dyj15ea3t25g6" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_17.png" id="18_deokx"]
+[ext_resource type="Texture2D" uid="uid://yrm3av82cy35" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_18.png" id="19_ar1py"]
+[ext_resource type="Texture2D" uid="uid://qttxfqdgc45o" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_19.png" id="20_y6v64"]
+[ext_resource type="Texture2D" uid="uid://hipn0668x1pd" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_20.png" id="21_jxsg8"]
+[ext_resource type="Texture2D" uid="uid://4r5rebrvy6h4" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_21.png" id="22_y7wk5"]
+[ext_resource type="Texture2D" uid="uid://dgvf3gc41sd2t" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_22.png" id="23_nsd8y"]
+[ext_resource type="Texture2D" uid="uid://cgp4fyo4v7kce" path="res://assets/animated cutscene/evil/massive jake chaz/chaz death/CHAZDIEANIM_McJp_23.png" id="24_opqan"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7othc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_usb4q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ftmvk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_14mjx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2q3kf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0gxra")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8pl50")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_ee0wg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_j8jvf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_5fiqh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_c8a0d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_yfem4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_w47jf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_pkpvl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_7eig3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_h2puw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_h2eyb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_deokx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ar1py")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_y6v64")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_jxsg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_y7wk5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_nsd8y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_opqan")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 6.0
+}]
+
+[node name="MassiveJakeDies" type="AnimatedSprite2D" unique_id=352289947]
+script = ExtResource("1_usb4q")
+next_scene_path = "uid://d2eutiaigki4w"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_7othc")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=565182315]
+stream = ExtResource("2_7othc")
+autoplay = true
+bus = &"Voice"

@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://4r4r3eo77wet"]
+
+[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_8o7dy"]
+[ext_resource type="SpriteFrames" uid="uid://b0wc8m3rd4dy7" path="res://resource/spriteframes/town office/into town office.tres" id="2_f5obm"]
+[ext_resource type="SpriteFrames" uid="uid://4pa315rgah3j" path="res://resource/spriteframes/town office/inside town office.tres" id="3_8o7dy"]
+[ext_resource type="AudioStream" uid="uid://c4jc5x61aaqhp" path="res://assets/audio/JUSTIN/SFXTOMSLOOP.ogg" id="4_8o7dy"]
+
+[node name="TownOfficeEnterance" type="AnimatedSprite2D" unique_id=1914703563]
+script = ExtResource("1_8o7dy")
+next_scene_path = "res://scenes/town office/whatnow town office.tscn"
+sprite_array = Array[SpriteFrames]([ExtResource("2_f5obm"), ExtResource("3_8o7dy")])
+metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1682562163]
+stream = ExtResource("4_8o7dy")
+autoplay = true
+bus = &"Music"

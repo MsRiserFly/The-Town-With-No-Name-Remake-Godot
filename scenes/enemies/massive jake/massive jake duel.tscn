@@ -1,0 +1,161 @@
+[gd_scene format=3 uid="uid://nqt7rt8p3j5c"]
+
+[ext_resource type="Texture2D" uid="uid://3fbn44hki0vj" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_1.png" id="1_5v53s"]
+[ext_resource type="Script" uid="uid://c5nni5thhfeew" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_single.gd" id="1_x431r"]
+[ext_resource type="Texture2D" uid="uid://cvcukagttd4wb" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_2.png" id="2_w3ar8"]
+[ext_resource type="Texture2D" uid="uid://dbnijl0cngdrc" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_3.png" id="3_ucp0u"]
+[ext_resource type="Texture2D" uid="uid://do5x3jaayb5rx" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_4.png" id="4_yhvy7"]
+[ext_resource type="Texture2D" uid="uid://c5yq6h8312cyd" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_5.png" id="5_x62gh"]
+[ext_resource type="Texture2D" uid="uid://bt2ipvmjjefkk" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_6.png" id="6_symfe"]
+[ext_resource type="Texture2D" uid="uid://dqty6k5856v1g" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_7.png" id="7_1jiu1"]
+[ext_resource type="Texture2D" uid="uid://cbfoncy65kxst" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_8.png" id="8_nqld0"]
+[ext_resource type="Texture2D" uid="uid://bm7leqwurngl7" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_9.png" id="9_mnve0"]
+[ext_resource type="Texture2D" uid="uid://b7ueuxbl22yps" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_10.png" id="10_fy1x0"]
+[ext_resource type="Texture2D" uid="uid://c40ssa3hecf6r" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_11.png" id="11_indar"]
+[ext_resource type="Texture2D" uid="uid://buju1isio3y36" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_12.png" id="12_ibvcd"]
+[ext_resource type="Texture2D" uid="uid://bj3k7av51ua5a" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_13.png" id="13_htk8x"]
+[ext_resource type="Texture2D" uid="uid://flcmvdd5xhy0" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_14.png" id="14_j5ksg"]
+[ext_resource type="Texture2D" uid="uid://beoqalof3nj02" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_15.png" id="15_fa0uj"]
+[ext_resource type="Texture2D" uid="uid://cbvbhq4q2rjmp" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_16.png" id="16_rrbq0"]
+[ext_resource type="Texture2D" uid="uid://ornefrptt5dy" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_17.png" id="17_nbsjl"]
+[ext_resource type="Texture2D" uid="uid://b58ojxmclefc7" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_18.png" id="18_by2t6"]
+[ext_resource type="Texture2D" uid="uid://crdfpqwmlbja7" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_19.png" id="19_ctoni"]
+[ext_resource type="Texture2D" uid="uid://c5ag43s4hcx76" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_20.png" id="20_oubgl"]
+[ext_resource type="Texture2D" uid="uid://d0phboprjmxy7" path="res://assets/animated cutscene/evil/massive jake chaz/chaz duel/CHAZSPINDRAWANIM_McJp_21.png" id="21_322o7"]
+[ext_resource type="AudioStream" uid="uid://dexs06g8hppty" path="res://assets/audio/JUSTIN/SFXSPINDRAW2.ogg" id="23_yhvy7"]
+[ext_resource type="Script" uid="uid://b30nr52lxsfu5" path="res://script/custom_classes/animation player/animation_player_interactive.gd" id="24_ucp0u"]
+[ext_resource type="Script" uid="uid://c61o7c7r2ov8u" path="res://script/custom_classes/interactive choice area2d/interactivechoicearea2d custom class.gd" id="25_yhvy7"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_2en03"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_5v53s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_w3ar8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_ucp0u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_yhvy7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x62gh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_symfe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1jiu1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_nqld0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_mnve0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_fy1x0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_indar")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_ibvcd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_htk8x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_j5ksg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_fa0uj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_rrbq0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_nbsjl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_by2t6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_ctoni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_oubgl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_322o7")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="Animation" id="Animation_ucp0u"]
+resource_name = "new_animation"
+length = 5.000016815678776
+step = 0.16666667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 3),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 20]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("InteractiveChoiceArea2D/CollisionShape2D:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(1.6666666, 1.8333333, 2.333333, 2.6666665),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(225, -1), Vector2(167, -1), Vector2(-6, -1), Vector2(-47, -1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_yhvy7"]
+_data = {
+&"new_animation": SubResource("Animation_ucp0u")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x62gh"]
+size = Vector2(137.00003, 204)
+
+[node name="MassiveJakeDuel" type="AnimatedSprite2D" unique_id=1042786963]
+sprite_frames = SubResource("SpriteFrames_2en03")
+script = ExtResource("1_x431r")
+metadata/_custom_type_script = "uid://c5nni5thhfeew"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1303989313]
+stream = ExtResource("23_yhvy7")
+autoplay = true
+bus = &"Sfx"
+
+[node name="AnimationPlayer_Interactive" type="AnimationPlayer" parent="." unique_id=2072135369]
+libraries/ = SubResource("AnimationLibrary_yhvy7")
+autoplay = &"new_animation"
+script = ExtResource("24_ucp0u")
+next_scene_path_animationplayer = "res://scenes/notshane/notshane dies 1.tscn"
+metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="InteractiveChoiceArea2D" type="Area2D" parent="." unique_id=1374513552]
+script = ExtResource("25_yhvy7")
+next_choiced_scene = "uid://btfy2vl8r5nfm"
+metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=1815233583]
+position = Vector2(225, -1)
+shape = SubResource("RectangleShape2D_x62gh")

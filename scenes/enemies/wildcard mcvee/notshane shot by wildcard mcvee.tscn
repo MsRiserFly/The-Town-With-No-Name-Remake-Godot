@@ -1,0 +1,157 @@
+[gd_scene format=3 uid="uid://bx7gjj1luu4nx"]
+
+[ext_resource type="Texture2D" uid="uid://cc5jisnujjd6q" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_1.png" id="1_s5vgs"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_su45l"]
+[ext_resource type="Texture2D" uid="uid://cm7nhb61hpg8a" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_2.png" id="2_10tcp"]
+[ext_resource type="Texture2D" uid="uid://ccywithosvnnh" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_3.png" id="3_l42tx"]
+[ext_resource type="Texture2D" uid="uid://bwluybatwu2xy" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_4.png" id="4_peinl"]
+[ext_resource type="Texture2D" uid="uid://c8cl2cf7ypgjr" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_5.png" id="5_xlmai"]
+[ext_resource type="Texture2D" uid="uid://dchuobwda502y" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_6.png" id="6_d6pio"]
+[ext_resource type="Texture2D" uid="uid://dj07e0lp3mpu5" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_7.png" id="7_w8h6o"]
+[ext_resource type="Texture2D" uid="uid://c4j4kecdja87b" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_8.png" id="8_rujlm"]
+[ext_resource type="Texture2D" uid="uid://7p62l71jiph8" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_9.png" id="9_8gv6t"]
+[ext_resource type="Texture2D" uid="uid://mx8a7g7bq6tl" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_10.png" id="10_8mte1"]
+[ext_resource type="Texture2D" uid="uid://63nk6tc46j7s" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_11.png" id="11_hqw4i"]
+[ext_resource type="Texture2D" uid="uid://c3l6a1grvdbs8" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_12.png" id="12_dr8x8"]
+[ext_resource type="Texture2D" uid="uid://bopaghtn7w4s1" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_13.png" id="13_kl2w3"]
+[ext_resource type="Texture2D" uid="uid://dvwh02on4s6x1" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_14.png" id="14_g1swf"]
+[ext_resource type="Texture2D" uid="uid://dhp1tdapgsnjm" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_15.png" id="15_bh7lf"]
+[ext_resource type="Texture2D" uid="uid://cud571cqbihtb" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_16.png" id="16_wj3mt"]
+[ext_resource type="Texture2D" uid="uid://eexltoxa4a5u" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_17.png" id="17_bfgfh"]
+[ext_resource type="Texture2D" uid="uid://kqt8rjbxvoa6" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_18.png" id="18_h0hwh"]
+[ext_resource type="Texture2D" uid="uid://bs5t3y7rmjyey" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_19.png" id="19_mnliu"]
+[ext_resource type="Texture2D" uid="uid://cur1isqrndb03" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_20.png" id="20_v03yq"]
+[ext_resource type="Texture2D" uid="uid://bai8nicrxd7h2" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_21.png" id="21_7t4qm"]
+[ext_resource type="Texture2D" uid="uid://dst53yc3bsrpy" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_22.png" id="22_4oxwe"]
+[ext_resource type="Texture2D" uid="uid://clmwxgex1i7lk" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_23.png" id="23_dh3pe"]
+[ext_resource type="Texture2D" uid="uid://blq5r7wwpswkq" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_24.png" id="24_8sfu8"]
+[ext_resource type="Texture2D" uid="uid://cin71pnx6102o" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_25.png" id="25_s7087"]
+[ext_resource type="Texture2D" uid="uid://cdmgcw7j6b7b6" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_26.png" id="26_t5aex"]
+[ext_resource type="Texture2D" uid="uid://b6qw12vqwk1e8" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_27.png" id="27_14kcg"]
+[ext_resource type="Texture2D" uid="uid://b5krtmbfenl0j" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_28.png" id="28_jpdrh"]
+[ext_resource type="Texture2D" uid="uid://cdntsei40lchp" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_29.png" id="29_q4nnp"]
+[ext_resource type="Texture2D" uid="uid://c7avbfi7fivju" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_30.png" id="30_87p38"]
+[ext_resource type="Texture2D" uid="uid://pimm6bq6xu7d" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_31.png" id="31_yyml3"]
+[ext_resource type="Texture2D" uid="uid://dm0ybr7hb3er6" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_32.png" id="32_8ls5s"]
+[ext_resource type="Texture2D" uid="uid://5rw1kqsn7atq" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_33.png" id="33_qx6t8"]
+[ext_resource type="Texture2D" uid="uid://dn8ycxqr270o0" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_34.png" id="34_udsu8"]
+[ext_resource type="Texture2D" uid="uid://baalwme3nsmjw" path="res://assets/animated cutscene/evil/wild card mcvee/player shot by mcvee/FMSHATTERANIM_McJp_35.png" id="35_2pjwj"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ddhhy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_s5vgs")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_10tcp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_l42tx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_peinl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_xlmai")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_d6pio")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_w8h6o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rujlm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8gv6t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_8mte1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_hqw4i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_dr8x8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_kl2w3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_g1swf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_bh7lf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_wj3mt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_bfgfh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_h0hwh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_mnliu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_v03yq")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_7t4qm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_4oxwe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_dh3pe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("24_8sfu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_s7087")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_t5aex")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_14kcg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_jpdrh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_q4nnp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("30_87p38")
+}, {
+"duration": 1.0,
+"texture": ExtResource("31_yyml3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("32_8ls5s")
+}, {
+"duration": 1.0,
+"texture": ExtResource("33_qx6t8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("34_udsu8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("35_2pjwj")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[node name="NotshaneShotByWildcardMcvee" type="AnimatedSprite2D" unique_id=70703055]
+script = ExtResource("1_su45l")
+next_scene_path = "uid://eo0o5i64uxam"
+sprite_array = Array[SpriteFrames]([SubResource("SpriteFrames_ddhhy")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"

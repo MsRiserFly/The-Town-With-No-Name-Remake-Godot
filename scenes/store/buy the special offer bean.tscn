@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dnmaq67hycayt"]
+
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_dvry2"]
+[ext_resource type="SpriteFrames" uid="uid://b4yq428t560la" path="res://resource/spriteframes/store/special bin anim.tres" id="2_0l0eu"]
+[ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="3_s8rqt"]
+[ext_resource type="AudioStream" uid="uid://b4400m4860jr" path="res://assets/audio/JUSTIN/SFXOFFERTADA.ogg" id="4_s8rqt"]
+
+[node name="BuyTheSpecialOfferBean" type="AnimatedSprite2D" unique_id=736761299]
+script = ExtResource("1_dvry2")
+next_scene_path = "uid://cqs21n153cpu"
+sprite_array = Array[SpriteFrames]([ExtResource("2_0l0eu")])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
+
+[node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=1323813132]
+script = ExtResource("3_s8rqt")
+audiolist = Array[AudioStream]([ExtResource("4_s8rqt")])
+audio_bus_array = Array[int]([1])
+metadata/_custom_type_script = "uid://bxpbvjox2wptc"

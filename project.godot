@@ -25,6 +25,7 @@ GlobalVariables="*uid://b3bxld7sbct5b"
 AmigaTransition="*uid://b88c2iw7irs15"
 GlobalOnScreenOverlay="*uid://cx6hil4l3sar1"
 SaveManager="*uid://btkvmo3ujlae5"
+BadApplePlayer="*res://addons/badapple_player/BadApple_Stream_Player.tscn"
 
 [display]
 
@@ -35,6 +36,10 @@ window/ios/allow_high_refresh_rate=false
 [editor]
 
 import/use_multiple_threads=false
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/badapple_player/plugin.cfg")
 
 [input]
 

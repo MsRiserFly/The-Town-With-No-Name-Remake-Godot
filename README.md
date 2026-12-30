@@ -4,8 +4,7 @@ An Attempt to Remake the town with no name in Godot 4
 <img width="1280" height="640" alt="repository-open-graph-godot x ttwnn" src="https://github.com/user-attachments/assets/8cfb1e8c-46b4-4284-926e-7e263bab5a42" />  
 
 # progression:
-- playable till portagonist aka notshane kills crafty clint (the third enemy)  
-- almost 60% of the game has been made now
+- fully playable
 
 # additional feautures:
 - no gore option (censoring blood and deaths in the game)
@@ -19,6 +18,7 @@ most of the codes are human written, ai usage is minimal as much as possible, th
 - animated cutscene sprite was implemented with help of ai
 - audioqueue was enhanced with help of ai
 - save and load function was also assisted with ai
+- bad apple addon (only the save and setting parts)
 
 # thanks to
 - halfofbilly for converting all assets to modern data format, archiving them together and labeling them  

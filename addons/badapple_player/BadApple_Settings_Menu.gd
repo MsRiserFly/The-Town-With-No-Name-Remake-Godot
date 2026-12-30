@@ -4,7 +4,10 @@ extends CanvasLayer
 var _player: Node
 
 var _root: Control
+
+var _play_button: Button
 var _toggle_button: Button
+
 var _panel: PanelContainer
 
 var _video_option: OptionButton
@@ -40,6 +43,11 @@ func setup(target_player: Node) -> void:
 	_refresh_ui()
 
 
+func _process(_delta: float) -> void:
+
+	_update_play_button()
+
+
 # --------------------------------------------------
 # BUILD UI
 # --------------------------------------------------
@@ -58,6 +66,30 @@ func _build_ui() -> void:
 
 
 	# ------------------------------
+	# PLAY / STOP BUTTON
+	# ------------------------------
+
+	_play_button = Button.new()
+
+	_play_button.text = "Play Bad Apple"
+
+	_play_button.anchor_left = 1.0
+	_play_button.anchor_right = 1.0
+
+	_play_button.offset_left = -190
+	_play_button.offset_right = -16
+
+	_play_button.offset_top = 16
+	_play_button.offset_bottom = 52
+
+	_play_button.pressed.connect(
+		_on_play_stop_pressed
+	)
+
+	_root.add_child(_play_button)
+
+
+	# ------------------------------
 	# SETTINGS BUTTON
 	# ------------------------------
 
@@ -71,10 +103,12 @@ func _build_ui() -> void:
 	_toggle_button.offset_left = -190
 	_toggle_button.offset_right = -16
 
-	_toggle_button.offset_top = 16
-	_toggle_button.offset_bottom = 52
+	_toggle_button.offset_top = 60
+	_toggle_button.offset_bottom = 96
 
-	_toggle_button.pressed.connect(_toggle_panel)
+	_toggle_button.pressed.connect(
+		_toggle_panel
+	)
 
 	_root.add_child(_toggle_button)
 
@@ -91,7 +125,7 @@ func _build_ui() -> void:
 	_panel.offset_left = -410
 	_panel.offset_right = -16
 
-	_panel.offset_top = 62
+	_panel.offset_top = 106
 	_panel.offset_bottom = 560
 
 	_panel.visible = false
@@ -111,7 +145,7 @@ func _build_ui() -> void:
 
 	var scroll := ScrollContainer.new()
 
-	scroll.custom_minimum_size = Vector2(360, 460)
+	scroll.custom_minimum_size = Vector2(360, 420)
 
 	margin.add_child(scroll)
 
@@ -161,7 +195,9 @@ func _build_ui() -> void:
 
 	_video_option.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 
-	_video_option.item_selected.connect(_on_video_selected)
+	_video_option.item_selected.connect(
+		_on_video_selected
+	)
 
 	video_row.add_child(_video_option)
 
@@ -170,7 +206,9 @@ func _build_ui() -> void:
 
 	refresh_button.text = "Refresh"
 
-	refresh_button.pressed.connect(_on_refresh_pressed)
+	refresh_button.pressed.connect(
+		_on_refresh_pressed
+	)
 
 	video_row.add_child(refresh_button)
 
@@ -264,7 +302,9 @@ func _build_ui() -> void:
 
 	_loop_check.text = "Loop Video"
 
-	_loop_check.toggled.connect(_on_loop_toggled)
+	_loop_check.toggled.connect(
+		_on_loop_toggled
+	)
 
 	content.add_child(_loop_check)
 
@@ -327,6 +367,46 @@ func _build_ui() -> void:
 
 
 # --------------------------------------------------
+# PLAY / STOP
+# --------------------------------------------------
+
+func _on_play_stop_pressed() -> void:
+
+	if _player == null:
+		return
+
+	if _player.call("is_video_playing"):
+
+		_player.call("stop_video")
+
+	else:
+
+		_player.call("start_video")
+
+	_update_play_button()
+
+
+func _update_play_button() -> void:
+
+	if _play_button == null or _player == null:
+		return
+
+	var has_video: bool = _player.call("has_video")
+
+	var playing: bool = _player.call("is_video_playing")
+
+	_play_button.disabled = not has_video
+
+	if playing:
+
+		_play_button.text = "Stop Bad Apple"
+
+	else:
+
+		_play_button.text = "Play Bad Apple"
+
+
+# --------------------------------------------------
 # REFRESH SETTINGS UI
 # --------------------------------------------------
 
@@ -337,14 +417,11 @@ func _refresh_ui() -> void:
 
 	_updating_ui = true
 
-
 	_refresh_video_dropdown()
-
 
 	_transparency_option.select(
 		_player.call("get_transparency_mode")
 	)
-
 
 	var start_value: float = _player.call(
 		"get_start_from_setting"
@@ -368,8 +445,9 @@ func _refresh_ui() -> void:
 		"get_loop_setting"
 	)
 
-
 	_updating_ui = false
+
+	_update_play_button()
 
 
 func _refresh_video_dropdown() -> void:
@@ -408,7 +486,6 @@ func _refresh_video_dropdown() -> void:
 	)
 
 	var selected_index := _video_files.find(selected_file)
-
 
 	if selected_index == -1:
 		selected_index = 0
@@ -451,6 +528,9 @@ func _on_video_selected(index: int) -> void:
 		_status_label.text = "Could not load selected video."
 
 
+	_update_play_button()
+
+
 func _on_refresh_pressed() -> void:
 
 	if _player == null:
@@ -461,6 +541,8 @@ func _on_refresh_pressed() -> void:
 	_refresh_video_dropdown()
 
 	_updating_ui = false
+
+	_update_play_button()
 
 
 # --------------------------------------------------
@@ -543,6 +625,10 @@ func _toggle_panel() -> void:
 
 		_toggle_button.text = "Bad Apple Settings"
 
+
+# --------------------------------------------------
+# KEYBOARD SHORTCUT
+# --------------------------------------------------
 
 func _unhandled_input(event: InputEvent) -> void:
 

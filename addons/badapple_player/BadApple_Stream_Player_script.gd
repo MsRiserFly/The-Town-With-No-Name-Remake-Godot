@@ -16,7 +16,7 @@ const VIDEO_FOLDER_NAME := "bad_apple_video"
 const SETTINGS_PATH := "user://bad apple setting.tres"
 
 const SETTINGS_MENU_SCRIPT = preload(
-	"res://addons/badapple_player/BadApple_Settings_Me1.gd"
+	"res://addons/badapple_player/BadApple_Settings_Menu.gd"
 )
 
 
@@ -184,7 +184,6 @@ func save_player_settings() -> void:
 # --------------------------------------------------
 # INITIAL VIDEO LOADING
 # --------------------------------------------------
-
 func _load_initial_video() -> void:
 
 	var videos := get_available_video_files()
@@ -192,11 +191,9 @@ func _load_initial_video() -> void:
 	if videos.is_empty():
 
 		if stream != null:
-
-			_apply_current_playback_settings_and_play()
-
+			_apply_current_playback_settings()
+			_apply_transparency_mode()
 		else:
-
 			push_warning(
 				"Bad Apple Player: No OGV files found in user://bad_apple_video/"
 			)
@@ -205,9 +202,6 @@ func _load_initial_video() -> void:
 
 
 	var selected_file := player_settings.selected_video_file
-
-	# Use the saved selection if it still exists.
-	# Otherwise use the first available OGV file.
 
 	if selected_file.is_empty() or videos.find(selected_file) == -1:
 
@@ -219,7 +213,6 @@ func _load_initial_video() -> void:
 
 
 	_load_video_file(selected_file)
-
 
 func _load_video_file(file_name: String) -> bool:
 
@@ -248,18 +241,17 @@ func _load_video_file(file_name: String) -> bool:
 		return false
 
 
-	# Runtime Ogg Theora loading.
-
 	var video := VideoStreamTheora.new()
 
 	video.file = absolute_path
 
-
+	# Stop the previous video before replacing its stream.
 	stop()
 
 	stream = video
 
-	_apply_current_playback_settings_and_play()
+	_apply_current_playback_settings()
+	_apply_transparency_mode()
 
 	return true
 
@@ -275,8 +267,7 @@ func select_video_file(file_name: String) -> bool:
 
 	return true
 
-
-func _apply_current_playback_settings_and_play() -> void:
+func _apply_current_playback_settings() -> void:
 
 	if player_settings == null or stream == null:
 		return
@@ -288,15 +279,6 @@ func _apply_current_playback_settings_and_play() -> void:
 		-80.0,
 		0.0
 	)
-
-	stream_position = clampf(
-		player_settings.start_from,
-		0.0,
-		250.0
-	)
-
-	play()
-
 
 # --------------------------------------------------
 # SETTINGS ACCESSORS
@@ -392,6 +374,53 @@ func _create_settings_menu() -> void:
 # --------------------------------------------------
 # TRANSPARENCY
 # --------------------------------------------------
+# --------------------------------------------------
+# MANUAL VIDEO PLAYBACK
+# --------------------------------------------------
+
+func start_video() -> void:
+
+	if stream == null:
+
+		push_warning(
+			"Bad Apple Player: Cannot play video because no stream is assigned."
+		)
+
+		return
+
+	if is_playing():
+		return
+
+	_apply_current_playback_settings()
+
+	# Start playback first.
+	play()
+
+	# Apply the player's configured starting position.
+	var start_position := clampf(
+		player_settings.start_from,
+		0.0,
+		250.0
+	)
+
+	if start_position > 0.0:
+		stream_position = start_position
+
+
+func stop_video() -> void:
+
+	if is_playing():
+		stop()
+
+
+func has_video() -> bool:
+
+	return stream != null
+
+
+func is_video_playing() -> bool:
+
+	return is_playing()
 
 func _process(_delta: float) -> void:
 

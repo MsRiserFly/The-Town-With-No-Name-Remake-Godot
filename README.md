@@ -10,6 +10,11 @@ An Attempt to Remake the town with no name in Godot 4
 - no gore option (censoring blood and deaths in the game)
 - save and load system
 - adjusting volume of audios with separation of music, sfx, voice
+- bad apple addon
+
+# Bad Apple player disclaimer
+- DISCLAIMER: YOU NEED YOUR OWN COPIED VIDEO OF BAD APPLE IN OGV format and put it in %appdata%\Godot\app_userdata\the town with no name hardcoded\bad_apple_video
+- this path is for windows users for other ports refer to user://the town with no name hardcoded/bad_apple_video
 
 # ai parts
 ### Minimal AI/SI Usage

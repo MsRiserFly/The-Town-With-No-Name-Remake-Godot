@@ -64,6 +64,9 @@ _data = {
 &"new_animation": SubResource("Animation_gqq7n")
 }
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6nadf"]
+size = Vector2(118, 103.25)
+
 [node name="AnimatedCutsceneSprite2D_single" type="AnimatedSprite2D" unique_id=2092602890]
 sprite_frames = ExtResource("1_gqq7n")
 script = ExtResource("2_661ry")
@@ -78,8 +81,9 @@ script = ExtResource("3_661ry")
 next_choiced_scene = "uid://5ylbu6ix1b2c"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="InteractiveChoiceArea2D" unique_id=831011637]
-polygon = PackedVector2Array(-45.833336, 11.333277, -50.66667, 9.833285, -46, 6.499957, -46.666656, 2.6666212, -51.16668, 3.9999657, -44.666656, -0.8333702, -45.499973, 8.333344, -46.999947, 8.166681, -45.8333, 7.3333616, -45.8333, 6.83337, -47.16661, 7.3333616, -45.999966, 6.333379, -45.999966, 5.500059, -44.999985, 4.6667404, -44.166664, 4.6667404)
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="InteractiveChoiceArea2D" unique_id=1225487541]
+position = Vector2(-5, 20)
+shape = SubResource("RectangleShape2D_6nadf")
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=2112350423]
 stream = ExtResource("4_6nadf")

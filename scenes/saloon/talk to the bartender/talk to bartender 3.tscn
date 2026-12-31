@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d0rsv68o817ml"]
 
-[ext_resource type="Script" uid="uid://cbqqvaeoxjj6d" path="res://script/custom_classes/animated cutscene sprite2d/animated_sprite_2d_spriteframe_array.gd" id="1_a1eie"]
+[ext_resource type="Script" uid="uid://c65w2p23n8gdc" path="res://script/custom_classes/ai animated cutscene sprite array ai copy/ai animated sprite array.gd" id="1_a1eie"]
 [ext_resource type="SpriteFrames" uid="uid://bmiqv334qmltt" path="res://resource/spriteframes/saloon packed scene/bartender talk/notshane talk to bartender.tres" id="2_ds4um"]
 [ext_resource type="SpriteFrames" uid="uid://bxck5dacbyght" path="res://resource/spriteframes/saloon packed scene/bartender talk/bartender talk normal.tres" id="3_n5pc4"]
 [ext_resource type="Script" uid="uid://bxpbvjox2wptc" path="res://script/custom_classes/ai AudioQueue ai copy/ai audioqueue.gd" id="4_7liqi"]
@@ -9,10 +9,12 @@
 [ext_resource type="AudioStream" uid="uid://blo21k1fyflb7" path="res://assets/audio/voice/SALOON/16S- Help keep the peace.ogg" id="7_n5pc4"]
 [ext_resource type="AudioStream" uid="uid://b02kffcrdwa8d" path="res://assets/audio/voice/SALOON/17B- Killed everyone.ogg" id="8_7liqi"]
 
-[node name="TalkToBartender" type="AnimatedSprite2D" unique_id=267588137]
+[node name="TalkToBartender" type="AnimatedSprite2D" unique_id=748095213]
 script = ExtResource("1_a1eie")
+next_scene_path = "uid://dp8mlc4fqjkln"
 sprite_array = Array[SpriteFrames]([ExtResource("2_ds4um"), ExtResource("3_n5pc4"), ExtResource("2_ds4um"), ExtResource("3_n5pc4")])
-metadata/_custom_type_script = "uid://cbqqvaeoxjj6d"
+sprite_loop_array = Array[bool]([true, true, true, true])
+metadata/_custom_type_script = "uid://c65w2p23n8gdc"
 
 [node name="AudioQueue_Array_gpt" type="Node" parent="." unique_id=5944408]
 script = ExtResource("4_7liqi")

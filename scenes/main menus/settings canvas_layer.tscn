@@ -4,6 +4,7 @@
 
 [node name="CanvasLayer" type="CanvasLayer" unique_id=588257844]
 process_mode = 3
+layer = 10
 script = ExtResource("1_31d4l")
 
 [node name="Control" type="Control" parent="." unique_id=1204354186]

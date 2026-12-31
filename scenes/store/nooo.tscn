@@ -7,6 +7,7 @@
 
 [node name="Nooo" type="AnimatedSprite2D" unique_id=1718203572]
 script = ExtResource("1_0bjid")
+next_scene_path = "uid://cqs21n153cpu"
 sprite_array = Array[SpriteFrames]([ExtResource("2_d3qn6")])
 metadata/_custom_type_script = "uid://c65w2p23n8gdc"
 

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://byawd2x5cctul"]
+
+[ext_resource type="Script" uid="uid://ckioep0bgb0d4" path="res://addons/badapple_player/bad_apple_setting_menu.gd" id="1_hj7oo"]
+
+[node name="BadAppleSettingMenu" type="CanvasLayer" unique_id=1764030238]
+script = ExtResource("1_hj7oo")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1675499228]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=549852278]
+layout_mode = 2
+size_flags_horizontal = 8
+theme_override_constants/separation = 15
+
+[node name="play stop button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=916070528]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Play stop button"
+
+[node name="setting button" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1321513055]
+unique_name_in_owner = true
+layout_mode = 2
+text = "bad apple Setting"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/play stop button" to="." method="_on_play_stop_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/setting button" to="." method="_on_setting_button_pressed"]

@@ -8,6 +8,7 @@
 
 [node name="StoreEnterance" type="AnimatedSprite2D" unique_id=1331661169]
 script = ExtResource("1_7f6i2")
+next_scene_path = "uid://cqs21n153cpu"
 sprite_array = Array[SpriteFrames]([ExtResource("2_ano1u"), ExtResource("3_7r5gh")])
 metadata/_custom_type_script = "uid://c65w2p23n8gdc"
 

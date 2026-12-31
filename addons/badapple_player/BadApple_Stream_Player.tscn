@@ -1,18 +1,23 @@
 [gd_scene format=3 uid="uid://dp1m2rk6fl2jn"]
 
+[ext_resource type="VideoStream" uid="uid://lbbcce541qlu" path="res://addons/badapple_player/bad_apple.ogv" id="1_pn5o8"]
 [ext_resource type="Script" uid="uid://d0tigrxsdcl07" path="res://addons/badapple_player/BadApple_Stream_Player_script.gd" id="2_qwk2r"]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_pn5o8"]
+blend_mode = 3
+light_mode = 1
+
 [node name="CanvasLayer" type="CanvasLayer" unique_id=1078563988]
-layer = 127
 
 [node name="BadApple_Stream_Player" type="VideoStreamPlayer" parent="." unique_id=1453743303]
+material = SubResource("CanvasItemMaterial_pn5o8")
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-autoplay = true
-expand = true
+stream = ExtResource("1_pn5o8")
+bus = &"Music"
 script = ExtResource("2_qwk2r")
 metadata/_custom_type_script = "uid://d0tigrxsdcl07"

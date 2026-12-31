@@ -35,6 +35,7 @@ shape = SubResource("RectangleShape2D_qetgx")
 
 [node name="special mystery" type="Area2D" parent="." unique_id=1391193161]
 script = ExtResource("2_napu8")
+next_choiced_scene = "uid://drydwb07801g6"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="special mystery" unique_id=1315380386]

@@ -26,6 +26,7 @@ AmigaTransition="*uid://b88c2iw7irs15"
 GlobalOnScreenOverlay="*uid://cx6hil4l3sar1"
 SaveManager="*uid://btkvmo3ujlae5"
 BadApplePlayer="*res://addons/badapple_player/BadApple_Stream_Player.tscn"
+BadAppleSetting_Global="*res://addons/badapple_player/bad apple overlay global.tscn"
 
 [display]
 

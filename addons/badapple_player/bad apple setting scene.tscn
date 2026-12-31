@@ -1,0 +1,99 @@
+[gd_scene format=3 uid="uid://gq204d5wfdo6"]
+
+[ext_resource type="Script" uid="uid://d0oomrcp3gy7p" path="res://addons/badapple_player/bad_apple_setting_scene.gd" id="1_p77kl"]
+
+[node name="BadAppleSettingScene" type="CanvasLayer" unique_id=885515342]
+script = ExtResource("1_p77kl")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1074369427]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="HSplitContainer" type="HSplitContainer" parent="MarginContainer" unique_id=1569985935]
+layout_mode = 2
+split_offsets = PackedInt32Array(0, 0)
+
+[node name="Control2" type="Control" parent="MarginContainer/HSplitContainer" unique_id=962559759]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Control" type="Control" parent="MarginContainer/HSplitContainer" unique_id=219215904]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="MarginContainer/HSplitContainer" unique_id=1970911643]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/HSplitContainer/PanelContainer" unique_id=1333202916]
+layout_mode = 2
+theme_override_constants/margin_left = 30
+theme_override_constants/margin_top = 30
+theme_override_constants/margin_right = 30
+theme_override_constants/margin_bottom = 30
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer" unique_id=1909822586]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1151962051]
+layout_mode = 2
+text = "quit setting"
+
+[node name="title" type="Label" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=194785442]
+layout_mode = 2
+text = "Bad Apple Settings"
+
+[node name="transparency mode" type="HBoxContainer" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1604629458]
+layout_mode = 2
+
+[node name="trans[arency mode label" type="Label" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/transparency mode" unique_id=1938052687]
+layout_mode = 2
+text = "transparency mode"
+
+[node name="OptionButton" type="OptionButton" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/transparency mode" unique_id=1096826317]
+layout_mode = 2
+selected = 0
+item_count = 4
+popup/item_0/text = "Inside Empty"
+popup/item_0/id = 0
+popup/item_1/text = "Outside Empty"
+popup/item_1/id = 1
+popup/item_2/text = "White part empty"
+popup/item_2/id = 2
+popup/item_3/text = "Black part empty"
+popup/item_3/id = 3
+
+[node name="volume hbox" type="HBoxContainer" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=2097361832]
+layout_mode = 2
+
+[node name="volume" type="Label" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/volume hbox" unique_id=854202116]
+layout_mode = 2
+text = "Volume"
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/volume hbox" unique_id=2134089019]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+
+[node name="loop" type="HBoxContainer" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=394573215]
+layout_mode = 2
+
+[node name="CheckButton" type="CheckButton" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/loop" unique_id=963637095]
+layout_mode = 2
+text = "Loop"
+
+[node name="start position" type="HBoxContainer" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=658178411]
+layout_mode = 2
+
+[node name="HSlider" type="HSlider" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/start position" unique_id=2107786265]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="MarginContainer/HSplitContainer/PanelContainer/MarginContainer/VBoxContainer/start position" unique_id=833416342]
+layout_mode = 2

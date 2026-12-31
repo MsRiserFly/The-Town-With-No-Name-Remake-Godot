@@ -49,6 +49,7 @@ shape = SubResource("RectangleShape2D_e0yw8")
 [node name="Store" type="Area2D" parent="." unique_id=668923665]
 position = Vector2(-93.6111, -18.518518)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://m485e2ci0scu"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Store" unique_id=245983435]
@@ -87,6 +88,7 @@ shape = SubResource("RectangleShape2D_070u2")
 [node name="Town office" type="Area2D" parent="." unique_id=1312019647]
 position = Vector2(56.944466, -18.518518)
 script = ExtResource("3_1wupj")
+next_choiced_scene = "uid://4r4r3eo77wet"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Town office" unique_id=484497465]

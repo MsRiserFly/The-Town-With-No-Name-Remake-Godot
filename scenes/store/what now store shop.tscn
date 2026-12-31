@@ -32,6 +32,7 @@ shape = SubResource("RectangleShape2D_4rmno")
 [node name="2 buy the special offer" type="Area2D" parent="." unique_id=1574240727]
 position = Vector2(0, 91)
 script = ExtResource("3_i3rif")
+next_choiced_scene = "uid://dnmaq67hycayt"
 metadata/_custom_type_script = "uid://c61o7c7r2ov8u"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="2 buy the special offer" unique_id=976309543]

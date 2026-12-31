@@ -7,7 +7,7 @@
 
 [sub_resource type="Animation" id="Animation_ic1td"]
 length = 1.0000100149013105
-step = 0.1
+step = 0.16666667
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -35,8 +35,8 @@ tracks/1/keys = {
 
 [sub_resource type="Animation" id="Animation_rrk5y"]
 resource_name = "new_animation"
-length = 0.8333416915021836
-step = 0.083333336
+length = 2.2500125
+step = 0.16666667
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -44,7 +44,7 @@ tracks/0/path = NodePath("beer:position")
 tracks/0/interp = 1
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.083333336, 0.25, 0.5833334),
+"times": PackedFloat32Array(0, 0.16666667, 0.5, 1.1666666),
 "transitions": PackedFloat32Array(1, 1, 1, 1),
 "update": 0,
 "values": [Vector2(-196.66666, -0.30864197), Vector2(-159.99998, -0.3087613), Vector2(-43.545, -0.309), Vector2(194.1667, -0.309)]
@@ -56,7 +56,7 @@ tracks/1/path = NodePath(".:frame")
 tracks/1/interp = 1
 tracks/1/loop_wrap = true
 tracks/1/keys = {
-"times": PackedFloat32Array(0, 0.8333333),
+"times": PackedFloat32Array(0, 1.6666666),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
 "values": [0, 10]
@@ -91,3 +91,5 @@ autoplay = &"new_animation"
 script = ExtResource("14_e5fkc")
 next_scene_path_animationplayer = "res://scenes/saloon/get a drink/notshane miss the drink.tscn"
 metadata/_custom_type_script = "uid://b30nr52lxsfu5"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1896949899]

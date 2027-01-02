@@ -65,6 +65,8 @@ unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 4
+min_value = -80.0
+max_value = 0.0
 
 [node name="loop" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=394573215]
 layout_mode = 2
@@ -86,5 +88,9 @@ text = "Start position = "
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_horizontal = 3
+max_value = 230.0
 
 [connection signal="pressed" from="MarginContainer/VBoxContainer/quit bad apple setting" to="." method="_on_quit_bad_apple_setting_pressed"]
+[connection signal="item_selected" from="MarginContainer/VBoxContainer/transparency mode/transparency OptionButton" to="." method="_on_transparency_option_button_item_selected"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/volume hbox/volume HSlider" to="." method="_on_volume_h_slider_value_changed"]
+[connection signal="value_changed" from="MarginContainer/VBoxContainer/start position/start position HSlider" to="." method="_on_start_position_h_slider_value_changed"]

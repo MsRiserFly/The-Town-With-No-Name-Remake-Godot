@@ -64,11 +64,7 @@ func _ready() -> void:
 		push_error("bad apple player: No video stream Assigned, (you didnt put bad apple video on the BadApple_Player node)")
 		print("bad apple player: No video stream Assigned, (you didnt put bad apple video on the BadApple_Player node)\n Go to Project Setting bad apple player and select your bad apple video there")
 	
-	stream_position = start_from
-
-	loop = 0
-
-	volume_db = 0
+	#stream_position = start_from
 	
 	
 	autoplay = true
@@ -86,11 +82,11 @@ func _ready() -> void:
 	if start_position > 0.0:
 		stream_position = start_position
 
-	match current_transparent_mode:
-		Transparent_Mode.WHITE_PART_TRANSPARENT:
-			white_part_transparent()
-		Transparent_Mode.BLACK_PART_TRANSPARENT:
-			black_part_transparent()
+	#match current_transparent_mode:
+	#	Transparent_Mode.WHITE_PART_TRANSPARENT:
+	#		white_part_transparent()
+	#	Transparent_Mode.BLACK_PART_TRANSPARENT:
+	#		black_part_transparent()
 	
 	
 func _process(delta: float) -> void:
@@ -105,26 +101,26 @@ func _process(delta: float) -> void:
 			empty_inside()
 		Transparent_Mode.OUTSIDE_EMPTY:
 			empty_outside()
-		#Transparent_Mode.WHITE_PART_TRANSPARENT:
-		#	white_part_transparent()
-		#Transparent_Mode.BLACK_PART_TRANSPARENT:
-		#	black_part_transparent()
+		Transparent_Mode.WHITE_PART_TRANSPARENT:
+			white_part_transparent()
+		Transparent_Mode.BLACK_PART_TRANSPARENT:
+			black_part_transparent()
 	
 func empty_inside():
 
-	if stream_position >= 0 and stream_position <= 10:
+	if stream_position >= 0 and stream_position <= 14.700:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 			
-	elif stream_position >= 14.800 and stream_position <= 16:
+	elif stream_position >= 14.800 and stream_position <= 26.9:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 	
-	elif stream_position >= 27 and stream_position <= 29:
+	elif stream_position >= 27 and stream_position <= 42:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 		
-	elif stream_position >= 42.100 and stream_position <= 43:
+	elif stream_position >= 42.100 and stream_position <= 57.9:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 	
@@ -133,11 +129,11 @@ func empty_inside():
 	#		material.set('blend_mode',2)
 	
 	
-	elif stream_position >= 58.373 and stream_position <= 60:
+	elif stream_position >= 58.373 and stream_position <= 112:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 	
-	elif stream_position >= 112.6 and stream_position <= 113.500:
+	elif stream_position >= 112.6 and stream_position <= 121:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 	
@@ -146,30 +142,30 @@ func empty_inside():
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
-	elif stream_position >= 125.7 and stream_position <= 129:
+	elif stream_position >= 125.7 and stream_position <= 142:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
-	elif stream_position >= 142.1 and stream_position <= 143:
+	elif stream_position >= 142.1 and stream_position <= 154:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
 
-	elif stream_position >= 155 and stream_position <= 158:
+	elif stream_position >= 155 and stream_position <= 181:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
 
-	elif stream_position >= 182 and stream_position <= 185:
+	elif stream_position >= 182 and stream_position <= 203:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
 
-	elif stream_position >= 203.1 and stream_position <= 206:
+	elif stream_position >= 203.1 and stream_position <= 208:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
-	elif stream_position >= 209 and stream_position <= 212:
+	elif stream_position >= 209 and stream_position <= 214:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
@@ -180,19 +176,19 @@ func empty_inside():
 
 func empty_outside():
 	
-	if stream_position >= 0 and stream_position <= 10:
+	if stream_position >= 0 and stream_position <= 14.7:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 		
-	elif stream_position >= 14.800 and stream_position <= 16:
+	elif stream_position >= 14.800 and stream_position <= 26:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 	
-	elif stream_position >= 27 and stream_position <= 29:
+	elif stream_position >= 27 and stream_position <= 41:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 		
-	elif stream_position >= 42.100 and stream_position <= 43:
+	elif stream_position >= 42.100 and stream_position <= 58:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 	
@@ -201,11 +197,11 @@ func empty_outside():
 	#		material.set('blend_mode',2)
 	
 	
-	elif stream_position >= 58.373 and stream_position <= 60:
+	elif stream_position >= 58.373 and stream_position <= 111:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 	
-	elif stream_position >= 112.6 and stream_position <= 113.500:
+	elif stream_position >= 112.6 and stream_position <= 121:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 	
@@ -214,30 +210,30 @@ func empty_outside():
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
-	elif stream_position >= 125.7 and stream_position <= 129:
+	elif stream_position >= 125.7 and stream_position <= 141:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
-	elif stream_position >= 142.1 and stream_position <= 143:
+	elif stream_position >= 142.1 and stream_position <= 154:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
 
-	elif stream_position >= 155 and stream_position <= 158:
+	elif stream_position >= 155 and stream_position <= 181:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
 
-	elif stream_position >= 182 and stream_position <= 185:
+	elif stream_position >= 182 and stream_position <= 202:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
 
-	elif stream_position >= 203.1 and stream_position <= 206:
+	elif stream_position >= 203.1 and stream_position <= 208:
 		if not material.get('blend_mode') == 3:
 			material.set('blend_mode',3)
 
-	elif stream_position >= 209 and stream_position <= 212:
+	elif stream_position >= 209 and stream_position <= 214:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
 
@@ -269,25 +265,25 @@ func _load_player_settings() -> void:
 
 		player_settings = BadAppleSetting.new()
 
-		save_player_settings()
+		#save_player_settings()
 
 
-func save_player_settings() -> void:
-
-	if player_settings == null:
-		return
-
-	var error := ResourceSaver.save(
-		player_settings,
-		SETTINGS_PATH
-	)
-
-	if error != OK:
-
-		push_error(
-			"Bad Apple Player: Could not save settings. Error: %s"
-			% error
-		)
+#func save_player_settings() -> void:
+#
+#	if player_settings == null:
+#		return
+#
+#	var error := ResourceSaver.save(
+#		player_settings,
+#		SETTINGS_PATH
+#	)
+#
+#	if error != OK:
+#
+#		push_error(
+#			"Bad Apple Player: Could not save settings. Error: %s"
+#			% error
+#		)
 
 func get_selected_video_file() -> String:
 	return player_settings.selected_video_file
@@ -303,7 +299,7 @@ func set_transparency_mode(value: int) -> void:
 
 	#_apply_transparency_mode()
 
-	save_player_settings()
+	#save_player_settings()
 
 
 func get_start_from_setting() -> float:
@@ -314,7 +310,7 @@ func set_start_from_setting(value: float) -> void:
 
 	player_settings.start_from = clampf(value, 0.0, 250.0)
 
-	save_player_settings()
+	#save_player_settings()
 
 
 func get_loop_setting() -> bool:
@@ -327,7 +323,7 @@ func set_loop_setting(value: bool) -> void:
 
 	loop = value
 
-	save_player_settings()
+	#save_player_settings()
 
 
 func get_volume_db_setting() -> float:
@@ -340,7 +336,7 @@ func set_volume_db_setting(value: float) -> void:
 
 	volume_db = player_settings.volume_db
 
-	save_player_settings()
+	#save_player_settings()
 
 func _apply_transparency_mode() -> void:
 

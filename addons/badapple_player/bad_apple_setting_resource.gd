@@ -17,5 +17,5 @@ var start_from: float = 0.0
 
 @export var loop: bool = false
 
-@export_range(-80.0, 0.0, 0.1)
-var volume_db: float = -6.0
+@export_range(-80, 0, 0.1)
+var volume_db: float = 0.0

@@ -21,7 +21,6 @@ func _on_setting_pressed() -> void:
 	var packed_scene_instaniate : Node = packed_scene.instantiate()
 	
 	if get_child_count() <= 1:
-		print(get_child_count())
 		call_deferred('add_child',packed_scene_instaniate)
 	
 

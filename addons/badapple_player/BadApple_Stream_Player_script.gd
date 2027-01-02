@@ -6,7 +6,8 @@ enum Transparent_Mode {INSIDE_EMPTY, OUTSIDE_EMPTY, WHITE_PART_TRANSPARENT, BLAC
 @export var current_transparent_mode : Transparent_Mode = Transparent_Mode.INSIDE_EMPTY
 var video_material: CanvasItemMaterial
 
-const SETTINGS_PREFIX = "BadApple_Player/bad_apple_player_preference/"
+const SETTINGS_PATH := "user://bad apple setting.tres"
+var player_settings: BadAppleSetting
 
 ## Experimental section ((UNUSED))
 #@export var blend_timeline : Array[Vector3] = [
@@ -34,10 +35,7 @@ const SETTINGS_PREFIX = "BadApple_Player/bad_apple_player_preference/"
 
 func _ready() -> void:
 	
-	var custom_stream_path: String = ProjectSettings.get_setting(
-		SETTINGS_PREFIX + "bad apple video location",
-		""
-	)
+	var custom_stream_path: String
 	if not custom_stream_path.is_empty():
 
 		var custom_stream := ResourceLoader.load(
@@ -58,24 +56,16 @@ func _ready() -> void:
 		)
 		print("bad apple player: No video stream Assigned, (you didnt put bad apple video on the BadApple_Player node)")
 
-	var start_position: float = ProjectSettings.get_setting(
-		SETTINGS_PREFIX + "start from", 0.0
-	)
+	var start_position: float = 0
 
-	current_transparent_mode = clamp(
-		ProjectSettings.get_setting(
-			SETTINGS_PREFIX + "transparency mode", 0
-		),
-		0,
-		3,
-	)
+	current_transparent_mode = 0
 
 	if stream == null:
 		push_error("bad apple player: No video stream Assigned, (you didnt put bad apple video on the BadApple_Player node)")
 		print("bad apple player: No video stream Assigned, (you didnt put bad apple video on the BadApple_Player node)\n Go to Project Setting bad apple player and select your bad apple video there")
 	
 	stream_position = start_from
-	
+
 	loop = 0
 
 	volume_db = 0
@@ -262,3 +252,111 @@ func white_part_transparent() -> void:
 func black_part_transparent() -> void:
 		if not material.get('blend_mode') == 2:
 			material.set('blend_mode',2)
+
+func _load_player_settings() -> void:
+
+	if FileAccess.file_exists(SETTINGS_PATH):
+
+		var loaded_resource := ResourceLoader.load(
+			SETTINGS_PATH
+		)
+
+		if loaded_resource is BadAppleSetting:
+			player_settings = loaded_resource
+
+
+	if player_settings == null:
+
+		player_settings = BadAppleSetting.new()
+
+		save_player_settings()
+
+
+func save_player_settings() -> void:
+
+	if player_settings == null:
+		return
+
+	var error := ResourceSaver.save(
+		player_settings,
+		SETTINGS_PATH
+	)
+
+	if error != OK:
+
+		push_error(
+			"Bad Apple Player: Could not save settings. Error: %s"
+			% error
+		)
+
+func get_selected_video_file() -> String:
+	return player_settings.selected_video_file
+
+
+func get_transparency_mode() -> int:
+	return player_settings.transparency_mode
+
+
+func set_transparency_mode(value: int) -> void:
+
+	player_settings.transparency_mode = clampi(value, 0, 3)
+
+	#_apply_transparency_mode()
+
+	save_player_settings()
+
+
+func get_start_from_setting() -> float:
+	return player_settings.start_from
+
+
+func set_start_from_setting(value: float) -> void:
+
+	player_settings.start_from = clampf(value, 0.0, 250.0)
+
+	save_player_settings()
+
+
+func get_loop_setting() -> bool:
+	return player_settings.loop
+
+
+func set_loop_setting(value: bool) -> void:
+
+	player_settings.loop = value
+
+	loop = value
+
+	save_player_settings()
+
+
+func get_volume_db_setting() -> float:
+	return player_settings.volume_db
+
+
+func set_volume_db_setting(value: float) -> void:
+
+	player_settings.volume_db = clampf(value, -80.0, 0.0)
+
+	volume_db = player_settings.volume_db
+
+	save_player_settings()
+
+func _apply_transparency_mode() -> void:
+
+	if video_material == null:
+		return
+
+	match player_settings.transparency_mode:
+
+		Transparent_Mode.INSIDE_EMPTY:
+			empty_inside()
+
+		Transparent_Mode.OUTSIDE_EMPTY:
+			empty_outside()
+
+		Transparent_Mode.WHITE_PART_TRANSPARENT:
+			white_part_transparent()
+
+		Transparent_Mode.BLACK_PART_TRANSPARENT:
+			black_part_transparent()

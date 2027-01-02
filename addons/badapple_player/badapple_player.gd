@@ -5,7 +5,7 @@ const AUTOLOAD_NAME = "BadApplePlayer"
 const SCENE_PATH = "res://addons/badapple_player/BadApple_Stream_Player.tscn"
 
 const AUTOLOAD_NAME_2 = "BadAppleSetting_Global"
-const SCENE_PATH_2 = 'res://addons/badapple_player/bad apple setting menu.tscn'
+const SCENE_PATH_2 = 'res://addons/badapple_player/bad apple overlay global.tscn'
 
 #const SETTINGS_PREFIX = "BadApple_Player/bad_apple_player_preference/"
 
